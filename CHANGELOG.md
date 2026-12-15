@@ -4,6 +4,11 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-15
 
+### 09:28–09:36 UTC
+
+- Add text colour aliases so the tip card matches on the check and resume pages.
+- Hide the dock and banner in print and drop the extra page padding on paper.
+
 ### 09:10–09:20 UTC
 
 - Scale the check page up on TVs and wide screens, with a wider column, larger text and a taller drop area.

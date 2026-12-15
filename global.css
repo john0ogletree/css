@@ -87,13 +87,13 @@
   @media (prefers-color-scheme: light) {
     .page-links { --bg: #fbfbfa; --surface: #ffffff; --surface-hover: #f1f1ef; --border: #e2e2e6; --text-primary: #17171a; --text-secondary: #5c5c66; }
   }
-  .page-check { --bg: #0a0a0a; --surface: #141414; --surface-2: #1b1b1d; --border: #262626; --text: #ededed; --muted: #9a9aa4; --accent: #7fd0b0; --warn: #f0a12a; --bad: #ff5a6a; --pad: clamp(16px, 4vw, 48px); }
+  .page-check { --bg: #0a0a0a; --surface: #141414; --surface-2: #1b1b1d; --surface-hover: #1b1b1d; --border: #262626; --text: #ededed; --text-primary: #ededed; --text-secondary: #9a9aa4; --muted: #9a9aa4; --accent: #7fd0b0; --warn: #f0a12a; --bad: #ff5a6a; --pad: clamp(16px, 4vw, 48px); }
   @media (prefers-color-scheme: light) {
-    .page-check { --bg: #fbfbfa; --surface: #ffffff; --surface-2: #f1f1ef; --border: #e2e2e6; --text: #17171a; --muted: #5c5c66; --accent: #1f5f4b; --warn: #8a5a00; --bad: #a4141f; }
+    .page-check { --bg: #fbfbfa; --surface: #ffffff; --surface-2: #f1f1ef; --surface-hover: #f1f1ef; --border: #e2e2e6; --text: #17171a; --text-primary: #17171a; --text-secondary: #5c5c66; --muted: #5c5c66; --accent: #1f5f4b; --warn: #8a5a00; --bad: #a4141f; }
   }
-  .page-resume { --bg: #fbfbfa; --surface: #ffffff; --text: #17171a; --muted: #5c5c66; --line: #e2e2e6; --accent: #1f5f4b; --pad: clamp(14px, 4vw, 56px); }
+  .page-resume { --bg: #fbfbfa; --surface: #ffffff; --surface-hover: #f1f1ef; --text: #17171a; --text-primary: #17171a; --text-secondary: #5c5c66; --muted: #5c5c66; --line: #e2e2e6; --accent: #1f5f4b; --pad: clamp(14px, 4vw, 56px); }
   @media (prefers-color-scheme: dark) {
-    .page-resume { --bg: #0a0a0a; --surface: #141414; --text: #ededed; --muted: #9a9aa4; --line: #262626; --accent: #7fd0b0; }
+    .page-resume { --bg: #0a0a0a; --surface: #141414; --surface-hover: #1b1b1d; --text: #ededed; --text-primary: #ededed; --text-secondary: #9a9aa4; --muted: #9a9aa4; --line: #262626; --accent: #7fd0b0; }
   }
   @media (max-width: 300px) {
     .page-resume { --pad: 10px; }
@@ -786,4 +786,6 @@
 
 @media print {
   @page { margin: 12mm; }
+  .dock, .jao-banner-host, .jao-banner { display: none !important; }
+  .page-resume, .page-check { padding-bottom: 0 !important; }
 }
