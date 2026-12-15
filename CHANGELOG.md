@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-15
 
+### 19:06 UTC
+
+- Add a workflow that moves this repo's submodule pointer in the root repo as soon as `main` changes.
+
 ### 18:38 UTC
 
 - Rename `global.css` to `kernel.css`.
