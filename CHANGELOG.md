@@ -4,6 +4,11 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-15
 
+### 09:10–09:20 UTC
+
+- Scale the check page up on TVs and wide screens, with a wider column, larger text and a taller drop area.
+- Match the resume dark palette and the page font stack across all three sites.
+
 ### 08:45 UTC
 
 - Keep the old banner class styles in the base layer for cached banner scripts.
