@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-15
 
+### 18:33 UTC
+
+- Keep the end space for the bottom dock in the narrow-screen padding rule, so the link page footer link stays clear of the dock at 240 px wide and below.
+
 ### 16:58 UTC
 
 - Add a 1600 px width cap for the link page and narrow-screen utilities for the check and privacy pages.

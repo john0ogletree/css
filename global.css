@@ -415,7 +415,7 @@
   }
   @media (max-width: 240px) {
     .maxw240-justify-start { justify-content: flex-start; }
-    .maxw240-p-9 { padding: 14px 10px 24px; }
+    .maxw240-p-9 { padding: 14px 10px 24px; padding-bottom: var(--end-space, 24px); }
     .maxw240-var-card-gap { --card-gap: 8px; }
     .maxw240-gap-9 { gap: 6px; }
     .maxw240-mr-2 { margin-right: 8px; }
