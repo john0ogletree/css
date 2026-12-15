@@ -1,0 +1,106 @@
+/* Shared base styles for jao.life sites.
+   Load this file before the site's own CSS:
+   <link rel="stylesheet" href="https://css.jao.life/global.css?v=1">
+   The rules are in a layer, so unlayered site CSS overrides them.
+   Change ?v= (for example, ?v=2) when this file changes. */
+
+@layer jao-base {
+  :root {
+    color-scheme: light dark;
+    --jao-font-sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --jao-font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --jao-text: #1f2328;
+    --jao-bg: #ffffff;
+    --jao-muted: #59636e;
+    --jao-link: #0969da;
+    --jao-focus: #0969da;
+    --jao-space: 1rem;
+    --jao-radius: 0.5rem;
+    --jao-max-width: 72rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --jao-text: #e6edf3;
+      --jao-bg: #0d1117;
+      --jao-muted: #9198a1;
+      --jao-link: #58a6ff;
+      --jao-focus: #58a6ff;
+    }
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--jao-font-sans);
+    line-height: 1.5;
+    color: var(--jao-text);
+    background: var(--jao-bg);
+  }
+
+  img,
+  picture,
+  video,
+  canvas {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  svg {
+    max-width: 100%;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    line-height: 1.2;
+  }
+
+  a {
+    color: var(--jao-link);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--jao-focus);
+    outline-offset: 2px;
+  }
+
+  code,
+  pre,
+  kbd,
+  samp {
+    font-family: var(--jao-font-mono);
+  }
+
+  .jao-container {
+    width: min(100% - 2rem, var(--jao-max-width));
+    margin-inline: auto;
+  }
+
+  .jao-visually-hidden {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+}
