@@ -4,6 +4,12 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-15
 
+### 16:58 UTC
+
+- Add a 1600 px width cap for the link page and narrow-screen utilities for the check and privacy pages.
+- Use a shrinkable middle column in the check rule grid.
+- Let the resume text reach 24 px and its side padding grow on screens wider than 1600 px.
+
 ### 09:44–10:05 UTC
 
 - Add the privacy page palette and print colours, and include it in the print padding reset.

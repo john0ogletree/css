@@ -96,10 +96,10 @@
     .page-resume { --bg: #0a0a0a; --surface: #141414; --surface-hover: #1b1b1d; --text: #ededed; --text-primary: #ededed; --text-secondary: #9a9aa4; --muted: #9a9aa4; --line: #262626; --accent: #7fd0b0; }
   }
   @media (max-width: 300px) {
-    .page-resume { --pad: 10px; }
+    .page-resume, .page-check, .page-privacy { --pad: 10px; }
   }
   @media (min-width: 1600px) {
-    .page-resume { --pad: 72px; }
+    .page-resume { --pad: clamp(72px, 4vw, 120px); }
     .page-check, .page-privacy { --pad: clamp(48px, 4vw, 80px); }
   }
   @media print {
@@ -498,6 +498,7 @@
   .m-4 { margin: 0.5rem 0 0; }
   .text-muted { color: var(--muted); }
   .max-w-5 { max-width: 50ch; }
+  .max-w-6 { max-width: 1600px; }
   .m-5 { margin: 0.9rem 0 0; }
   .p-15 { padding: 0.75rem 0.9rem; }
   .border-l-1 { border-left: 3px solid var(--accent); }
@@ -552,7 +553,7 @@
   .text-30 { font-size: 0.78em; }
   .p-0 { padding: 0; }
   .list-none { list-style: none; }
-  .grid-cols-5 { grid-template-columns: 1.6rem 1fr auto; }
+  .grid-cols-5 { grid-template-columns: 1.6rem minmax(0, 1fr) auto; }
   .gap-14 { gap: 0.55rem; }
   .p-23 { padding: 0.5rem 0; }
   .border-t-1 { border-top: 1px solid var(--border); }
@@ -572,7 +573,7 @@
   .text-32 { font-size: 0.9em; }
   .mt-7 { margin-top: 1.8rem; }
   .font-resume { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, Inter, sans-serif; }
-  .text-33 { font-size: clamp(12px, 0.55vw + 9px, 20px); }
+  .text-33 { font-size: clamp(12px, 0.55vw + 9px, 24px); }
   .leading-9 { line-height: 1.55; }
   .p-24 { padding: var(--pad) var(--pad) calc(var(--pad) * 1.5); }
   .mb-8 { margin-bottom: 1.6rem; }
@@ -631,10 +632,17 @@
     .maxw300-grid-cols-2 { grid-template-columns: 1fr; }
     .maxw300-gap-21 { gap: 0.1em 0; }
     .maxw300-mb-10 { margin-bottom: 0.5em; }
+    .maxw300-min-h-5 { min-height: 110px; }
+    .maxw300-text-23 { font-size: 13px; }
+    .maxw300-text-24 { font-size: 1.35rem; }
+    .maxw300-p-15 { padding: 0.55rem 0.65rem; }
+    .maxw300-gap-14 { gap: 0.35rem; }
+    .maxw300-p-20 { padding: 0.75rem 0.7rem; }
+    .maxw300-p-21 { padding: 0.75rem 0.7rem 0.85rem; }
   }
   @media (min-width: 1600px) {
     .minw1600-leading-5 { line-height: 1.6; }
-    .minw1600-pt-4 { padding-top: 72px; }
+    .minw1600-pt-4 { padding-top: var(--pad); }
     .text-23 { font-size: clamp(17px, 1.05vw, 22px); }
     .min-h-5 { min-height: 230px; }
     .text-28 { font-size: 2.4em; }
