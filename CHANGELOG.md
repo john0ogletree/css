@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-15
 
+### 09:44–10:05 UTC
+
+- Add the privacy page palette and print colours, and include it in the print padding reset.
+
 ### 09:28–09:36 UTC
 
 - Add text colour aliases so the tip card matches on the check and resume pages.
