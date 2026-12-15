@@ -1,7 +1,6 @@
 /* Shared styles for all jao.life sites.
    Each site links this file:
-   <link rel="stylesheet" href="https://css.jao.life/global.css?v=1">
-   Change ?v= (for example, ?v=2) in this file and in every site when this file changes.
+   <link rel="stylesheet" href="https://css.jao.life/global.css">
 
    The file has a shared base layer, then one layer per site. Site rules
    apply only under their body class: page-links (jao.life), page-check
