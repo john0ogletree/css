@@ -1,9 +1,16 @@
-/* Shared base styles for jao.life sites.
-   Load this file before the site's own CSS:
+/* Shared styles for all jao.life sites.
+   Each site links this file:
    <link rel="stylesheet" href="https://css.jao.life/global.css?v=1">
-   The rules are in a layer, so unlayered site CSS overrides them.
-   Change ?v= (for example, ?v=2) when this file changes. */
+   Change ?v= (for example, ?v=2) in this file and in every site when this file changes.
 
+   The file has a shared base layer, then one layer per site. Site rules
+   apply only under their body class: page-links (jao.life), page-check
+   (check.jao.life), page-resume (resume.jao.life). Banner styles apply to
+   the .jao-banner class. Base rules sit in a lower layer, so site rules win. */
+
+@layer jao-base, jao-links, jao-check, jao-resume, jao-banner;
+
+/* Shared base: color tokens, reset, and helper classes. */
 @layer jao-base {
   :root {
     color-scheme: light dark;
@@ -43,7 +50,6 @@
   body {
     margin: 0;
     font-family: var(--jao-font-sans);
-    line-height: 1.5;
     color: var(--jao-text);
     background: var(--jao-bg);
   }
@@ -59,15 +65,6 @@
 
   svg {
     max-width: 100%;
-  }
-
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
-    line-height: 1.2;
   }
 
   a {
@@ -103,4 +100,1347 @@
     white-space: nowrap;
     border: 0;
   }
+}
+
+/* jao.life link page: body.page-links */
+@layer jao-links {
+  /* Theme & Color Tokens */
+  .page-links {
+    --bg: #0a0a0a;
+    --surface: #141414;
+    --surface-hover: #1f1f1f;
+    --border: #262626;
+    --text-primary: #ededed;
+    --text-secondary: #888888;
+  }
+  /* Reset & Base Styles */
+  .page-links * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  .page-links {
+    background-color: var(--bg);
+    color: var(--text-primary);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    min-height: 100dvh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: clamp(16px, 4vw, 64px) clamp(12px, 3vw, 48px);
+    /* Room at the end of the page, so the last link clears the dock below.
+       The script at the end of the page measures the dock and sets
+       --end-space; the fallback covers a browser that runs no scripts. */
+    padding-bottom: var(--end-space, 10rem);
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  /* The tip card and the banner slot, on one strip at the bottom edge.
+         The card sits above the banner, and the space beside it lets clicks
+         through to the page. */
+  .page-links .dock {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 30;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: var(--card-gap, 12px);
+    pointer-events: none;
+  }
+  /* Tip card: a small panel that opens the tip dialog */
+  .page-links .tip-card {
+    margin-right: clamp(12px, 3vw, 20px);
+    pointer-events: auto;
+    display: flex;
+    align-items: center;
+    gap: clamp(8px, 1vw, 12px);
+    max-width: min(17rem, calc(100vw - 24px));
+    padding: clamp(9px, 1vw, 13px) clamp(12px, 1.4vw, 16px);
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: clamp(12px, 1vw, 16px);
+    color: var(--text-primary);
+    font-family: inherit;
+    text-align: left;
+    cursor: pointer;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.5);
+  }
+  .page-links .tip-card:hover {
+    background-color: var(--surface-hover);
+    border-color: #3f3f46;
+  }
+  .page-links .tip-card:focus-visible {
+    outline: 2px solid #a4c639;
+    outline-offset: 2px;
+  }
+  .page-links .tip-card-dot {
+    flex: 0 0 auto;
+    width: 0.55rem;
+    height: 0.55rem;
+    border-radius: 999px;
+    background-color: #a4c639;
+  }
+  .page-links .tip-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+  .page-links .tip-card-title {
+    font-size: clamp(0.78rem, 1vw, 0.9rem);
+    font-weight: 600;
+    line-height: 1.2;
+  }
+  .page-links .tip-card-sub {
+    font-size: clamp(0.66rem, 0.9vw, 0.78rem);
+    color: var(--text-secondary);
+    line-height: 1.25;
+  }
+  .page-links .tip-card-arrow {
+    flex: 0 0 auto;
+    width: 1rem;
+    height: 1rem;
+    color: var(--text-secondary);
+  }
+  /* A short screen, like a phone on its side, gets a one-line card, so the
+         page keeps more of its height for the links */
+  @media (max-height: 480px) {
+    .page-links {
+      --card-gap: 8px;
+    }
+    .page-links .tip-card {
+      gap: 7px;
+      padding: 6px 10px;
+      border-radius: 10px;
+    }
+    .page-links .tip-card-sub {
+      display: none;
+    }
+    .page-links .tip-card-title {
+      font-size: 0.78rem;
+    }
+    .page-links .tip-card-arrow {
+      width: 0.85rem;
+      height: 0.85rem;
+    }
+  }
+  /* A screen this short gives all its room to the banner. The tip chip is
+         the only tip button, so on this screen there is none. */
+  @media (max-height: 360px) {
+    .page-links {
+      --card-gap: 6px;
+    }
+    .page-links .tip-card {
+      display: none;
+    }
+    .page-links .tip-card-dot {
+      width: 0.45rem;
+      height: 0.45rem;
+    }
+    .page-links .tip-card-title {
+      font-size: 0.72rem;
+    }
+    .page-links .tip-card-arrow {
+      width: 0.75rem;
+      height: 0.75rem;
+    }
+  }
+  /* Profile Header */
+  .page-links .name {
+    font-size: clamp(1.1rem, 2.8vw, 3.25rem);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    text-align: center;
+    margin-bottom: clamp(4px, 0.8vw, 14px);
+  }
+  .page-links .bio {
+    font-size: clamp(0.8rem, 1.5vw, 1.65rem);
+    color: var(--text-secondary);
+    text-align: center;
+    line-height: 1.45;
+    margin-bottom: clamp(16px, 2.5vw, 40px);
+  }
+  /* Search Bar */
+  .page-links .search-container {
+    width: 100%;
+    margin-bottom: clamp(14px, 2vw, 32px);
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  .page-links .search-icon {
+    position: absolute;
+    left: clamp(12px, 1.6vw, 24px);
+    width: clamp(15px, 1.6vw, 26px);
+    height: clamp(15px, 1.6vw, 26px);
+    color: var(--text-secondary);
+    pointer-events: none;
+  }
+  .page-links .search-input {
+    width: 100%;
+    min-height: clamp(42px, 4vw, 68px);
+    padding: clamp(10px, 1.4vw, 20px) clamp(36px, 4vw, 58px);
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: clamp(8px, 1.2vw, 18px);
+    color: var(--text-primary);
+    font-family: inherit;
+    font-size: clamp(0.85rem, 1.35vw, 1.45rem);
+    outline: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+  .page-links .search-input::placeholder {
+    color: var(--text-secondary);
+  }
+  .page-links .search-input:focus {
+    background-color: var(--surface-hover);
+    border-color: #4a4a4a;
+  }
+  .page-links .clear-btn {
+    position: absolute;
+    right: clamp(10px, 1.4vw, 20px);
+    background: none;
+    border: none;
+    color: var(--text-secondary);
+    cursor: pointer;
+    padding: clamp(4px, 0.5vw, 8px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: color 0.15s ease, background-color 0.15s ease;
+  }
+  .page-links .clear-btn:hover {
+    color: var(--text-primary);
+    background-color: rgba(255, 255, 255, 0.08);
+  }
+  .page-links .clear-btn.visible {
+    display: flex;
+  }
+  .page-links .no-results {
+    display: none;
+    color: var(--text-secondary);
+    font-size: clamp(0.9rem, 1.4vw, 1.5rem);
+    text-align: center;
+    padding: clamp(20px, 3vw, 48px) 0;
+  }
+  /* Primary Link Cards */
+  .page-links .links {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(8px, 1.2vw, 22px);
+  }
+  .page-links .group {
+    grid-column: 1 / -1;
+    margin: clamp(4px, 0.8vw, 12px) 0 0;
+    font-size: clamp(0.66rem, 0.9vw, 0.82rem);
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-secondary);
+  }
+  .page-links .group:first-child {
+    margin-top: 0;
+  }
+  .page-links .link-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(3px, 0.35vw, 6px);
+    width: 100%;
+    min-height: clamp(44px, 5vw, 96px);
+    padding: clamp(10px, 1.6vw, 28px) clamp(12px, 2vw, 36px);
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: clamp(8px, 1.2vw, 18px);
+    color: var(--text-primary);
+    text-decoration: none;
+    text-align: center;
+    font-size: clamp(0.85rem, 1.4vw, 1.5rem);
+    font-weight: 500;
+    line-height: 1.2;
+    word-break: break-word;
+    transition: background-color 0.15s ease, transform 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+  }
+  .page-links .link-card:hover {
+    background-color: var(--surface-hover);
+    border-color: #3a3a3a;
+    transform: translateY(-1px);
+  }
+  .page-links .link-card:active {
+    transform: translateY(0);
+  }
+  .page-links .link-card.disabled, .page-links .link-card[aria-disabled="true"] {
+    opacity: 0.45;
+    cursor: not-allowed;
+    pointer-events: none;
+    transform: none;
+  }
+  .page-links .link-card.featured {
+    grid-column: 1 / -1;
+    gap: clamp(4px, 0.45vw, 8px);
+    background-color: #181c1a;
+    border-color: #2c3e35;
+  }
+  .page-links .link-card.featured:hover {
+    background-color: #1f2622;
+    border-color: #3f5c4e;
+  }
+  .page-links .link-subtext {
+    font-size: clamp(0.68rem, 1vw, 1.1rem);
+    font-weight: 400;
+    color: var(--text-secondary);
+    line-height: 1.35;
+    letter-spacing: 0.01em;
+  }
+  /* Android release plate: version + dessert codename, in classic Android green */
+  .page-links .badge {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    gap: 0.15em 0.45em;
+    max-width: 100%;
+    padding: 0.16em 0.65em;
+    border: 1px solid rgba(164, 198, 57, 0.32);
+    border-radius: 999px;
+    background-color: rgba(164, 198, 57, 0.08);
+    color: #a4c639;
+    font-size: clamp(0.62rem, 0.86vw, 0.8rem);
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+    text-align: center;
+    overflow-wrap: break-word;
+    white-space: normal;
+  }
+  .page-links .badge-version {
+    font-weight: 600;
+    opacity: 0.8;
+  }
+  /* Phones: one card per row, two across wraps the version badges */
+  @media (max-width: 480px) {
+    .page-links .links {
+      grid-template-columns: 1fr;
+    }
+  }
+  /* Smartwatch & Ultra-Small Viewports (< 240px) */
+  @media (max-width: 240px) {
+    .page-links {
+      justify-content: flex-start;
+      padding: 14px 10px 24px;
+    }
+    /* The tip card keeps its title and drops the payment list, which the
+             dialog shows again, so the dock stays a thin strip on a watch. */
+    .page-links .dock {
+      --card-gap: 8px;
+    }
+    .page-links .tip-card {
+      gap: 6px;
+      margin-right: 8px;
+      padding: 5px 9px;
+      max-width: calc(100vw - 16px);
+      border-radius: 10px;
+    }
+    .page-links .tip-card-sub {
+      display: none;
+    }
+    .page-links .tip-card-title {
+      font-size: 0.72rem;
+      line-height: 1.15;
+    }
+    .page-links .tip-card-dot {
+      width: 0.45rem;
+      height: 0.45rem;
+    }
+    .page-links .tip-card-arrow {
+      width: 0.75rem;
+      height: 0.75rem;
+    }
+    .page-links .bio {
+      margin-bottom: 14px;
+    }
+    .page-links .search-input {
+      min-height: 38px;
+      padding: 8px 30px;
+    }
+    .page-links .links {
+      grid-template-columns: 1fr;
+    }
+    .page-links .link-card {
+      min-height: 38px;
+      padding: 9px 10px;
+      border-radius: 10px;
+    }
+  }
+  /* Wide / Desktop Viewports (1024px+) */
+  @media (min-width: 1024px) {
+    .page-links .links {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  /* Large Desktops, 4K & Ultrawide Displays (1920px+) */
+  @media (min-width: 1920px) {
+    .page-links .links {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  /* The one link to see first: the resume, above the search and the list */
+  .page-links .lead-card {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: clamp(8px, 1.5vw, 20px);
+    margin-bottom: clamp(10px, 1.6vw, 18px);
+    padding: clamp(12px, 1.6vw, 22px) clamp(14px, 2vw, 28px);
+    background-color: #181c1a;
+    border: 1px solid #2c3e35;
+    border-radius: clamp(8px, 1.2vw, 18px);
+    color: var(--text-primary);
+    text-align: left;
+    text-decoration: none;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+  }
+  .page-links .lead-card:hover {
+    background-color: #1f2622;
+    border-color: #3f5c4e;
+  }
+  .page-links .lead-card:focus-visible {
+    outline: 2px solid #a4c639;
+    outline-offset: 2px;
+  }
+  .page-links .lead-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    min-width: 0;
+  }
+  .page-links .lead-card-kicker {
+    font-size: clamp(0.6rem, 0.8vw, 0.75rem);
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: #a4c639;
+  }
+  .page-links .lead-card-title {
+    font-size: clamp(0.85rem, 1.3vw, 1.2rem);
+    font-weight: 600;
+    line-height: 1.25;
+  }
+  .page-links .lead-card-arrow {
+    flex: 0 0 auto;
+    width: 1.1rem;
+    height: 1.1rem;
+    color: var(--text-secondary);
+  }
+  /* From 600px the badge sits beside the title, so a card is two lines
+         of text instead of three. */
+  @media (min-width: 600px) {
+    .page-links .link-card {
+      flex-direction: row;
+      flex-wrap: wrap;
+      column-gap: 0.5em;
+      row-gap: 2px;
+    }
+    .page-links .link-card .badge {
+      order: 1;
+    }
+    .page-links .link-card .link-subtext {
+      order: 2;
+      flex: 1 0 100%;
+    }
+  }
+  /* A device set to light gets a light page, like the other sites */
+  @media (prefers-color-scheme: light) {
+    .page-links {
+      --bg: #fbfbfa;
+      --surface: #ffffff;
+      --surface-hover: #f1f1ef;
+      --border: #e2e2e6;
+      --text-primary: #17171a;
+      --text-secondary: #5c5c66;
+    }
+    .page-links .link-card:hover, .page-links .tip-card:hover {
+      border-color: #cfcfd6;
+    }
+    .page-links .link-card.featured, .page-links .lead-card {
+      background-color: #eef4f0;
+      border-color: #cfe0d7;
+    }
+    .page-links .link-card.featured:hover, .page-links .lead-card:hover {
+      background-color: #e3ede8;
+      border-color: #b6cec2;
+    }
+    .page-links .lead-card-kicker {
+      color: #2c6b4f;
+    }
+    /* The badge green is too pale on white, so it goes one shade darker */
+    .page-links .badge {
+      color: #3f6b1f;
+      border-color: rgba(63, 107, 31, 0.4);
+      background-color: rgba(63, 107, 31, 0.07);
+    }
+    .page-links .tip-card {
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+    }
+  }
+  /* Below 600px the text grows with the screen, so a watch does not get a
+         tablet-sized name and a big screen still gets big text. Each line meets
+         the size it has at 600px, so nothing jumps at that edge. */
+  @media (max-width: 599px) {
+    .page-links .name {
+      font-size: calc(13.7px + 0.65vw);
+    }
+    .page-links .bio {
+      font-size: calc(10.1px + 0.45vw);
+    }
+    .page-links .group {
+      font-size: calc(8.97px + 0.265vw);
+    }
+    .page-links .search-input {
+      font-size: calc(11.95px + 0.275vw);
+    }
+    .page-links .lead-card-kicker {
+      font-size: calc(7.95px + 0.275vw);
+    }
+    .page-links .lead-card-title, .page-links .link-card {
+      font-size: calc(11.2px + 0.4vw);
+    }
+    .page-links .link-card {
+      padding-top: calc(4px + 1vw);
+      padding-bottom: calc(4px + 1vw);
+    }
+    .page-links .link-subtext {
+      font-size: calc(9.56px + 0.22vw);
+    }
+    .page-links .badge {
+      font-size: calc(8.54px + 0.23vw);
+    }
+  }
+}
+
+/* check.jao.life origin checker: body.page-check */
+@layer jao-check {
+  .page-check {
+    --bg: #0a0a0a;
+    --surface: #141414;
+    --surface-2: #1b1b1d;
+    --border: #262626;
+    --text: #ededed;
+    --muted: #9a9aa4;
+    --accent: #7fd0b0;
+    --warn: #f0a12a;
+    --bad: #ff5a6a;
+    --pad: clamp(16px, 4vw, 48px);
+  }
+  @media (prefers-color-scheme: light) {
+    .page-check {
+      --bg: #fbfbfa;
+      --surface: #ffffff;
+      --surface-2: #f1f1ef;
+      --border: #e2e2e6;
+      --text: #17171a;
+      --muted: #5c5c66;
+      --accent: #1f5f4b;
+      --warn: #8a5a00;
+      --bad: #a4141f;
+    }
+  }
+  .page-check * {
+    box-sizing: border-box; 
+  }
+  .page-check {
+    margin: 0;
+    min-height: 100dvh;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+    font-size: clamp(15px, 0.4vw + 14px, 17px);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page-check main {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: var(--pad) var(--pad) calc(var(--pad) * 2);
+  }
+  .page-check header {
+    margin-bottom: 1.5rem; 
+  }
+  .page-check h1 {
+    margin: 0;
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+  .page-check h1 .mark {
+    color: var(--accent); 
+  }
+  .page-check .lede {
+    margin: 0.5rem 0 0; color: var(--muted); max-width: 50ch; 
+  }
+  .page-check .pledge {
+    margin: 0.9rem 0 0;
+    padding: 0.75rem 0.9rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 10px;
+    font-size: 0.92em;
+    color: var(--muted);
+  }
+  .page-check .pledge b {
+    color: var(--text); font-weight: 600; 
+  }
+  .page-check .drop {
+    width: 100%;
+    min-height: 170px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.4rem;
+    padding: 1.3rem;
+    background: var(--surface);
+    border: 1.5px dashed var(--border);
+    border-radius: 16px;
+    color: var(--muted);
+    font: inherit;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+  }
+  .page-check .drop:hover, .page-check .drop:focus-visible, .page-check .drop.over {
+    border-color: var(--accent);
+    background: var(--surface-2);
+    outline: none;
+  }
+  .page-check .drop strong {
+    color: var(--text); font-weight: 600; font-size: 1.05em; 
+  }
+  .page-check .drop small {
+    font-size: 0.85em; 
+  }
+  .page-check .hint {
+    margin: 0.6rem 0 0; font-size: 0.85em; color: var(--muted); 
+  }
+  .page-check .row {
+    display: flex; gap: 0.5rem; margin-top: 1rem; 
+  }
+  .page-check .row input {
+    flex: 1 1 auto;
+    min-width: 0;
+    padding: 0.7rem 0.85rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--text);
+    font: inherit;
+  }
+  .page-check .row input:focus {
+    outline: 2px solid var(--accent); outline-offset: 1px; 
+  }
+  .page-check .row button {
+    padding: 0.7rem 1rem;
+    background: var(--accent);
+    border: 1px solid var(--accent);
+    border-radius: 10px;
+    color: #06221a;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  @media (prefers-color-scheme: light) {
+    .page-check .row button {
+      color: #ffffff; 
+    }
+  }
+  .page-check .row button:focus-visible {
+    outline: 2px solid var(--text); outline-offset: 2px; 
+  }
+  .page-check .row button[disabled] {
+    opacity: 0.5; cursor: default; 
+  }
+  .page-check .status {
+    display: none;
+    margin-top: 1.1rem;
+    padding: 0.75rem 1rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    color: var(--muted);
+  }
+  .page-check .status.show {
+    display: block; 
+  }
+  .page-check .result {
+    display: none;
+    margin-top: 1.2rem;
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    background: var(--surface);
+    overflow: hidden;
+  }
+  .page-check .result.show {
+    display: block; 
+  }
+  .page-check .score-head {
+    padding: 1rem 1.1rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .page-check .score-row {
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+    flex-wrap: wrap;
+  }
+  .page-check .score-value {
+    font-size: 2rem;
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.02em;
+  }
+  .page-check .score-value.low {
+    color: var(--accent); 
+  }
+  .page-check .score-value.mid {
+    color: var(--warn); 
+  }
+  .page-check .score-value.high {
+    color: var(--bad); 
+  }
+  .page-check .score-label {
+    color: var(--muted); font-size: 0.92em; 
+  }
+  .page-check .band {
+    margin: 0.45rem 0 0; font-weight: 600; 
+  }
+  .page-check .file-line {
+    margin: 0.35rem 0 0; color: var(--muted); font-size: 0.88em; 
+  }
+  .page-check .result-body {
+    padding: 1rem 1.1rem 1.1rem; 
+  }
+  .page-check h2 {
+    margin: 0 0 0.5rem;
+    font-size: 0.78em;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .page-check ul.rules {
+    margin: 0; padding: 0; list-style: none; 
+  }
+  .page-check ul.rules li {
+    display: grid;
+    grid-template-columns: 1.6rem 1fr auto;
+    gap: 0.55rem;
+    padding: 0.5rem 0;
+    border-top: 1px solid var(--border);
+    font-size: 0.93em;
+  }
+  .page-check ul.rules li:first-child {
+    border-top: 0; 
+  }
+  .page-check ul.rules .state {
+    width: 0.7rem;
+    height: 0.7rem;
+    margin-top: 0.45em;
+    border-radius: 99px;
+    border: 2px solid var(--border);
+  }
+  .page-check ul.rules .state.hit {
+    background: var(--bad); border-color: var(--bad); 
+  }
+  .page-check ul.rules .state.miss {
+    background: transparent; 
+  }
+  .page-check ul.rules .what b {
+    display: block; font-weight: 600; 
+  }
+  .page-check ul.rules .what span {
+    color: var(--muted); font-size: 0.92em; 
+  }
+  .page-check ul.rules .points {
+    color: var(--muted); font-variant-numeric: tabular-nums; 
+  }
+  .page-check ul.rules .points.hit {
+    color: var(--bad); 
+  }
+  .page-check .panel-note {
+    margin: 0.9rem 0 0;
+    font-size: 0.88em;
+    color: var(--muted);
+  }
+  .page-check .maker {
+    display: none;
+    margin-top: 1.1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+  }
+  .page-check .maker.show {
+    display: block; 
+  }
+  .page-check .maker h2 {
+    margin-bottom: 0.4rem; 
+  }
+  .page-check .maker .row {
+    margin-top: 0.6rem; 
+  }
+  .page-check .maker p {
+    margin: 0.4rem 0 0;
+    font-size: 0.9em;
+    color: var(--muted);
+  }
+  .page-check footer {
+    margin-top: 1.8rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.85em;
+  }
+  .page-check footer p {
+    margin: 0 0 0.5rem; 
+  }
+}
+
+/* resume.jao.life resume: body.page-resume */
+@layer jao-resume {
+  /* One page, no other files: the style is here, there are no images, and
+       nothing is loaded from another site. */
+  .page-resume {
+    --bg: #fbfbfa;
+    --surface: #ffffff;
+    --text: #17171a;
+    --muted: #5c5c66;
+    --line: #e2e2e6;
+    --accent: #1f5f4b;
+    --pad: clamp(14px, 4vw, 56px);
+  }
+  @media (prefers-color-scheme: dark) {
+    .page-resume {
+      --bg: #101012;
+      --surface: #17171a;
+      --text: #ededf0;
+      --muted: #9a9aa4;
+      --line: #2a2a30;
+      --accent: #7fd0b0;
+    }
+  }
+  .page-resume *, .page-resume *::before, .page-resume *::after {
+    box-sizing: border-box; 
+  }
+  /* The base text grows with the screen: about 16px on a phone, 12px on a
+       watch, about 20px on a TV. Every other size is in em, so it follows. */
+  .page-resume {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: clamp(12px, 0.55vw + 9px, 20px);
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+  }
+  /* The page runs the full width of the screen, like my other sites. */
+  .page-resume main {
+    margin: 0;
+    padding: var(--pad) var(--pad) calc(var(--pad) * 1.5);
+  }
+  .page-resume header {
+    margin-bottom: 1.6rem; 
+  }
+  .page-resume h1 {
+    margin: 0;
+    font-size: 2.1em;
+    line-height: 1.1;
+    letter-spacing: -0.015em;
+  }
+  .page-resume .role {
+    margin: 0.35em 0 0;
+    font-size: 1.05em;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  /* Email and where I work: always shown, even on a watch. */
+  .page-resume .contact {
+    margin: 0.7em 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1em 0.7em;
+    font-size: 0.95em;
+    color: var(--muted);
+  }
+  .page-resume .contact a {
+    color: var(--text); 
+  }
+  .page-resume .summary {
+    margin: 0.9em 0 0;
+    color: var(--muted);
+  }
+  .page-resume h2 {
+    margin: 2rem 0 0.75rem;
+    font-size: 0.78em;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--muted);
+    border-bottom: 1px solid var(--line);
+    padding-bottom: 0.5em;
+  }
+  .page-resume h3 {
+    margin: 0;
+    font-size: 1.05em;
+    line-height: 1.3;
+  }
+  .page-resume p {
+    margin: 0.45em 0 0; 
+  }
+  .page-resume ul {
+    margin: 0; padding: 0; list-style: none; 
+  }
+  /* Entries: a title and a quiet line of details beside it, folded to one
+       column on a narrow screen. */
+  .page-resume .entry {
+    margin: 0 0 1.3rem; 
+  }
+  .page-resume .entry:last-child {
+    margin-bottom: 0; 
+  }
+  .page-resume .entry-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.2em 0.75em;
+  }
+  .page-resume .entry-meta {
+    color: var(--muted);
+    font-size: 0.9em;
+  }
+  .page-resume .entry p {
+    color: var(--muted); 
+  }
+  /* A short line under a heading, before the entries. */
+  .page-resume .intro {
+    margin: 0 0 1.2rem; color: var(--muted); 
+  }
+  /* What I did in a job, one line each. */
+  .page-resume .bullets {
+    list-style: disc;
+    margin: 0.5em 0 0;
+    padding-left: 1.1em;
+    color: var(--muted);
+  }
+  .page-resume .bullets li {
+    margin: 0.2em 0; 
+  }
+  .page-resume .bullets li::marker {
+    color: var(--line); 
+  }
+  .page-resume .tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    margin-top: 0.6em;
+  }
+  .page-resume .tags li {
+    font-size: 0.85em;
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 0.15em 0.7em;
+    background: var(--surface);
+  }
+  /* Skills split into groups, so a reader can find one fast. */
+  .page-resume .group {
+    margin: 0 0 0.9rem; 
+  }
+  .page-resume .group:last-child {
+    margin-bottom: 0; 
+  }
+  .page-resume .label {
+    margin: 0;
+    font-size: 0.8em;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--muted);
+  }
+  /* Two named lines, so a reader does not mix up spoken and code languages. */
+  .page-resume .pairs {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    gap: 0.35em 1em;
+    margin: 0;
+  }
+  .page-resume .pairs dt {
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 0.9em;
+  }
+  .page-resume .pairs dd {
+    margin: 0; 
+  }
+  .page-resume .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5em 1.1em;
+  }
+  .page-resume a {
+    color: var(--text);
+    text-underline-offset: 0.2em;
+    text-decoration-color: var(--line);
+  }
+  .page-resume a:hover {
+    text-decoration-color: currentColor; 
+  }
+  .page-resume a:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  /* Links stay easy to hit on a small touch screen. */
+  .page-resume .links a, .page-resume .contact a {
+    display: inline-block;
+    padding: 0.35em 0;
+    min-height: 2.2em;
+  }
+  .page-resume .contact a {
+    padding-top: 0.35em; padding-bottom: 0.35em; 
+  }
+  .page-resume footer {
+    margin-top: 2.4rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
+    font-size: 0.88em;
+  }
+  /* A watch: less padding, one column, and the detail line moves under its
+       title so the employer, the city and the dates stay on the page. */
+  @media (max-width: 300px) {
+    .page-resume {
+      --pad: 10px; 
+    }
+    .page-resume h1 {
+      font-size: 1.7em; 
+    }
+    .page-resume .summary {
+      display: none; 
+    }
+    .page-resume .entry-head {
+      flex-direction: column; gap: 0.1em; 
+    }
+    .page-resume .entry-meta {
+      font-size: 0.85em; 
+    }
+    .page-resume .pairs {
+      grid-template-columns: 1fr; gap: 0.1em 0; 
+    }
+    .page-resume .pairs dd {
+      margin-bottom: 0.5em; 
+    }
+  }
+  /* A TV: the page stays centred and readable from a sofa. */
+  @media (min-width: 1600px) {
+    .page-resume {
+      --pad: 72px; 
+    }
+    .page-resume {
+      line-height: 1.6; 
+    }
+    .page-resume main {
+      padding-top: 72px; 
+    }
+  }
+  /* Printing to paper or PDF: black on white, and one A4 page. The pills
+       become plain words, the volunteer blocks run in two columns, and the
+       long descriptions step aside so the jobs, the volunteer work and the
+       school fit. */
+  @media print {
+    .page-resume {
+      --bg: #ffffff;
+      --surface: #ffffff;
+      --text: #000000;
+      --muted: #333333;
+      --line: #bbbbbb;
+      --accent: #000000;
+    }
+    .page-resume {
+      font-size: 8.8pt; line-height: 1.15; 
+    }
+    .page-resume main {
+      max-width: none; padding: 0; 
+    }
+    .page-resume h1 {
+      font-size: 1.35em; 
+    }
+    .page-resume .role {
+      font-size: 0.95em; margin-top: 0.15em; 
+    }
+    .page-resume .contact {
+      font-size: 0.9em; margin-top: 0.3em; 
+    }
+    .page-resume .contact span::before {
+      content: " · "; 
+    }
+    .page-resume .summary {
+      font-size: 0.8em; line-height: 1.15; margin: 0.12em 0 0; 
+    }
+    .page-resume h2 {
+      margin: 0.2rem 0 0.08rem; 
+    }
+    .page-resume .entry {
+      margin-bottom: 0.16rem; break-inside: avoid; 
+    }
+    /* The short description stays on paper now that the page has room. */
+    .page-resume .entry p {
+      font-size: 0.85em; margin: 0.02em 0 0; line-height: 1.1; color: #444; 
+    }
+    .page-resume .bullets {
+      margin-top: 0.1em; font-size: 0.95em; 
+    }
+    .page-resume .intro {
+      font-size: 0.8em; margin: 0.05em 0 0; 
+    }
+    /* Two columns, with the bullets as running text. */
+    .page-resume .cols, .page-resume .skillcols {
+      column-count: 2; column-gap: 16px; 
+    }
+    .page-resume .cols .entry {
+      break-inside: avoid; 
+    }
+    /* The bullets keep their own line, just below the description. */
+    .page-resume .cols .bullets {
+      display: block; list-style: none; padding-left: 0; margin-top: 0.16em; 
+    }
+    .page-resume .cols .bullets li {
+      display: inline; list-style: none; 
+    }
+    .page-resume .cols .bullets li::marker {
+      content: ""; 
+    }
+    /* The dot ends the line, never starts one: an NBSP glues it to the word
+           before, so a wrapped bullet cannot begin with a stray dot. */
+    .page-resume .cols .bullets li:not(:last-child)::after {
+      content: "\00a0·"; 
+    }
+    /* Skills as plain words, two columns, no pills. */
+    .page-resume .tags {
+      display: inline; margin: 0; 
+    }
+    .page-resume .tags li {
+      display: inline; border: 0; background: none; padding: 0; font-size: 1em; color: #333; 
+    }
+    .page-resume .tags li + li::before {
+      content: ", "; 
+    }
+    .page-resume .label {
+      display: inline; font-size: 1em; 
+    }
+    .page-resume .group {
+      margin-bottom: 0.15rem; 
+    }
+    .page-resume section[aria-labelledby="projects"] .tags {
+      display: none; 
+    }
+    .page-resume a {
+      text-decoration: none; 
+    }
+    .page-resume .links {
+      gap: 0 0.7em; 
+    }
+    .page-resume .links a, .page-resume .contact a {
+      min-height: 0; padding: 0.15em 0; 
+    }
+    /* Languages on one line. */
+    .page-resume .pairs {
+      display: inline; 
+    }
+    .page-resume .pairs dt, .page-resume .pairs dd {
+      display: inline; margin: 0; 
+    }
+    .page-resume .pairs dd + dt::before {
+      content: " · "; 
+    }
+    .page-resume footer {
+      margin-top: 0.4rem; padding-top: 0.2rem; 
+    }
+    .page-resume footer p + p {
+      display: none; 
+    }
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .page-resume a {
+      transition: text-decoration-color 0.15s ease; 
+    }
+  }
+}
+
+/* banner.jao.life strip: injected by banner.js into any page that links this file */
+@layer jao-banner {
+  /* Holder for a page with no .dock or [data-banner] slot. */
+  .jao-banner-host {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 30;
+  }
+  .jao-banner {
+    width: 100%;
+    background-color: #000000;
+    border-top: 2px solid #c8102e;
+    box-shadow: 0 -6px 18px rgba(0, 0, 0, 0.55);
+    pointer-events: auto;
+  }
+  /* The bar gets warmer as 1 January 2027 comes: dark while the date is
+         far, brown in the last 30 days, deep red in the last week and after
+         the day. The words stay white, so each shade keeps a contrast of
+         4.5:1 or more. */
+  .jao-banner[data-urgency="month"] {
+    background-color: #6b4200;
+    border-top-color: #f0a12a;
+  }
+  .jao-banner[data-urgency="week"] {
+    background-color: #8f1508;
+    border-top-color: #ff8a6b;
+  }
+  .jao-banner[data-urgency="past"] {
+    background-color: #4d0710;
+    border-top-color: #ff5a6a;
+  }
+  .jao-banner-row {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.55rem clamp(12px, 3vw, 24px);
+  }
+  .jao-banner-view {
+    flex: 1 1 auto;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .jao-banner-track {
+    display: flex;
+    width: max-content;
+    animation: jao-roll 16s linear infinite;
+  }
+  .jao-banner:hover .jao-banner-track, .jao-banner:focus-within .jao-banner-track {
+    animation-play-state: paused;
+  }
+  @keyframes jao-roll {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .jao-banner-text {
+    flex: 0 0 auto;
+    color: #ffffff;
+    font-size: clamp(0.72rem, 1.05vw, 0.9rem);
+    font-weight: 700;
+    letter-spacing: 0.02em;
+    line-height: 1.35;
+    white-space: nowrap;
+    margin-right: 2.5rem;
+    text-decoration: underline;
+    text-underline-offset: 0.22em;
+    text-decoration-color: #c8102e;
+  }
+  .jao-banner-text:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 3px;
+  }
+  .jao-banner-close {
+    flex: 0 0 auto;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.9rem;
+    height: 1.9rem;
+    padding: 0;
+    border: 1px solid #3a3a3a;
+    border-radius: 999px;
+    background: transparent;
+    color: #ffffff;
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .jao-banner-close:hover {
+    background-color: #1f1f1f; 
+  }
+  .jao-banner-close:focus-visible {
+    outline: 2px solid #ffffff; outline-offset: 2px; 
+  }
+  .jao-banner[data-urgency="month"] .jao-banner-close, .jao-banner[data-urgency="week"] .jao-banner-close, .jao-banner[data-urgency="past"] .jao-banner-close {
+    border-color: rgba(255, 255, 255, 0.4);
+  }
+  .jao-banner[data-urgency="month"] .jao-banner-close:hover, .jao-banner[data-urgency="week"] .jao-banner-close:hover, .jao-banner[data-urgency="past"] .jao-banner-close:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+  }
+  /* A short screen, like a phone on its side, gets a tighter bar */
+  @media (max-height: 480px) {
+    .jao-banner-row {
+      padding: 0.4rem clamp(12px, 3vw, 24px); 
+    }
+    .jao-banner-text {
+      font-size: 0.7rem; 
+    }
+  }
+  /* A screen this short gets the smallest bar that stays readable */
+  @media (max-height: 360px) {
+    .jao-banner-row {
+      gap: 0.45rem;
+      padding: 0.3rem clamp(10px, 3vw, 24px);
+    }
+    .jao-banner-text {
+      font-size: 0.65rem; 
+    }
+    .jao-banner-close {
+      width: 1.5rem; height: 1.5rem; font-size: 0.85rem; 
+    }
+  }
+  /* Smartwatch & Ultra-Small Viewports (< 240px) */
+  @media (max-width: 240px) {
+    .jao-banner-row {
+      gap: 6px;
+      padding: 0.3rem 8px;
+    }
+    .jao-banner-text {
+      font-size: 0.6rem;
+      line-height: 1.25;
+      letter-spacing: 0.01em;
+    }
+    .jao-banner-close {
+      width: 1.4rem; height: 1.4rem; font-size: 0.75rem; 
+    }
+  }
+  /* A visitor who asked for less motion gets the words as a still block */
+  @media (prefers-reduced-motion: reduce) {
+    .jao-banner-track {
+      width: auto;
+      animation: none;
+    }
+    .jao-banner-text {
+      flex: 1 1 auto;
+      min-width: 0;
+      white-space: normal;
+    }
+    .jao-banner-text[aria-hidden="true"] {
+      display: none; 
+    }
+  }
+}
+
+/* Resume print page margins. Kept outside the layers. */
+@media print {
+  @page { margin: 12mm; }
 }
