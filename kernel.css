@@ -1154,6 +1154,22 @@
       font-size: clamp(.75rem, 4.4vh, 1.1rem);
     }
   }
+
+  /* Resume page: wrap the email line on very narrow screens. */
+  @media (max-width: 239px) {
+    .page-resume .email-line {
+      max-width: 100%;
+      min-width: 0;
+    }
+
+    .page-resume .email-line > a[data-site-email] {
+      max-width: 100%;
+      min-width: 0;
+      overflow-wrap: break-word;
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+  }
 }
 
 @media print {

@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-16
 
+### 01:40 UTC
+
+- Wrap the resume email line on screens narrower than 240 px wide so the page does not scroll sideways at 200 × 200.
+
 ### 01:20 UTC
 
 - Add calculator page palette and layout rules under `.page-calc` for `calc.jao.life`.
