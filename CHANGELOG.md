@@ -2,6 +2,12 @@
 
 Notable changes to the shared stylesheet at css.jao.life. Dates and times are UTC, newest first.
 
+## 2026-12-16
+
+### 01:20 UTC
+
+- Add calculator page palette and layout rules under `.page-calc` for `calc.jao.life`.
+
 ## 2026-12-15
 
 ### 19:06 UTC
