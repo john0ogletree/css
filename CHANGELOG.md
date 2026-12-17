@@ -2,6 +2,12 @@
 
 Notable changes to the shared stylesheet at css.jao.life. Dates and times are UTC, newest first.
 
+## 2026-12-17
+
+### 18:10 UTC
+
+- Remove the workflow that moved this repo's pointer in the root repo.
+
 ## 2026-12-16
 
 ### 01:40 UTC
