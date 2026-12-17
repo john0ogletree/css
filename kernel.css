@@ -1413,12 +1413,12 @@
     }
 
     .page-midnight .countdown {
-      gap: .3rem;
-      padding: .35rem;
+      gap: .35rem;
+      padding: .4rem;
       border-radius: .95rem;
     }
 
-    .page-midnight .topbar,
+    .page-midnight .badge,
     .page-midnight .note,
     .page-midnight .privacy-foot,
     .page-midnight .label {
@@ -1426,14 +1426,14 @@
     }
 
     .page-midnight .clock {
-      gap: .08rem;
-      padding: .4rem .3rem;
+      gap: .06rem;
+      padding: .6rem .25rem;
       border-radius: .6rem;
     }
 
     .page-midnight .number,
     .page-midnight .colon {
-      font-size: clamp(1.25rem, 10vmin, 2rem);
+      font-size: clamp(1.4rem, min(15vmin, 16vw), 3rem);
     }
   }
 

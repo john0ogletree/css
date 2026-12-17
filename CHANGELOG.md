@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-17
 
+### 22:59 UTC
+
+- On short or narrow screens, keep the Midnight title, hide only the badge, and make the countdown numbers larger with more room around them.
+
 ### 22:53 UTC
 
 - Add daily countdown page palette and layout rules under `.page-midnight` for `midnight.jao.life`.
