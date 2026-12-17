@@ -1162,7 +1162,7 @@
       min-width: 0;
     }
 
-    .page-resume .email-line > a[data-site-email] {
+    .page-resume .email-line > a {
       max-width: 100%;
       min-width: 0;
       overflow-wrap: break-word;

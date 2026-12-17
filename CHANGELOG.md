@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-17
 
+### 19:15 UTC
+
+- Match the resume email link without the removed `data-site-email` attribute, so it still wraps below 240 px wide.
+
 ### 18:10 UTC
 
 - Remove the workflow that moved this repo's pointer in the root repo.
