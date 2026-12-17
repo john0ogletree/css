@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-17
 
+### 22:53 UTC
+
+- Add daily countdown page palette and layout rules under `.page-midnight` for `midnight.jao.life`.
+
 ### 19:28 UTC
 
 - Add footer styles for the calculator. The calculator and footer now centre together, and the footer hides on very short or narrow screens and in print.
