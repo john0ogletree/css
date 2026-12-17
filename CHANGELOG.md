@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-17
 
+### 19:28 UTC
+
+- Add footer styles for the calculator. The calculator and footer now centre together, and the footer hides on very short or narrow screens and in print.
+
 ### 19:15 UTC
 
 - Match the resume email link without the removed `data-site-email` attribute, so it still wraps below 240 px wide.
