@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-18
 
+### 01:55 UTC
+
+- Add a small ICO favicon fallback for old browsers, bookmarks and crawlers.
+
 ### 01:40 UTC
 
 - Add a README page for css.jao.life.
