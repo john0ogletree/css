@@ -400,7 +400,6 @@
   .tracking-4 { letter-spacing: 0.02em; }
   .wrap-1 { overflow-wrap: break-word; }
   .whitespace-normal { white-space: normal; }
-  .opacity-80 { opacity: 0.8; }
   @media (max-width: 480px) {
     .maxw480-grid-cols-2 { grid-template-columns: 1fr; }
   }
@@ -787,7 +786,7 @@
     --screen: #f5f8fb;
     --screen-border: rgba(15, 23, 42, .09);
     --text: #0f1e2e;
-    --muted: #5b7185;
+    --muted: #52687c;
     --key: #ffffff;
     --key-border: #dbe5ee;
     --key-hover: #f2f7fb;

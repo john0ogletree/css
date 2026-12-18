@@ -4,6 +4,11 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-18
 
+### 00:18 UTC
+
+- Darken the calculator's muted text in light mode, so the function keys meet the contrast rule.
+- Remove the unused opacity class.
+
 ### 00:05 UTC
 
 - Remove every fixed width, height and clamp limit from the page styles.
