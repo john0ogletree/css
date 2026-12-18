@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-18
 
+### 21:59 UTC
+
+- Keep the Frame badge line height and footer links as they were, so the shared link-in-bio `.badge` and `.privacy-foot` styles do not change them.
+
 ### 21:56 UTC
 
 - Add the `.page-frame` styles for the Frame text update tool at frame.jao.life: the 9:16 preview with the 4:5 safe zone guide, the editor, options and download buttons, in light and dark colours.

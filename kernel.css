@@ -1816,6 +1816,7 @@
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 0.01em;
+    line-height: 1.45;
     white-space: nowrap;
   }
   .page-frame .lede {
@@ -2169,7 +2170,11 @@
     justify-content: center;
     min-height: 44px;
     padding: 0 8px;
+    border-radius: 0;
     color: var(--muted);
+    font-size: inherit;
+    text-underline-offset: auto;
+    transition: none;
   }
   .page-frame .privacy-foot a:hover {
     color: var(--text);
