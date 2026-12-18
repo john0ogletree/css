@@ -4,6 +4,12 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-18
 
+### 00:29 UTC
+
+- Set a 12px floor on the small text classes, so text stays legible on phones.
+- Set a 12px floor on the calculator and countdown small text.
+- Make the link page privacy link and the check page link box 48px tall, so they meet the tap target rule.
+
 ### 00:18 UTC
 
 - Darken the calculator's muted text in light mode, so the function keys meet the contrast rule.
