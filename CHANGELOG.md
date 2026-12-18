@@ -2,6 +2,15 @@
 
 Notable changes to the shared stylesheet at css.jao.life. Dates and times are UTC, newest first.
 
+## 2026-12-18
+
+### 00:05 UTC
+
+- Remove every fixed width, height and clamp limit from the page styles.
+- The link, check, privacy and resume pages now fill the screen at every width.
+- Text, padding, gaps, radii and heights now scale in a straight line with the screen width, with no fixed top or bottom size.
+- The calculator panel scales with the screen and its parts size from the panel width. The countdown panel and its parts scale with the screen.
+
 ## 2026-12-17
 
 ### 22:59 UTC
