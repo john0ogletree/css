@@ -4,6 +4,11 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-18
 
+### 18:18 UTC
+
+- Restructure the `.page-links` styles as a single-column link-in-bio page with a profile header, featured Resume button, pill search box and stacked link buttons.
+- Make the `.link-favicon` tiles larger to fit the new link buttons.
+
 ### 18:05 UTC
 
 - Note that `.link-favicon` also styles the Resume lead card.

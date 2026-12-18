@@ -11,6 +11,8 @@ The shared stylesheet for the jao.life sites, served at [css.jao.life](https://c
 <link rel="stylesheet" href="https://css.jao.life/kernel.css">
 ```
 
-`.link-favicon` styles the small site favicon tile on the link cards and the Resume lead card. It scales with the screen and has light and dark colours. The favicon files are in the `media` repo, served at `media.jao.life`.
+`.page-links` and the `.bio-*` classes style the jao.life link-in-bio page: a centered profile header with a round avatar, a featured Resume button, a search box and stacked link buttons. They use light and dark colours.
+
+`.link-favicon` styles the site favicon tile on the link cards and the Resume lead card. It scales with the screen and has light and dark colours. The favicon files are in the `media` repo, served at `media.jao.life`.
 
 The tab icon and app icons are in the `media` repo, served at `media.jao.life`, at `css/`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white. A web manifest adds this page to a phone home screen and opens it full screen.
