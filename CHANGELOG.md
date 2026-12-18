@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-18
 
+### 18:05 UTC
+
+- Note that `.link-favicon` also styles the Resume lead card.
+
 ### 17:19 UTC
 
 - Add the `.link-favicon` tile for link page cards, with light and dark colours.
