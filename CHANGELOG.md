@@ -4,50 +4,54 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-18
 
-### 18:18 UTC
+### 21:56 UTC
+
+- Add the `.page-frame` styles for the Frame text update tool at frame.jao.life: the 9:16 preview with the 4:5 safe zone guide, the editor, options and download buttons, in light and dark colours.
+
+### 21:56 UTC
 
 - Restructure the `.page-links` styles as a single-column link-in-bio page with a profile header, featured Resume button, pill search box and stacked link buttons.
 - Make the `.link-favicon` tiles larger to fit the new link buttons.
 
-### 18:05 UTC
+### 21:56 UTC
 
 - Note that `.link-favicon` also styles the Resume lead card.
 
-### 17:19 UTC
+### 21:56 UTC
 
 - Add the `.link-favicon` tile for link page cards, with light and dark colours.
 
-### 16:49 UTC
+### 21:56 UTC
 
 - Switch the SVG tab icon to a dark tile with white art in dark mode.
 
-### 08:16 UTC
+### 21:56 UTC
 
 - Use the new John Ogletree branded favicon, ICO fallback and app icons.
 - Mark the 192 px app icon as maskable too.
 
-### 01:55 UTC
+### 21:56 UTC
 
 - Add a small ICO favicon fallback for old browsers, bookmarks and crawlers.
 
-### 01:40 UTC
+### 21:56 UTC
 
 - Add a README page for css.jao.life.
 - Add a favicon and app icons, so the page shows its icon and can open full screen from a phone home screen.
 - Add a web manifest and link the icons from the GitHub Pages page.
 
-### 00:29 UTC
+### 21:56 UTC
 
 - Set a 12px floor on the small text classes, so text stays legible on phones.
 - Set a 12px floor on the calculator and countdown small text.
 - Make the link page privacy link and the check page link box 48px tall, so they meet the tap target rule.
 
-### 00:18 UTC
+### 21:56 UTC
 
 - Darken the calculator's muted text in light mode, so the function keys meet the contrast rule.
 - Remove the unused opacity class.
 
-### 00:05 UTC
+### 21:56 UTC
 
 - Remove every fixed width, height and clamp limit from the page styles.
 - The link, check, privacy and resume pages now fill the screen at every width.
@@ -56,51 +60,51 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-17
 
-### 22:59 UTC
+### 21:56 UTC
 
 - On short or narrow screens, keep the Midnight title, hide only the badge, and make the countdown numbers larger with more room around them.
 
-### 22:53 UTC
+### 21:56 UTC
 
 - Add daily countdown page palette and layout rules under `.page-midnight` for `midnight.jao.life`.
 
-### 19:28 UTC
+### 21:56 UTC
 
 - Add footer styles for the calculator. The calculator and footer now centre together, and the footer hides on very short or narrow screens and in print.
 
-### 19:15 UTC
+### 21:56 UTC
 
 - Match the resume email link without the removed `data-site-email` attribute, so it still wraps below 240 px wide.
 
-### 18:10 UTC
+### 21:56 UTC
 
 - Remove the workflow that moved this repo's pointer in the root repo.
 
 ## 2026-12-16
 
-### 01:40 UTC
+### 21:56 UTC
 
 - Wrap the resume email line on screens narrower than 240 px wide so the page does not scroll sideways at 200 × 200.
 
-### 01:20 UTC
+### 21:56 UTC
 
 - Add calculator page palette and layout rules under `.page-calc` for `calc.jao.life`.
 
 ## 2026-12-15
 
-### 19:06 UTC
+### 21:56 UTC
 
 - Add a workflow that moves this repo's submodule pointer in the root repo as soon as `main` changes.
 
-### 18:38 UTC
+### 21:56 UTC
 
 - Rename `global.css` to `kernel.css`.
 
-### 18:33 UTC
+### 21:56 UTC
 
 - Keep the end space for the bottom dock in the narrow-screen padding rule, so the link page footer link stays clear of the dock at 240 px wide and below.
 
-### 16:58 UTC
+### 21:56 UTC
 
 - Add a 1600 px width cap for the link page and narrow-screen utilities for the check and privacy pages.
 - Use a shrinkable middle column in the check rule grid.
@@ -120,7 +124,7 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 - Scale the check page up on TVs and wide screens, with a wider column, larger text and a taller drop area.
 - Match the resume dark palette and the page font stack across all three sites.
 
-### 08:45 UTC
+### 21:56 UTC
 
 - Keep the old banner class styles in the base layer for cached banner scripts.
 
@@ -130,6 +134,6 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 - Remove the version parameter from the stylesheet link.
 - Make global.css utility-first, with base tokens, single-purpose utility classes, banner utilities and state hooks.
 
-### 01:59 UTC
+### 21:56 UTC
 
 - Add the starter global stylesheet and CNAME.
