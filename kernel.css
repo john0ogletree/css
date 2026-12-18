@@ -76,7 +76,7 @@
     margin: 0;
     padding: 0;
   }
-  .page-links { --bg: #0a0a0a; --surface: #141414; --surface-hover: #1f1f1f; --border: #262626; --text-primary: #ededed; --text-secondary: #888888; }
+  .page-links { --bg: #0a0a0a; --surface: #141414; --surface-hover: #1f1f1f; --border: #262626; --favicon-bg: #0a0a0a; --favicon-border: #34343a; --text-primary: #ededed; --text-secondary: #888888; }
   @media (max-height: 480px) {
     .page-links { --card-gap: 8px; }
   }
@@ -84,7 +84,7 @@
     .page-links { --card-gap: 6px; }
   }
   @media (prefers-color-scheme: light) {
-    .page-links { --bg: #fbfbfa; --surface: #ffffff; --surface-hover: #f1f1ef; --border: #e2e2e6; --text-primary: #17171a; --text-secondary: #5c5c66; }
+    .page-links { --bg: #fbfbfa; --surface: #ffffff; --surface-hover: #f1f1ef; --border: #e2e2e6; --favicon-bg: #ffffff; --favicon-border: #d6d6dc; --text-primary: #17171a; --text-secondary: #5c5c66; }
   }
   .page-links .privacy-foot a {
     display: inline-flex;
@@ -481,6 +481,19 @@
     .maxw599-text-21 { font-size: max(12px, calc(9.56px + 0.22vw)); }
     .maxw599-text-22 { font-size: max(12px, calc(8.54px + 0.23vw)); }
   }
+  .link-favicon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    width: calc(18px + 0.55vw);
+    height: calc(18px + 0.55vw);
+    border: 1px solid var(--favicon-border);
+    border-radius: calc(4px + 0.25vw);
+    background: var(--favicon-bg);
+    overflow: hidden;
+  }
+  .link-favicon img { width: 100%; height: 100%; }
   .m-0 { margin: 0; }
   .text-text { color: var(--text); }
   .text-23 { font-size: calc(14px + 0.4vw); }

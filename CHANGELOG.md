@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-18
 
+### 17:19 UTC
+
+- Add the `.link-favicon` tile for link page cards, with light and dark colours.
+
 ### 16:49 UTC
 
 - Switch the SVG tab icon to a dark tile with white art in dark mode.

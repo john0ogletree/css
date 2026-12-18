@@ -11,4 +11,6 @@ The shared stylesheet for the jao.life sites, served at [css.jao.life](https://c
 <link rel="stylesheet" href="https://css.jao.life/kernel.css">
 ```
 
+`.link-favicon` styles the small site favicon tile on the link cards. It scales with the screen and has light and dark colours. The favicon files are in the `media` repo, served at `media.jao.life`.
+
 The tab icon and app icons are in the `media` repo, served at `media.jao.life`, at `css/`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white. A web manifest adds this page to a phone home screen and opens it full screen.
