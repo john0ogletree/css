@@ -4,6 +4,12 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-19
 
+### 22:58 UTC
+
+- Add `--text-primary`, `--text-secondary` and `--surface-hover` to `.page-frame`, so the tip card uses the Frame colours in light and dark.
+- Give `.page-frame .frame-app` end space from `--end-space`, so the fixed dock and banner stay clear of the footer.
+- Keep the banner link and close button white in `.page-frame`, with a white focus outline.
+
 ### 17:50 UTC
 
 - Add `.page-frame .download[hidden]` so the Frame Share button stays hidden on browsers that cannot share files, and the Download buttons show as the fallback.
