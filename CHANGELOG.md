@@ -2,6 +2,12 @@
 
 Notable changes to the shared stylesheet at css.jao.life. Dates and times are UTC, newest first.
 
+## 2026-12-19
+
+### 04:04 UTC
+
+- Add `.page-frame .platforms` and `.page-frame .platform` styles for the Frame platform icon buttons: a wrap row of 44 px icon buttons with pressed, hover and active states, in light and dark colours.
+
 ## 2026-12-18
 
 ### 21:59 UTC

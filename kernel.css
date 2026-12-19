@@ -2040,6 +2040,50 @@
   .page-frame .swatch:active {
     transform: scale(0.95);
   }
+  .page-frame .platforms {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .page-frame .platform {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--surface);
+    color: var(--muted);
+    font-family: var(--jao-font-sans);
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease, color 0.15s ease, transform 0.15s ease;
+  }
+  .page-frame .platform.none {
+    width: auto;
+    padding: 0 14px;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1;
+  }
+  .page-frame .platform svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+  .page-frame .platform:hover {
+    border-color: var(--border-strong);
+    color: var(--text);
+  }
+  .page-frame .platform[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--surface-2);
+    color: var(--accent);
+  }
+  .page-frame .platform:active {
+    transform: scale(0.95);
+  }
   .page-frame .control-row {
     display: flex;
     flex-wrap: wrap;
