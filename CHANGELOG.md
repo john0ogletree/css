@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-19
 
+### 17:00 UTC
+
+- Add `.page-frame .field[hidden]` and `.page-frame .handle-fields` styles for the Frame per-icon username fields: a stack of fields with a 12 px gap, hidden when the box is off.
+
 ### 04:34 UTC
 
 - Add the Frame `Remembrance` theme swatch colours: deep slate `#1b1d2a` with soft ivory `#f3f1ec`.

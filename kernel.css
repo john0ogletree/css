@@ -1922,6 +1922,17 @@
     gap: 6px;
     min-width: 0;
   }
+  .page-frame .field[hidden] {
+    display: none;
+  }
+  .page-frame .handle-fields {
+    display: grid;
+    gap: 12px;
+    min-width: 0;
+  }
+  .page-frame .handle-fields[hidden] {
+    display: none;
+  }
   .page-frame .field label,
   .page-frame .control-label {
     font-size: 13px;
