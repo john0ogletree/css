@@ -2153,6 +2153,9 @@
     display: grid;
     gap: 10px;
   }
+  .page-frame .download[hidden] {
+    display: none;
+  }
   .page-frame .download {
     display: flex;
     flex-direction: column;

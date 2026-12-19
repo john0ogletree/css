@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-19
 
+### 17:50 UTC
+
+- Add `.page-frame .download[hidden]` so the Frame Share button stays hidden on browsers that cannot share files, and the Download buttons show as the fallback.
+
 ### 17:00 UTC
 
 - Add `.page-frame .field[hidden]` and `.page-frame .handle-fields` styles for the Frame per-icon username fields: a stack of fields with a 12 px gap, hidden when the box is off.
