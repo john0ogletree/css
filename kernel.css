@@ -2034,6 +2034,9 @@
   .page-frame .swatch[data-value="plum"] {
     --sw-bg: #2a1d3d; --sw-ink: #f6f0ff;
   }
+  .page-frame .swatch[data-value="remembrance"] {
+    --sw-bg: #1b1d2a; --sw-ink: #f3f1ec;
+  }
   .page-frame .swatch[aria-pressed="true"] {
     box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.12), 0 0 0 2px var(--surface), 0 0 0 4px var(--text);
   }

@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are UT
 
 ## 2026-12-19
 
+### 04:34 UTC
+
+- Add the Frame `Remembrance` theme swatch colours: deep slate `#1b1d2a` with soft ivory `#f3f1ec`.
+
 ### 04:04 UTC
 
 - Add `.page-frame .platforms` and `.page-frame .platform` styles for the Frame platform icon buttons: a wrap row of 44 px icon buttons with pressed, hover and active states, in light and dark colours.
