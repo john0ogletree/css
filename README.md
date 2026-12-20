@@ -17,4 +17,6 @@ The shared stylesheet for the jao.life sites, served at [css.jao.life](https://c
 
 `.page-frame` styles the Frame text update tool at frame.jao.life: a 9:16 preview with the 4:5 safe zone guide, plus the editor, the platform icon buttons, the options and the share and download buttons. It uses the same light and dark colours as jao.life. The page also keeps clear end space for the tip card and banner in the fixed dock, and the banner link and close button stay white there.
 
+`.page-video` styles the Video page at video.jao.life: the demo player shell, the usage code block, the feature list, the keyboard list and the footer. It uses light and dark colours. The player utility itself has its own `player.css` under `.vp`.
+
 The tab icon and app icons are in the `media` repo, served at `media.jao.life`, at `css/`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white. A web manifest adds this page to a phone home screen and opens it full screen.
