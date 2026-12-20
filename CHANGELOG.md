@@ -2,6 +2,12 @@
 
 Notable changes to the shared stylesheet at css.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-20
+
+### 00:26 ET
+
+- Note in the css README that `@media` rules keep the normal browser syntax, such as `@media (max-height: 480px)`, and only the class names use colon variants.
+
 ## 2026-12-19
 
 ### 23:48 ET

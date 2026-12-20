@@ -27,6 +27,8 @@ The tab icon and app icons are in the `media` repo, served at `media.jao.life`, 
 
 Screen, print, motion and colour-scheme rules use colon variants. Keep the base utility class after the colon, such as `max-w-240:hidden`, `print:inline`, `compact:p-35rem` or `motion-reduce:transition-none-2`. In CSS selectors, escape the colon (`.max-w-240\:hidden`). The media condition stays the same as before.
 
+`@media` rules keep the normal browser syntax, such as `@media (max-height: 480px)`. Only the class names use colon variants. The browser reads the colon in `(max-height: 480px)` as the separator between the feature and its value, so that part cannot change.
+
 | Variant | Applies when |
 | --- | --- |
 | `max-w-240:` | width is 240 px or less |
