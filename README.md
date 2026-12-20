@@ -17,7 +17,7 @@ Allow it in the content security policy: `style-src https://css.jao.life 'unsafe
 
 ## Page styles
 
-All site styles live in `kernel.css`. Each page keeps small theme token blocks under its page class in the `base` layer, and puts single-purpose utility classes on its elements for layout, text, colours, states and media rules. The semantic classes (`.page-links`, `.bio-*`, `.lead-card`, `.link-card`, `.search-*`, `.clear-btn`, `.link-favicon`, `.no-results`, `.page-calc`, `.page-check`, `.page-frame`, `.page-midnight`, `.page-privacy`, `.page-resume` and `.page-video`) stay in the markup as hooks for scripts.
+All site styles live in `kernel.css`. Each page keeps small theme token blocks under its page class in the `base` layer, and puts single-purpose utility classes on its elements for layout, text, colours, states and media rules. Duplicate utility classes share one class name and one rule, so the file stays small. The semantic classes (`.page-links`, `.bio-*`, `.lead-card`, `.link-card`, `.search-*`, `.clear-btn`, `.link-favicon`, `.no-results`, `.page-calc`, `.page-check`, `.page-frame`, `.page-midnight`, `.page-privacy`, `.page-resume` and `.page-video`) stay in the markup as hooks for scripts.
 
 `.link-favicon` styles the site favicon tile on the link cards. It scales with the screen and has light and dark colours. The favicon files are in the `media` repo, served at `media.jao.life`.
 

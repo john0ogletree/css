@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-19
 
+### 22:08 ET
+
+- Share 449 duplicate utility classes in `kernel.css`: 159 groups of identical rules now use one class name. Remove the duplicate rules, cut `kernel.css` from 108.8 KB to 79.5 KB, and update the page markup and `frame.js` to the shared class names. Every page renders the same.
+
 ### 21:49 ET
 
 - Make `kernel.css` one global utility-first stylesheet again. Move every page style back from the per-site `page.css` files into `kernel.css` as single-purpose utility classes on the page elements, plus the page theme tokens under each page class in the `base` layer. Remove the `page.css` files and the `.links` component rule.
