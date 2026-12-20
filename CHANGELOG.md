@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-19
 
+### 20:37 ET
+
+- Remove 110 dead utility classes from `kernel.css`, about 6 KB. No page or script uses them, so the pages render the same. The removed rules include old layout, spacing, size, light-mode and small-screen helpers, plus four media blocks left with no rules.
+
 ### 20:15 ET
 
 - Add `.page-video` styles for the Video page at video.jao.life: the demo player shell, the usage code block, the feature list, the keyboard list and the footer, in light and dark colours.
