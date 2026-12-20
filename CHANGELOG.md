@@ -4,6 +4,11 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-19
 
+### 21:49 ET
+
+- Make `kernel.css` one global utility-first stylesheet again. Move every page style back from the per-site `page.css` files into `kernel.css` as single-purpose utility classes on the page elements, plus the page theme tokens under each page class in the `base` layer. Remove the `page.css` files and the `.links` component rule.
+- Update the css README for the single stylesheet and the utility classes. Every site removes its `page.css` link and keeps the shared stylesheet only.
+
 ### 20:47 ET
 
 - Split `kernel.css` into a small shared base and one page stylesheet per site. `kernel.css` keeps the base tokens, reset and focus rules, shared utility classes, banner styles, state hooks and shared components (`.badge`, `.badge-version`, `.links`, `.privacy-foot`), and drops from about 68 KB to 23 KB.
