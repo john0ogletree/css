@@ -2,7 +2,7 @@
 
 The shared stylesheet for the jao.life sites, served at [css.jao.life](https://css.jao.life).
 
-- `kernel.css` — the single global utility-first stylesheet. It holds base tokens, reset and focus rules, banner styles, state hooks, shared components (`.badge`, `.badge-version`, `.privacy-foot`) and single-purpose utility classes for every page.
+- `kernel.css` — the single global utility-first stylesheet. It holds base tokens, reset and focus rules, banner styles, state hooks, shared components (`.badge`, `.privacy-foot`) and single-purpose utility classes for every page.
 - `CNAME` — the custom domain.
 
 ## Use
