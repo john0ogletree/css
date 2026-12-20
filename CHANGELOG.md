@@ -4,6 +4,14 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-20
 
+### 18:55 ET
+
+- Raise the phone context text in the Frame preview to the 12 px text floor under `.page-frame`, and delete the duplicate `.context-user strong` rule. Bump the Frame page cache to `frame-v22`.
+
+### 17:25 ET
+
+- Add `.page-frame` component rules in the utilities layer for the Frame studio bar, starter cards, Story/Feed preview switch, phone context layer, ghost buttons, My look row and Your shelf. The Feed preview hides the context layer and crops the canvas to 4:5.
+
 ### 00:26 ET
 
 - Note in the css README that `@media` rules keep the normal browser syntax, such as `@media (max-height: 480px)`, and only the class names use colon variants.
