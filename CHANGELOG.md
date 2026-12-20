@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-19
 
+### 23:48 ET
+
+- Use colon responsive variants in `kernel.css`: replace old prefixes such as `maxw240-`, `maxh480-`, `minw900-`, `compact-`, `print-`, `motion-reduce-`, `light-` and `can-hover-` with `max-w-240:`, `max-h-480:`, `min-w-900:`, `compact:`, `print:`, `motion-reduce:`, `light:` and `can-hover:`. Escape the colon in CSS selectors. The media conditions and every page render stay the same. Document the full variant list in the css README.
+
 ### 23:05 ET
 
 - Share 144 more duplicate utility classes in `kernel.css`: merge repeated base, page and scoped utility rules into one class name, and update the page markup and `frame.js` to use the shared classes. Cut `kernel.css` from 79.5 KB to 69.6 KB. Every page renders the same.

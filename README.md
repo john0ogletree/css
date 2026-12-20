@@ -22,3 +22,26 @@ All site styles live in `kernel.css`. Each page keeps small theme token blocks u
 `.link-favicon` styles the site favicon tile on the link cards. It scales with the screen and has light and dark colours. The favicon files are in the `media` repo, served at `media.jao.life`.
 
 The tab icon and app icons are in the `media` repo, served at `media.jao.life`, at `css/`. The SVG tab icon follows the light or dark setting of the device; the app icons stay black on white. A web manifest adds this page to a phone home screen and opens it full screen.
+
+## Responsive classes
+
+Screen, print, motion and colour-scheme rules use colon variants. Keep the base utility class after the colon, such as `max-w-240:hidden`, `print:inline`, `compact:p-35rem` or `motion-reduce:transition-none-2`. In CSS selectors, escape the colon (`.max-w-240\:hidden`). The media condition stays the same as before.
+
+| Variant | Applies when |
+| --- | --- |
+| `max-w-240:` | width is 240 px or less |
+| `max-w-239:` | width is 239 px or less |
+| `max-w-300:` | width is 300 px or less |
+| `max-w-480:` | width is 480 px or less |
+| `max-h-480:` | height is 480 px or less |
+| `max-h-360:` | height is 360 px or less |
+| `min-w-600:` | width is 600 px or more |
+| `min-w-600-max-w-899:` | width is 600 to 899 px |
+| `min-w-900:` | width is 900 px or more |
+| `min-w-1600:` | width is 1600 px or more |
+| `compact:` | height is 420 px or less, or width is 260 px or less |
+| `print:` | printed page |
+| `light:` | device uses the light colour scheme |
+| `motion-reduce:` | visitor asks for less motion |
+| `motion-ok:` | visitor allows motion |
+| `can-hover:` | device supports hover |
