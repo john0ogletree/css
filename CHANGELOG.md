@@ -4,6 +4,16 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-20
 
+### 21:50 ET
+
+- Add manual theme overrides to `kernel.css`: every page token block and the base tokens now also answer `:root[data-theme="light"]` and `:root[data-theme="dark"]`, so the new footer theme switch can override the device setting. Print rules keep their own colours.
+- Add shared page pieces to `kernel.css`: `.site-foot` (about note, updated date, footer links, share and copy row), `.theme-switch` (Auto, Light, Dark buttons at 44 px or larger), `.site-btn`, `.filter-chip`, `.contact-bar`, `.error-page` and `.updates-page`. The footer and the theme switch stay off printed pages.
+- Add `site.js` with the shared page helpers: the theme switch (saved in local storage as `jao-theme` in this browser only), copy buttons, share buttons with `navigator.share` and a copy fallback, and print buttons.
+- Add `404.html`, the shared not-found page.
+- Add `.filter-row` for the link page filter chips, and the `.updates-page` light and dark tokens used by the new Updates page.
+- Add the click handler for the theme switch buttons in `site.js`, so Auto, Light and Dark change and save the theme.
+- Note `site.js`, `404.html`, the theme override and the CSP rule in the css README.
+
 ### 18:55 ET
 
 - Raise the phone context text in the Frame preview to the 12 px text floor under `.page-frame`, and delete the duplicate `.context-user strong` rule. Bump the Frame page cache to `frame-v22`.

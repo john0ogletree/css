@@ -2,7 +2,9 @@
 
 The shared stylesheet for the jao.life sites, served at [css.jao.life](https://css.jao.life).
 
-- `kernel.css` — the single global utility-first stylesheet. It holds base tokens, reset and focus rules, banner styles, state hooks, shared components (`.badge`, `.privacy-foot`) and single-purpose utility classes for every page.
+- `kernel.css` — the single global utility-first stylesheet. It holds base tokens, reset and focus rules, banner styles, state hooks, shared components (`.badge`, `.privacy-foot`, `.site-foot`, `.theme-switch`, `.site-btn`, `.filter-chip`, `.contact-bar`, `.error-page`, `.updates-page`) and single-purpose utility classes for every page.
+- `site.js` — the shared page helpers: the Auto/Light/Dark theme switch, copy buttons, share buttons and print buttons. The theme choice is stored in the browser only, under `jao-theme` in local storage, and is never sent anywhere.
+- `404.html` — the shared not-found page for the jao.life sites.
 - `CNAME` — the custom domain.
 
 ## Use
@@ -15,9 +17,11 @@ Load the shared stylesheet on every page:
 
 Allow it in the content security policy: `style-src https://css.jao.life 'unsafe-inline'`. Video also loads its own `player.css`, so its policy keeps `'self'` too.
 
+Load the shared helpers on every page with `<script src="https://css.jao.life/site.js"></script>` in the head, after the stylesheet, and allow `https://css.jao.life` in `script-src`. The script adds the Auto, Light and Dark buttons to the page footer and handles `[data-copy]`, `[data-share]` and `[data-print]` buttons. With no script the pages still work and follow the device theme.
+
 ## Page styles
 
-All site styles live in `kernel.css`. Each page keeps small theme token blocks under its page class in the `base` layer, and puts single-purpose utility classes on its elements for layout, text, colours, states and media rules. Duplicate utility classes share one class name and one rule, so the file stays small. The semantic classes (`.page-links`, `.bio-*`, `.lead-card`, `.link-card`, `.search-*`, `.clear-btn`, `.link-favicon`, `.no-results`, `.page-calc`, `.page-check`, `.page-frame`, `.page-midnight`, `.page-privacy`, `.page-resume` and `.page-video`) stay in the markup as hooks for scripts. The Frame page also has scoped `.page-frame` rules in the `utilities` layer for its studio bar, starter cards, preview switch, phone context, My look row and Your shelf.
+All site styles live in `kernel.css`. Each page keeps small theme token blocks under its page class in the `base` layer, plus the same tokens under `:root[data-theme="light"]` and `:root[data-theme="dark"]` so the footer theme switch can override the device setting, and and puts single-purpose utility classes on its elements for layout, text, colours, states and media rules. Duplicate utility classes share one class name and one rule, so the file stays small. The semantic classes (`.page-links`, `.bio-*`, `.lead-card`, `.link-card`, `.search-*`, `.clear-btn`, `.link-favicon`, `.no-results`, `.page-calc`, `.page-check`, `.page-frame`, `.page-midnight`, `.page-privacy`, `.page-resume` and `.page-video`) stay in the markup as hooks for scripts. The Frame page also has scoped `.page-frame` rules in the `utilities` layer for its studio bar, starter cards, preview switch, phone context, My look row and Your shelf.
 
 `.link-favicon` styles the site favicon tile on the link cards. It scales with the screen and has light and dark colours. The favicon files are in the `media` repo, served at `media.jao.life`.
 
