@@ -2,6 +2,12 @@
 
 Notable changes to the shared stylesheet at css.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-21
+
+### 14:45 ET
+
+- Add `.jao-banner-count` for the Christmas countdown line at the top of the banner strip: bold white text at 12 px or more, with tighter top padding on short screens and tighter side padding on 240 px phones.
+
 ## 2026-12-20
 
 ### 21:50 ET

@@ -2,7 +2,7 @@
 
 The shared stylesheet for the jao.life sites, served at [css.jao.life](https://css.jao.life).
 
-- `kernel.css` — the single global utility-first stylesheet. It holds base tokens, reset and focus rules, banner styles, state hooks, shared components (`.badge`, `.privacy-foot`, `.site-foot`, `.theme-switch`, `.site-btn`, `.filter-chip`, `.contact-bar`, `.error-page`, `.updates-page`) and single-purpose utility classes for every page.
+- `kernel.css` — the single global utility-first stylesheet. It holds base tokens, reset and focus rules, banner styles (including `.jao-banner-count` for the December countdown line), state hooks, shared components (`.badge`, `.privacy-foot`, `.site-foot`, `.theme-switch`, `.site-btn`, `.filter-chip`, `.contact-bar`, `.error-page`, `.updates-page`) and single-purpose utility classes for every page.
 - `site.js` — the shared page helpers: the Auto/Light/Dark theme switch, copy buttons, share buttons and print buttons. The theme choice is stored in the browser only, under `jao-theme` in local storage, and is never sent anywhere.
 - `404.html` — the shared not-found page for the jao.life sites.
 - `CNAME` — the custom domain.
