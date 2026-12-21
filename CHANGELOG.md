@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-21
 
+### 15:20 ET
+
+- Add `.page-review` rules for review.jao.life: the page background and link page colours, the header with icon, search box, category chips, review cards with rating stars, the empty state and the single review view with body paragraphs and back link. The rules reuse the link page light and dark tokens and stay in the utilities layer.
+
 ### 14:45 ET
 
 - Add `.jao-banner-count` for the Christmas countdown line at the top of the banner strip: bold white text at 12 px or more, with tighter top padding on short screens and tighter side padding on 240 px phones.

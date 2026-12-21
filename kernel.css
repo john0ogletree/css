@@ -1514,6 +1514,79 @@
     .page-frame .starter-card, .page-frame .ghost-btn, .page-frame .shelf-card { transition: none; }
   }
 
+  /* Reviews page: header, search, filter chips, review cards and single review view. */
+  .page-review {
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: clamp(14px, 4vw, 32px) clamp(12px, 3.8vw, 24px) calc(var(--end-space, 0px) + 18px);
+    background: radial-gradient(70% 34% at 50% 0%, var(--glow-a), transparent 72%), radial-gradient(52% 30% at 100% 18%, var(--glow-b), transparent 72%), var(--bg);
+    color: var(--text-primary);
+    font-family: var(--jao-font-sans);
+    font-size: max(14px, calc(12px + 0.42vw));
+    line-height: 1.55;
+    overflow-x: hidden;
+  }
+  .page-review [hidden] { display: none !important; }
+  .page-review .review-shell { width: 100%; max-width: 720px; margin: 0 auto; }
+  .page-review .review-head { display: flex; align-items: center; gap: clamp(10px, 2.2vw, 18px); margin: 0 0 clamp(16px, 3.4vw, 26px); }
+  .page-review .review-icon { flex: none; display: grid; place-items: center; width: clamp(52px, 11vw, 78px); aspect-ratio: 1; overflow: hidden; border: 1px solid var(--favicon-border); border-radius: clamp(14px, 3vw, 22px); background: var(--favicon-bg); box-shadow: var(--card-shadow); }
+  .page-review .review-icon img { width: 100%; height: 100%; }
+  .page-review .review-head-copy { min-width: 0; }
+  .page-review .review-kicker { margin: 0 0 2px; color: var(--accent); font-size: max(12px, calc(10px + 0.25vw)); font-weight: 700; letter-spacing: 0.14em; line-height: 1.3; text-transform: uppercase; }
+  .page-review .review-title { margin: 0 0 4px; font-size: clamp(32px, 7.4vw, 46px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; }
+  .page-review .review-lead { max-width: 56ch; color: var(--text-secondary); font-size: max(14px, calc(12.5px + 0.35vw)); line-height: 1.5; }
+  .page-review .review-tools { margin: 0 0 12px; }
+  .page-review .review-search { position: relative; display: flex; align-items: center; margin: 0 0 10px; }
+  .page-review .review-search-icon { position: absolute; left: 14px; width: 17px; height: 17px; color: var(--text-secondary); pointer-events: none; }
+  .page-review .review-search-input { -webkit-appearance: none; appearance: none; width: 100%; min-height: 44px; margin: 0; padding: 0 14px 0 40px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--text-primary); font: inherit; font-size: max(12px, calc(12px + 0.16vw)); line-height: 1.3; outline: none; transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease; }
+  .page-review .review-search-input::placeholder { color: var(--text-secondary); opacity: 1; }
+  .page-review .review-search-input:focus { border-color: var(--accent); background: var(--surface-hover); box-shadow: 0 0 0 3px var(--accent-ring); }
+  .page-review .review-filters { justify-content: flex-start; gap: 8px; margin: 0; }
+  .page-review .review-count { margin: 0 0 8px; color: var(--text-secondary); font-size: max(12px, calc(11.4px + 0.14vw)); line-height: 1.4; }
+  .page-review .review-list { display: grid; grid-template-columns: 1fr; gap: 10px; }
+  .page-review .review-card { display: flex; flex-direction: column; gap: 6px; min-width: 0; padding: clamp(12px, 2.4vw, 16px); border: 1px solid var(--border); border-radius: 14px; background: var(--surface); color: var(--text-primary); text-decoration: none; box-shadow: var(--card-shadow); transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease, transform 0.16s ease; }
+  .page-review .review-card:hover { border-color: var(--border-hover); background: var(--surface-hover); box-shadow: var(--card-shadow-hover); transform: translateY(-1px); }
+  .page-review .review-card:active { transform: translateY(0); }
+  .page-review .review-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .page-review .review-card-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+  .page-review .review-badge { display: inline-flex; align-items: center; min-height: 24px; padding: 2px 8px; border: 1px solid var(--badge-border); border-radius: 999px; background: var(--badge-bg); color: var(--badge-text); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; line-height: 1.2; text-transform: uppercase; }
+  .page-review .review-date { color: var(--text-secondary); font-size: 12px; line-height: 1.3; }
+  .page-review .review-card h2, .page-review .review-article-title { overflow-wrap: anywhere; }
+  .page-review .review-card h2 { font-size: max(17px, calc(14.5px + 0.5vw)); font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; }
+  .page-review .review-meta { color: var(--text-secondary); font-size: max(12px, calc(11.2px + 0.18vw)); line-height: 1.35; overflow-wrap: anywhere; }
+  .page-review .review-summary { color: var(--text-secondary); line-height: 1.5; overflow-wrap: anywhere; }
+  .page-review .review-card-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; margin-top: 2px; }
+  .page-review .review-rating { display: inline-flex; align-items: center; gap: 2px; color: var(--accent); font-size: 14px; letter-spacing: 0.06em; line-height: 1.2; white-space: nowrap; }
+  .page-review .review-rating-num { color: var(--text-secondary); font-size: 12px; letter-spacing: 0; }
+  .page-review .review-more { margin-left: auto; color: var(--accent); font-size: max(12px, calc(11.2px + 0.18vw)); font-weight: 700; white-space: nowrap; }
+  .page-review .review-empty { margin: 0; padding: clamp(18px, 4vw, 28px); border: 1px dashed var(--border-hover); border-radius: 16px; background: var(--surface); color: var(--text-secondary); text-align: center; }
+  .page-review .review-empty strong { display: block; margin: 0 0 4px; color: var(--text-primary); font-size: max(16px, calc(14px + 0.4vw)); line-height: 1.3; }
+  .page-review .review-empty span { display: block; max-width: 46ch; margin: 0 auto; }
+  .page-review .review-noscript { max-width: 60ch; margin: 12px auto 0; color: var(--text-secondary); font-size: max(12px, calc(11.4px + 0.14vw)); text-align: center; }
+  .page-review .review-note { margin: clamp(18px, 3.4vw, 24px) 0 0; padding: clamp(12px, 2.5vw, 16px); border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 14px; background: var(--surface); }
+  .page-review .review-note h2 { margin: 0 0 4px; font-size: max(14px, calc(12.5px + 0.3vw)); line-height: 1.3; }
+  .page-review .review-note p { margin: 0; color: var(--text-secondary); font-size: max(13px, calc(11.8px + 0.25vw)); line-height: 1.55; overflow-wrap: anywhere; }
+  .page-review .review-shell-article { max-width: 700px; }
+  .page-review .review-back { display: inline-flex; align-items: center; gap: 4px; min-height: 44px; margin: 0 0 6px; padding: 0 6px; border-radius: 8px; color: var(--text-secondary); font-size: max(13px, calc(12px + 0.2vw)); font-weight: 600; text-decoration: none; }
+  .page-review .review-back:hover { color: var(--accent); }
+  .page-review .review-back:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .page-review .review-article { padding: clamp(16px, 4vw, 30px); border: 1px solid var(--border); border-radius: 18px; background: var(--surface); box-shadow: var(--card-shadow); }
+  .page-review .review-article-head { display: flex; flex-direction: column; gap: 8px; margin: 0 0 clamp(14px, 3vw, 20px); padding: 0 0 clamp(12px, 2.6vw, 18px); border-bottom: 1px solid var(--border); }
+  .page-review .review-article-title { font-size: clamp(27px, 6.2vw, 38px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.12; }
+  .page-review .review-article-rating { font-size: max(16px, calc(14px + 0.4vw)); }
+  .page-review .review-article-body p { margin: 0 0 1em; color: var(--text-primary); font-size: max(15px, calc(13px + 0.4vw)); line-height: 1.68; overflow-wrap: anywhere; }
+  .page-review .review-article-body p:last-child { margin-bottom: 0; }
+  .page-review .review-article-link { margin: clamp(16px, 3vw, 22px) 0 0; padding-top: 12px; border-top: 1px solid var(--border); font-size: max(13px, calc(12px + 0.2vw)); overflow-wrap: anywhere; }
+  .page-review .review-article-link a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.18em; }
+  @media (max-width: 300px) {
+    .page-review .review-head { flex-direction: column; align-items: flex-start; gap: 8px; }
+    .page-review .review-title { font-size: 30px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .page-review .review-card, .page-review .review-search-input { transition: none; }
+    .page-review .review-card:hover { transform: none; }
+  }
+
   /* Banner elements come from banner.js, so these Frame colour rules stay scoped. */
   .page-frame .jao-banner-text,
   .page-frame .jao-banner-close { color: #ffffff; }
