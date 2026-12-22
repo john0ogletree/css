@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-21
 
+### 23:58 ET
+
+- Remove the unused `.page-review .review-note` rules after the "How I review" box was removed from review.jao.life.
+
 ### 23:45 ET
 
 - Add `.review-card-cover` and `.review-article-cover` styles under `.page-review`, so review cover art keeps a 16:9 shape and rounded edges on the card and at the top of the review. Note the cover art in the README.
