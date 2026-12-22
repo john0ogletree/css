@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-21
 
+### 23:45 ET
+
+- Add `.review-card-cover` and `.review-article-cover` styles under `.page-review`, so review cover art keeps a 16:9 shape and rounded edges on the card and at the top of the review. Note the cover art in the README.
+
 ### 23:25 ET
 
 - Add `.review-article-summary` and heading and bullet list styles for the single review view under `.page-review`. Make the last list end without extra bottom space, and note the summary, headings and lists in the README.

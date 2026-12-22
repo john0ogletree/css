@@ -1548,6 +1548,7 @@
   .page-review .review-card:hover { border-color: var(--border-hover); background: var(--surface-hover); box-shadow: var(--card-shadow-hover); transform: translateY(-1px); }
   .page-review .review-card:active { transform: translateY(0); }
   .page-review .review-card:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+  .page-review .review-card-cover { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 10px; background: var(--surface-hover); object-fit: cover; }
   .page-review .review-card-top { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
   .page-review .review-badge { display: inline-flex; align-items: center; min-height: 24px; padding: 2px 8px; border: 1px solid var(--badge-border); border-radius: 999px; background: var(--badge-bg); color: var(--badge-text); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; line-height: 1.2; text-transform: uppercase; }
   .page-review .review-date { color: var(--text-secondary); font-size: 12px; line-height: 1.3; }
@@ -1572,6 +1573,8 @@
   .page-review .review-back:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
   .page-review .review-article { padding: clamp(16px, 4vw, 30px); border: 1px solid var(--border); border-radius: 18px; background: var(--surface); box-shadow: var(--card-shadow); }
   .page-review .review-article-head { display: flex; flex-direction: column; gap: 8px; margin: 0 0 clamp(14px, 3vw, 20px); padding: 0 0 clamp(12px, 2.6vw, 18px); border-bottom: 1px solid var(--border); }
+  .page-review .review-article-cover { margin: 0 0 clamp(16px, 3vw, 22px); overflow: hidden; border: 1px solid var(--border); border-radius: 12px; background: var(--surface-hover); }
+  .page-review .review-article-cover img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
   .page-review .review-article-title { font-size: clamp(27px, 6.2vw, 38px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.12; }
   .page-review .review-article-summary { margin: 0; color: var(--text-secondary); font-size: max(16px, calc(14px + 0.45vw)); line-height: 1.5; overflow-wrap: anywhere; }
   .page-review .review-article-rating { font-size: max(16px, calc(14px + 0.4vw)); }
