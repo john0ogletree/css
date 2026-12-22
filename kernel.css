@@ -1573,9 +1573,15 @@
   .page-review .review-article { padding: clamp(16px, 4vw, 30px); border: 1px solid var(--border); border-radius: 18px; background: var(--surface); box-shadow: var(--card-shadow); }
   .page-review .review-article-head { display: flex; flex-direction: column; gap: 8px; margin: 0 0 clamp(14px, 3vw, 20px); padding: 0 0 clamp(12px, 2.6vw, 18px); border-bottom: 1px solid var(--border); }
   .page-review .review-article-title { font-size: clamp(27px, 6.2vw, 38px); font-weight: 700; letter-spacing: -0.02em; line-height: 1.12; }
+  .page-review .review-article-summary { margin: 0; color: var(--text-secondary); font-size: max(16px, calc(14px + 0.45vw)); line-height: 1.5; overflow-wrap: anywhere; }
   .page-review .review-article-rating { font-size: max(16px, calc(14px + 0.4vw)); }
   .page-review .review-article-body p { margin: 0 0 1em; color: var(--text-primary); font-size: max(15px, calc(13px + 0.4vw)); line-height: 1.68; overflow-wrap: anywhere; }
-  .page-review .review-article-body p:last-child { margin-bottom: 0; }
+  .page-review .review-article-body h2 { margin: 1.6em 0 0.6em; color: var(--text-primary); font-size: max(19px, calc(15.5px + 0.65vw)); font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; overflow-wrap: anywhere; }
+  .page-review .review-article-body h2:first-child { margin-top: 0; }
+  .page-review .review-article-body ul { margin: 0 0 1em; padding-left: 1.25em; }
+  .page-review .review-article-body li { margin: 0 0 0.55em; color: var(--text-primary); font-size: max(15px, calc(13px + 0.4vw)); line-height: 1.68; overflow-wrap: anywhere; }
+  .page-review .review-article-body li:last-child { margin-bottom: 0; }
+  .page-review .review-article-body p:last-child, .page-review .review-article-body ul:last-child { margin-bottom: 0; }
   .page-review .review-article-link { margin: clamp(16px, 3vw, 22px) 0 0; padding-top: 12px; border-top: 1px solid var(--border); font-size: max(13px, calc(12px + 0.2vw)); overflow-wrap: anywhere; }
   .page-review .review-article-link a { color: var(--accent); text-decoration: underline; text-underline-offset: 0.18em; }
   @media (max-width: 300px) {

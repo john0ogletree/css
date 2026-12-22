@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-21
 
+### 23:25 ET
+
+- Add `.review-article-summary` and heading and bullet list styles for the single review view under `.page-review`. Make the last list end without extra bottom space, and note the summary, headings and lists in the README.
+
 ### 15:20 ET
 
 - Add `.page-review` rules for review.jao.life: the page background and link page colours, the header with icon, search box, category chips, review cards with rating stars, the empty state and the single review view with body paragraphs and back link. The rules reuse the link page light and dark tokens and stay in the utilities layer.
