@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-23
 
+### 21:20 ET
+
+- Add `.review-article-title-row` under `.page-review`, so the review title and the Share this review button share one row. The title shrinks and the button wraps below when the row is full. Remove the space and border from `.review-article-share`.
+
 ### 21:15 ET
 
 - Move the `.review-article-share` row to the top of each review article: a bottom border and space below it, in place of the top border and space above.
