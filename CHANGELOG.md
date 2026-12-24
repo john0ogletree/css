@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-24
 
+### 18:20 ET
+
+- Move `site.js` to the `js` repo at js.jao.life. Remove the file and its README entry, and update the README to load `https://js.jao.life/site.js?v=1` and allow `https://js.jao.life` in `script-src`.
+
 ### 18:05 ET
 
 - Make the Storyline preview panel on wide screens hug the stage: its width follows the stage cap and padding, and it sits centered in the workspace column. On screens under 900 px it still spans the column. Update the README.

@@ -3,7 +3,6 @@
 The shared stylesheet for the jao.life sites, served at [css.jao.life](https://css.jao.life).
 
 - `kernel.css` — the single global utility-first stylesheet. It holds base tokens, reset and focus rules, banner styles (including `.jao-banner-count` for the December countdown line), state hooks, shared components (`.badge`, `.privacy-foot`, `.site-foot`, `.theme-switch`, `.site-btn`, `.filter-chip`, `.contact-bar`, `.error-page`, `.updates-page`) and single-purpose utility classes for every page. The `.page-review` rules style the review site at review.jao.life.
-- `site.js` — the shared page helpers: the Auto/Light/Dark theme switch, copy buttons, share buttons and print buttons. The theme choice is stored in the browser only, under `jao-theme` in local storage, and is never sent anywhere.
 - `404.html` — the shared not-found page for the jao.life sites.
 - `CNAME` — the custom domain.
 
@@ -17,7 +16,7 @@ Load the shared stylesheet on every page:
 
 Allow it in the content security policy: `style-src https://css.jao.life 'unsafe-inline'`. Video also loads its own `player.css`, so its policy keeps `'self'` too.
 
-Load the shared helpers on every page with `<script src="https://css.jao.life/site.js"></script>` in the head, after the stylesheet, and allow `https://css.jao.life` in `script-src`. The script adds the Auto, Light and Dark buttons to the page footer and handles `[data-copy]`, `[data-share]` and `[data-print]` buttons. With no script the pages still work and follow the device theme.
+Load the shared helpers on every page with `<script src="https://js.jao.life/site.js?v=1"></script>` in the head, after the stylesheet, and allow `https://js.jao.life` in `script-src`. The helpers live in the `js` repo at js.jao.life. The script adds the Auto, Light and Dark buttons to the page footer and handles `[data-copy]`, `[data-share]` and `[data-print]` buttons. With no script the pages still work and follow the device theme.
 
 ## Page styles
 
