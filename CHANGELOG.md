@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-24
 
+### 16:45 ET
+
+- Make the Storyline layout in `kernel.css` more compact: a smaller masthead and title, studio bar, starter cards, editor, preview stage, downloads and shelf, with tighter gaps, padding and radii and a slightly narrower page. Text stays at 12 px or larger and tap targets stay at 44 px or larger. Update the README.
+
 ### 11:03 ET
 
 - Make the Storyline masthead title rule more specific so the large serif title shows at full size, and lower the editor heading size on small screens so it fits on one line.
