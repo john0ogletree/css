@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-24
 
+### 10:58 ET
+
+- Give Storyline a clearly new look in `kernel.css`: new light and dark colour tokens with a serif display font, an ink masthead and preview panel, a warm paper backdrop, cream editor and shelf cards, serif titles, field labels and textarea, round platform buttons, pill segmented controls, ghost buttons and download buttons, and a lime primary download button. Update the README.
+
 ### 09:29 ET
 
 - Refresh the Storyline page look in `kernel.css`: new light and dark colour tokens, soft gradient backdrop, glass studio bar, sticky preview, rounded card panels, pill segmented controls and buttons, restyled fields, platform icons, theme swatches, downloads and shelf. Update the README.
