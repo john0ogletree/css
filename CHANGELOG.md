@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-24
 
+### 11:03 ET
+
+- Make the Storyline masthead title rule more specific so the large serif title shows at full size, and lower the editor heading size on small screens so it fits on one line.
+
 ### 10:58 ET
 
 - Give Storyline a clearly new look in `kernel.css`: new light and dark colour tokens with a serif display font, an ink masthead and preview panel, a warm paper backdrop, cream editor and shelf cards, serif titles, field labels and textarea, round platform buttons, pill segmented controls, ghost buttons and download buttons, and a lime primary download button. Update the README.

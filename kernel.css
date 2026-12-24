@@ -1699,7 +1699,7 @@
   }
   .page-storyline .brand-mark > rect { fill: var(--brand-tile); }
   .page-storyline .brand-mark > path { stroke: var(--brand-ink); }
-  .page-storyline .masthead h1 {
+  .page-storyline .masthead .brand h1 {
     margin: 0;
     color: var(--hero-ink);
     font-family: var(--jao-font-display);
@@ -1876,7 +1876,7 @@
   }
   .page-storyline .field-head label[for="updateText"] {
     font-family: var(--jao-font-display);
-    font-size: clamp(21px, 2.1vw, 28px);
+    font-size: clamp(20px, 2.1vw, 28px);
     font-weight: 700;
     letter-spacing: -0.02em;
     line-height: 1.15;
