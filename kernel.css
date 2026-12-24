@@ -1829,7 +1829,10 @@
     align-items: center;
     justify-content: flex-start;
     gap: 10px;
-    justify-self: stretch;
+    /* On wide screens the panel hugs the stage, whose width depends on the
+       viewport height, so both use the same cap. */
+    justify-self: center;
+    width: min(100%, calc(max(220px, min(310px, (100vh - 200px) * 0.5625)) + 2 * clamp(10px, 1.3vw, 14px) + 2px));
     min-width: 0;
     padding: clamp(10px, 1.3vw, 14px);
     border: 1px solid var(--hero-border);
@@ -2082,7 +2085,7 @@
   .page-storyline .site-foot { margin-top: clamp(14px, 1.8vw, 22px); border-color: var(--border); }
   @media (max-width: 899px) {
     .page-storyline .workspace { grid-template-columns: 1fr; }
-    .page-storyline .preview { position: static; top: auto; padding: 12px; }
+    .page-storyline .preview { position: static; top: auto; justify-self: stretch; width: 100%; padding: 12px; }
     .page-storyline .stage { max-width: min(100%, 320px); }
   }
   @media (max-width: 560px) {
