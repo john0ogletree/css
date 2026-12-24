@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-23
 
+### 21:15 ET
+
+- Move the `.review-article-share` row to the top of each review article: a bottom border and space below it, in place of the top border and space above.
+
 ### 20:40 ET
 
 - Add `.review-article-share` under `.page-review` for the Share this review row at the end of each review article, and note it in the README.
