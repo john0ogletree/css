@@ -2,6 +2,12 @@
 
 Notable changes to the shared stylesheet at css.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-24
+
+### 09:05 ET
+
+- Rename the Frame page styles to Storyline: `.page-frame` to `.page-storyline` and `.motion-off-frame` to `.motion-off-storyline`. Update the README.
+
 ## 2026-12-23
 
 ### 21:40 ET
