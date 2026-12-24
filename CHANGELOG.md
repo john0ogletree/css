@@ -2,6 +2,12 @@
 
 Notable changes to the shared stylesheet at css.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-23
+
+### 20:40 ET
+
+- Add `.review-article-share` under `.page-review` for the Share this review row at the end of each review article, and note it in the README.
+
 ## 2026-12-22
 
 ### 01:12 ET
