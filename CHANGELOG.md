@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-24
 
+### 09:29 ET
+
+- Refresh the Storyline page look in `kernel.css`: new light and dark colour tokens, soft gradient backdrop, glass studio bar, sticky preview, rounded card panels, pill segmented controls and buttons, restyled fields, platform icons, theme swatches, downloads and shelf. Update the README.
+
 ### 09:05 ET
 
 - Rename the Frame page styles to Storyline: `.page-frame` to `.page-storyline` and `.motion-off-frame` to `.motion-off-storyline`. Update the README.
