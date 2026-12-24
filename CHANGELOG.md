@@ -4,6 +4,11 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-23
 
+### 21:40 ET
+
+- Add `.page-review` styles for the new review features: `.review-card-link` (card text link beside the Share button), `.review-search-key` (`/` key chip), `.review-month` (month and Best of headings), `.review-empty .site-btn` (Clear search), `.review-progress` (reading progress bar), `.review-spoiler` (spoiler fold), `.review-scores` (score-by-part table), `.review-article-actions` (Copy review and Share image), `.review-article-nav` (previous and next links), `.review-related` (related reviews), `.review-reading` (listening outline), `.review-best-group` (Best of groups), `.text-size-switch` and the Small and Large text size rules.
+- Add print styles for the review pages, so buttons, navigation and the banner stay off paper, and note the new pieces in the README.
+
 ### 21:20 ET
 
 - Add `.review-article-title-row` under `.page-review`, so the review title and the Share this review button share one row. The title shrinks and the button wraps below when the row is full. Remove the space and border from `.review-article-share`.
