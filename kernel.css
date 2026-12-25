@@ -1475,8 +1475,8 @@
   .page-storyline .starter-meta { font-size: 12px; line-height: 1.3; color: var(--muted); }
   .page-storyline .field-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .page-storyline .preview-switch { display: flex; justify-content: center; }
-  .page-storyline .guide { --trim: 28.90625%; } /* Top and bottom of the 9:16 story outside the 4:3 safe zone. */
-  .page-storyline .stage.stage-feed { aspect-ratio: 4 / 3; }
+  .page-storyline .guide { --trim: 12.5%; } /* Top and bottom of the 9:16 story outside the 3:4 safe zone. */
+  .page-storyline .stage.stage-feed { aspect-ratio: 3 / 4; }
   .page-storyline .stage-feed canvas { position: absolute; top: 50%; left: 0; width: 100%; height: auto; transform: translateY(-50%); }
   .page-storyline .stage-feed .context-layer { display: none; }
   .page-storyline .context-layer { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; justify-content: space-between; padding: 9px 9px 11px; pointer-events: none; color: #ffffff; font-family: var(--jao-font-sans); }

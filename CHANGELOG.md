@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-24
 
+### 20:43 ET
+
+- Switch the Storyline guide trim to 12.5% and the feed stage to `aspect-ratio: 3 / 4` for the 1080 × 1440 safe zone. The canvas stays centered, so the feed preview shows the middle 3:4 band. Update the README.
+
 ### 20:24 ET
 
 - Change the Storyline feed stage and crop to 4:3. Set `.page-storyline .stage.stage-feed` to `aspect-ratio: 4 / 3`, center the canvas vertically so the feed shows the middle 1080 × 810 safe zone, and set the guide trim to 28.90625% on `.page-storyline .guide`. Remove the old one-off trim utility. Update the README.
