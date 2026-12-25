@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-24
 
+### 20:56 ET
+
+- Restore the Storyline guide trim to 14.84375% and the feed stage to `aspect-ratio: 4 / 5` for the 1080 × 1350 safe zone, matching Instagram's 4:5 feed crop frame. The canvas stays centered, so the feed preview shows the middle 4:5 band. Update the README.
+
 ### 20:43 ET
 
 - Switch the Storyline guide trim to 12.5% and the feed stage to `aspect-ratio: 3 / 4` for the 1080 × 1440 safe zone. The canvas stays centered, so the feed preview shows the middle 3:4 band. Update the README.
