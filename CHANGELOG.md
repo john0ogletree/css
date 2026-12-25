@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-24
 
+### 20:24 ET
+
+- Change the Storyline feed stage and crop to 4:3. Set `.page-storyline .stage.stage-feed` to `aspect-ratio: 4 / 3`, center the canvas vertically so the feed shows the middle 1080 × 810 safe zone, and set the guide trim to 28.90625% on `.page-storyline .guide`. Remove the old one-off trim utility. Update the README.
+
 ### 18:20 ET
 
 - Move `site.js` to the `js` repo at js.jao.life. Remove the file and its README entry, and update the README to load `https://js.jao.life/site.js?v=1` and allow `https://js.jao.life` in `script-src`.

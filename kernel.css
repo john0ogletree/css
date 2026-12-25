@@ -1269,7 +1269,6 @@
   .bg-0b0d0c.bg-0b0d0c { background: #0b0d0c; }
   .shadow-0-0-0-1px-var-border-var-shadow.shadow-0-0-0-1px-var-border-var-shadow { box-shadow: 0 0 0 1px var(--border), var(--shadow); }
   .h-100pct-3.h-100pct-3 { height: 100%; }
-  .trim-14-84375pct.trim-14-84375pct { --trim: 14.84375%; }
   .inset-0.inset-0 { inset: 0; }
   .bg-rgba-8-10-9-0-6.bg-rgba-8-10-9-0-6 { background: rgba(8, 10, 9, 0.6); }
   .top-0.top-0 { top: 0; }
@@ -1476,8 +1475,9 @@
   .page-storyline .starter-meta { font-size: 12px; line-height: 1.3; color: var(--muted); }
   .page-storyline .field-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
   .page-storyline .preview-switch { display: flex; justify-content: center; }
-  .page-storyline .stage.stage-feed { aspect-ratio: 4 / 5; }
-  .page-storyline .stage-feed canvas { position: absolute; top: -21.1111%; left: 0; width: 100%; height: auto; }
+  .page-storyline .guide { --trim: 28.90625%; } /* Top and bottom of the 9:16 story outside the 4:3 safe zone. */
+  .page-storyline .stage.stage-feed { aspect-ratio: 4 / 3; }
+  .page-storyline .stage-feed canvas { position: absolute; top: 50%; left: 0; width: 100%; height: auto; transform: translateY(-50%); }
   .page-storyline .stage-feed .context-layer { display: none; }
   .page-storyline .context-layer { position: absolute; inset: 0; z-index: 2; display: flex; flex-direction: column; justify-content: space-between; padding: 9px 9px 11px; pointer-events: none; color: #ffffff; font-family: var(--jao-font-sans); }
   .page-storyline .context-top { display: flex; align-items: center; gap: 6px; min-width: 0; }
