@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-26
 
+### 18:55 ET
+
+- Add `.mcu-links`, `.mcu-list`, `.mcu-item`, `.mcu-order`, `.mcu-body`, `.mcu-title`, `.mcu-year`, `.mcu-tag` and `.mcu-meta` rules under `.search-page` for the MCU lineup page at `search.jao.life/mcu.html`: the numbered release-order list in one column at every width, with 44 px title links, an `Added` tag for films beyond the IMDb list and an accent border on the targeted film. Update the README.
+
 ### 18:25 ET
 
 - Add `.search-page` token blocks and rules for search.jao.life: the title, the pill search box with its `/` key chip and clear button, the result cards with a marked snippet, the empty state and the footer, in light and dark colours. Text stays at 12 px or larger, the search box, clear button and result links are at least 44 px tall, and the results are one column at every width. Update the README.
