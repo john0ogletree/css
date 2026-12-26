@@ -1548,6 +1548,14 @@
   .search-page .search-result-snippet { color: var(--text-secondary); font-size: max(13px, calc(12px + 0.16vw)); line-height: 1.45; overflow-wrap: anywhere; }
   .search-page .search-result-snippet mark { padding: 0 1px; border-radius: 3px; background: var(--accent-soft); color: inherit; }
   .search-page .search-empty { margin: 16px 0 0; padding: 16px; border: 1px dashed var(--line); border-radius: 12px; color: var(--text-secondary); text-align: center; }
+  .search-page .search-mcu[hidden], .search-page .search-other-title[hidden] { display: none; }
+  .search-page .search-mcu { margin: 14px 0 0; }
+  .search-page .search-saga { margin: 0 0 12px; }
+  .search-page .search-saga-title { margin: 0 0 2px; font-size: max(19px, calc(16px + 0.5vw)); font-weight: 700; line-height: 1.25; }
+  .search-page .search-phase { margin: 10px 0 0; }
+  .search-page .search-phase-title { margin: 0 0 6px; color: var(--text-secondary); font-size: max(12px, calc(11.4px + 0.14vw)); font-weight: 700; letter-spacing: 0.06em; line-height: 1.3; text-transform: uppercase; }
+  .search-page .search-group-results { margin: 0; }
+  .search-page .search-other-title { margin: 20px 0 0; font-size: max(16px, calc(14px + 0.4vw)); font-weight: 650; line-height: 1.3; }
   .search-page a { text-underline-offset: 0.18em; }
   .search-page .search-lead a { color: var(--text-primary); }
   .search-page .mcu-links { display: flex; flex-wrap: wrap; gap: 0 4px; margin: 6px 0 0; padding: 0; list-style: none; }

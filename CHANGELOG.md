@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-26
 
+### 19:15 ET
+
+- Add `.search-mcu`, `.search-saga`, `.search-saga-title`, `.search-phase`, `.search-phase-title`, `.search-group-results` and `.search-other-title` rules under `.search-page`, so search.jao.life shows MCU film results grouped under saga and phase headings, in one column at every width. Update the README.
+
 ### 18:55 ET
 
 - Add `.mcu-links`, `.mcu-list`, `.mcu-item`, `.mcu-order`, `.mcu-body`, `.mcu-title`, `.mcu-year`, `.mcu-tag` and `.mcu-meta` rules under `.search-page` for the MCU lineup page at `search.jao.life/mcu.html`: the numbered release-order list in one column at every width, with 44 px title links, an `Added` tag for films beyond the IMDb list and an accent border on the targeted film. Update the README.
