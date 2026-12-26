@@ -1661,6 +1661,7 @@
   .page-storyline.page-storyline {
     padding: 0;
     background:
+      linear-gradient(180deg, var(--tint-a, transparent), var(--tint-b, transparent) 55%, transparent 78%),
       radial-gradient(56% 34% at 4% -6%, var(--glow-a), transparent 70%),
       radial-gradient(52% 36% at 100% 8%, var(--glow-b), transparent 72%),
       var(--bg);
@@ -2107,6 +2108,252 @@
     .page-storyline .download, .page-storyline .platform, .page-storyline .seg { transition: none; }
     .page-storyline .starter-card:hover, .page-storyline .shelf-card:hover,
     .page-storyline .download:hover:not(:disabled), .page-storyline .platform:hover { transform: none; }
+  }
+  /* Storyline: one paper-and-ink look. The preview canvas is the only dark object. */
+  .page-storyline .masthead {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--border);
+    box-shadow: var(--card-shadow);
+  }
+  .page-storyline .masthead .brand h1 { color: var(--text); }
+  .page-storyline .topbar .badge {
+    border-color: var(--border-strong);
+    background: var(--accent-soft);
+    color: var(--accent);
+  }
+  .page-storyline .studio-bar { background: var(--surface-2); border-color: var(--border); }
+  .page-storyline .studio-avatar { background: var(--accent); color: var(--accent-ink); }
+  .page-storyline .studio-title { color: var(--text); }
+  .page-storyline .studio-handle, .page-storyline .studio-note { color: var(--muted); }
+  .page-storyline .lede { color: var(--muted); }
+  .page-storyline .preview {
+    background: var(--surface-2);
+    color: var(--text);
+    border-color: var(--border);
+    box-shadow: var(--card-shadow);
+  }
+  .page-storyline .preview .segmented { border-color: var(--border); background: var(--surface); }
+  .page-storyline .preview .seg { color: var(--muted); }
+  .page-storyline .preview .seg:hover { color: var(--text); }
+  .page-storyline .preview .seg[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); box-shadow: none; }
+  .page-storyline .preview-note { color: var(--muted); }
+
+  /* Storyline: soft phone frame, small 4:5 badge, rule-of-thirds grid and zoom. */
+  .page-storyline .stage {
+    --trim: 14.84375%;
+    border-radius: 26px;
+    box-shadow: 0 22px 44px -24px rgba(0, 0, 0, 0.55), 0 0 0 1px var(--border-strong);
+  }
+  .page-storyline .safe-outline { border: 1px solid rgba(255, 255, 255, 0.55); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.25); }
+  .page-storyline .guide-badge {
+    position: absolute;
+    top: var(--trim);
+    left: 10px;
+    transform: translateY(6px);
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: rgba(6, 8, 7, 0.72);
+    color: #ffffff;
+    font-family: var(--jao-font-sans);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.3;
+    white-space: nowrap;
+  }
+  .page-storyline .grid-overlay { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+  .page-storyline .grid-overlay[hidden] { display: none; }
+  .page-storyline .grid-overlay span { position: absolute; background: rgba(255, 255, 255, 0.42); box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.22); }
+  .page-storyline .grid-overlay .gv { top: 0; bottom: 0; width: 1px; }
+  .page-storyline .grid-overlay .gv1 { left: 33.333%; }
+  .page-storyline .grid-overlay .gv2 { left: 66.666%; }
+  .page-storyline .grid-overlay .gh { left: 0; right: 0; height: 1px; }
+  .page-storyline .grid-overlay .gh1 { top: 33.333%; }
+  .page-storyline .grid-overlay .gh2 { top: 66.666%; }
+  .page-storyline .stage.zoom-2 canvas {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 100%;
+    height: auto;
+    transform: translate(-50%, -50%) scale(2);
+  }
+  .page-storyline .stage.zoom-2 .guide,
+  .page-storyline .stage.zoom-2 .grid-overlay,
+  .page-storyline .stage.zoom-2 .context-layer,
+  .page-storyline .stage.zoom-2 .starter-overlay { display: none !important; }
+
+  /* Storyline: the edge of the 4:5 box is the Story and Feed switch. */
+  .page-storyline .safe-handle {
+    position: absolute;
+    top: calc(100% - var(--trim) + var(--drag-shift, 0px));
+    left: 50%;
+    z-index: 3;
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 44px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    transform: translate(-50%, -50%);
+    cursor: ns-resize;
+    touch-action: none;
+  }
+  .page-storyline .stage-feed .safe-handle { top: calc(100% - 24px + var(--drag-shift, 0px)); }
+  .page-storyline .safe-handle-grip {
+    width: 40px;
+    height: 5px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9);
+    box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.35), 0 2px 6px rgba(0, 0, 0, 0.4);
+    transition: background-color 0.15s ease, width 0.15s ease;
+  }
+  .page-storyline .safe-handle:hover .safe-handle-grip,
+  .page-storyline .safe-handle.drag-ok .safe-handle-grip,
+  .page-storyline .stage.dragging .safe-handle-grip { background: var(--accent); width: 52px; }
+  .page-storyline .safe-handle:focus-visible { outline: 3px solid var(--accent); outline-offset: -3px; }
+
+  /* Storyline: compact preview tools under the frame. */
+  .page-storyline .stage-tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+  }
+  .page-storyline .tool-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 12px;
+    border: 1px solid var(--border-strong);
+    border-radius: 999px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    line-height: 1;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  }
+  .page-storyline .tool-btn:hover { border-color: var(--text); }
+  .page-storyline .tool-btn[aria-pressed="true"] { border-color: transparent; background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+  .page-storyline .tool-btn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  /* Storyline: starter cards show inside the preview until the post has words. */
+  .page-storyline .starter-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 4;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 14px 10px;
+    background: linear-gradient(180deg, rgba(6, 8, 7, 0.5), rgba(6, 8, 7, 0.82));
+    color: #ffffff;
+    text-align: center;
+  }
+  .page-storyline .starter-overlay[hidden] { display: none; }
+  .page-storyline .starter-overlay-title {
+    margin: 0;
+    color: #ffffff;
+    font-family: var(--jao-font-display);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .page-storyline .starter-overlay .starter-row { width: 100%; margin: 0; padding: 2px 2px 6px; }
+  .page-storyline .starter-overlay .starter-card {
+    flex: 0 0 132px;
+    min-height: 84px;
+    padding: 8px;
+    gap: 4px;
+    border-radius: 12px;
+    box-shadow: none;
+  }
+  .page-storyline .starter-overlay .starter-thumb { height: 34px; font-size: 14px; border-radius: 8px; }
+  .page-storyline .starter-overlay .starter-name { font-size: 13px; }
+  .page-storyline .starter-overlay .starter-meta { font-size: 12px; }
+
+  /* Storyline: editor tabs on phones, so the preview and the controls stay close. */
+  .page-storyline .editor-tabs { display: none; gap: 4px; padding: 4px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface-2); }
+  .page-storyline .editor-tab {
+    flex: 1 1 0;
+    min-height: 44px;
+    padding: 0 12px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--muted);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 650;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .page-storyline .editor-tab[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+  .page-storyline .editor-tab:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .page-storyline .shelf-chips { display: flex; gap: 8px; margin: 0 -2px; padding: 2px; overflow-x: auto; scrollbar-width: thin; }
+  .page-storyline .shelf-chips[hidden] { display: none; }
+  .page-storyline .shelf-chip {
+    flex: none;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    overflow: hidden;
+    border: 1px solid var(--border-strong);
+    border-radius: 10px;
+    background: var(--surface-2);
+    cursor: pointer;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .page-storyline .shelf-chip:hover { border-color: var(--text); }
+  .page-storyline .shelf-chip:active { transform: scale(0.96); }
+  .page-storyline .shelf-chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+  .page-storyline .shelf-chip img { display: block; width: 100%; height: 100%; object-fit: cover; }
+  .page-storyline .shelf-chip-empty { display: grid; place-items: center; width: 100%; height: 100%; color: var(--muted); font-size: 12px; font-weight: 700; }
+
+  /* Storyline: the tip is a small round button above the deadline strip. */
+  .page-storyline .tip-fab {
+    pointer-events: auto;
+    display: grid;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    margin: 0 10px 8px 0;
+    padding: 0;
+    border: 1px solid var(--border-strong);
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--accent);
+    box-shadow: 0 10px 24px -12px rgba(0, 0, 0, 0.45);
+    cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+  }
+  .page-storyline .tip-fab svg { display: block; width: 24px; height: 24px; }
+  .page-storyline .tip-fab:hover { background: var(--surface-2); }
+  .page-storyline .tip-fab:active { transform: scale(0.96); }
+  .page-storyline .tip-fab:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+  @media (max-width: 899px) {
+    .page-storyline .editor-tabs { display: flex; }
+    .page-storyline .editor > [data-panel]:not([data-active="true"]) { display: none; }
+  }
+  @media (max-height: 360px) {
+    .page-storyline .tip-fab { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .page-storyline .safe-handle-grip, .page-storyline .tool-btn, .page-storyline .shelf-chip, .page-storyline .tip-fab { transition: none; }
   }
 }
 

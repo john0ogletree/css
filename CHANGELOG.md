@@ -2,6 +2,12 @@
 
 Notable changes to the shared stylesheet at css.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
+## 2026-12-26
+
+### 16:25 ET
+
+- Restyle the Storyline studio with one paper-and-ink look on the masthead, studio bar, preview panel and controls, plus a canvas-theme tint on the page backdrop. Add the soft stage frame, small `4:5` guide badge, rule-of-thirds grid overlay, 2× zoom, the drag handle on the 4:5 edge, the starter overlay inside the stage, phone editor tabs, the shelf thumbnail strip and the round tip button. Update the README.
+
 ## 2026-12-24
 
 ### 20:56 ET
