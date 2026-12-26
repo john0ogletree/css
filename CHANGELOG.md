@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-26
 
+### 17:15 ET
+
+- Keep grids in the same columns at every width. On phones the Storyline workspace keeps the editor and preview side by side, and the Storyline field pairs and download buttons keep two columns. Remove the one-column `max-w-300:grid-cols-2`, `max-w-300:gap-21`, `max-w-300:mb-10` and `max-w-480:grid-template-columns-1fr` rules. Update the README.
+
 ### 16:25 ET
 
 - Restyle the Storyline studio with one paper-and-ink look on the masthead, studio bar, preview panel and controls, plus a canvas-theme tint on the page backdrop. Add the soft stage frame, small `4:5` guide badge, rule-of-thirds grid overlay, 2× zoom, the drag handle on the 4:5 edge, the starter overlay inside the stage, phone editor tabs, the shelf thumbnail strip and the round tip button. Update the README.

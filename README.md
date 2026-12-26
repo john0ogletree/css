@@ -37,7 +37,6 @@ Screen, print, motion and colour-scheme rules use colon variants. Keep the base 
 | `max-w-240:` | width is 240 px or less |
 | `max-w-239:` | width is 239 px or less |
 | `max-w-300:` | width is 300 px or less |
-| `max-w-480:` | width is 480 px or less |
 | `max-h-480:` | height is 480 px or less |
 | `max-h-360:` | height is 360 px or less |
 | `min-w-600:` | width is 600 px or more |
