@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-26
 
+### 18:25 ET
+
+- Add `.search-page` token blocks and rules for search.jao.life: the title, the pill search box with its `/` key chip and clear button, the result cards with a marked snippet, the empty state and the footer, in light and dark colours. Text stays at 12 px or larger, the search box, clear button and result links are at least 44 px tall, and the results are one column at every width. Update the README.
+
 ### 17:15 ET
 
 - Keep grids in the same columns at every width. On phones the Storyline workspace keeps the editor and preview side by side, and the Storyline field pairs and download buttons keep two columns. Remove the one-column `max-w-300:grid-cols-2`, `max-w-300:gap-21`, `max-w-300:mb-10` and `max-w-480:grid-template-columns-1fr` rules. Update the README.
