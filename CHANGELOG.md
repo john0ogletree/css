@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### 18:00 ET
+
+- Add `.search-wip` under `.search-page` for the work in progress notice on the search, film, cast member and other work pages at `search.jao.life`. Update the README.
+
+## 2026-12-27
+
 ### 17:45 ET
 
 - Add `.film-cast-role` under `.search-page` for the role line in the cast list on the other work page at `search.jao.life/work.html`.

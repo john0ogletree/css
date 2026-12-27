@@ -1524,6 +1524,7 @@
   }
   .search-page h1 { margin: 0 0 6px; font-size: clamp(26px, 6vw, 38px); line-height: 1.15; }
   .search-page .search-lead { margin: 0 0 14px; max-width: 60ch; color: var(--text-secondary); }
+  .search-page .search-wip { margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text-primary); font-size: max(14px, calc(12.5px + 0.3vw)); line-height: 1.45; }
   .search-page .search-box { position: relative; display: flex; align-items: center; }
   .search-page .search-box-icon { position: absolute; left: 14px; width: 18px; height: 18px; color: var(--text-secondary); pointer-events: none; }
   .search-page .search-box-input { -webkit-appearance: none; appearance: none; width: 100%; min-height: 48px; margin: 0; padding: 0 50px 0 42px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text-primary); font: inherit; font-size: max(15px, calc(13px + 0.35vw)); line-height: 1.3; outline: none; transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease; }
