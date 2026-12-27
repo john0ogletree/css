@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### 09:12 ET
+
+- Add `.site-wip` for the work in progress notice on jao.life, review.jao.life, updates.jao.life and privacy.jao.life. Update the README.
+
+## 2026-12-27
+
 ### 18:00 ET
 
 - Add `.search-wip` under `.search-page` for the work in progress notice on the search, film, cast member and other work pages at `search.jao.life`. Update the README.
