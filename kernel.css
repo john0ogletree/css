@@ -1572,6 +1572,17 @@
   .search-page .film-cast-item { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
   .search-page .film-cast-name { font-size: max(14px, calc(12.5px + 0.3vw)); font-weight: 700; line-height: 1.4; }
   .search-page .film-cast-other { color: var(--text-secondary); font-size: max(13px, calc(12px + 0.18vw)); line-height: 1.5; }
+  .search-page a.film-cast-name { display: inline-flex; align-items: center; align-self: flex-start; min-height: 44px; color: var(--text-primary); text-decoration: underline; text-underline-offset: 0.18em; }
+  .search-page a.film-cast-name:hover { color: var(--text-primary); text-decoration-thickness: 2px; }
+  .search-page .person-body[hidden] { display: none; }
+  .search-page .person-section { margin: 20px 0 0; }
+  .search-page .person-section[hidden] { display: none; }
+  .search-page .person-section h2 { margin: 0 0 8px; font-size: max(17px, calc(15px + 0.35vw)); line-height: 1.25; }
+  .search-page .person-list { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; }
+  .search-page .person-item { padding: 2px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); font-size: max(14px, calc(12.5px + 0.3vw)); line-height: 1.45; }
+  .search-page .person-item a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text-primary); font-weight: 600; text-decoration: underline; text-underline-offset: 0.18em; }
+  .search-page .person-item-year { color: var(--text-secondary); font-size: max(13px, calc(12px + 0.18vw)); }
+  .search-page .person-work { display: inline-block; padding: 10px 0; font-weight: 600; }
   .search-page .film-body[hidden], .search-page .film-error[hidden] { display: none; }
   .search-page .film-error { margin: 16px 0 0; padding: 16px; border: 1px dashed var(--line); border-radius: 12px; color: var(--text-secondary); text-align: center; }
   .search-page .film-error a { display: inline-flex; align-items: center; min-height: 44px; }

@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### 17:10 ET
+
+- Add `.person-body`, `.person-section`, `.person-list`, `.person-item`, `.person-item-year` and `.person-work` rules under `.search-page` for the cast member pages at `search.jao.life/person.html`, and make cast names on the film page links with a 44 px tap target. Update the README.
+
+## 2026-12-27
+
 ### 16:45 ET
 
 - Add `.film-cast`, `.film-cast-list`, `.film-cast-item`, `.film-cast-name` and `.film-cast-other` rules under `.search-page` for the Cast and other work list on `search.jao.life/film.html`. Update the README.
