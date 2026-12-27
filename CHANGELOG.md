@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### 16:52 ET
+
+- Put the result cards on `search.jao.life` in a four-column grid (`.search-results`) at every screen width, with tighter card padding and 12 px text on small screens so four columns fit without sideways scroll. Update the README.
+
+## 2026-12-27
+
 ### 09:12 ET
 
 - Add `.site-wip` for the work in progress notice on jao.life, review.jao.life, updates.jao.life and privacy.jao.life. Update the README.
