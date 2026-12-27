@@ -1552,6 +1552,9 @@
   .search-page .search-result-card { display: flex; flex-direction: column; gap: 4px; min-width: 0; min-height: 44px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text-primary); text-decoration: none; transition: border-color 0.15s ease, background-color 0.15s ease; }
   .search-page .search-result-card:hover { border-color: var(--accent); background: var(--surface-hover); }
   .search-page .search-result-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .search-page .search-result-poster { display: block; width: 100%; aspect-ratio: 2 / 3; margin: 0 0 4px; border-radius: 8px; background: var(--surface-hover); object-fit: contain; }
+  .search-page .search-result-card[data-kind="tv"] .search-result-poster { aspect-ratio: 16 / 9; }
+  .search-page .search-result-card[data-kind="song"] .search-result-poster { aspect-ratio: 1 / 1; }
   .search-page .search-result-title { font-size: clamp(12px, calc(4px + 1.3vw), 16px); font-weight: 650; line-height: 1.3; overflow-wrap: anywhere; }
   .search-page .search-result-site { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; overflow-wrap: anywhere; }
   .search-page .search-result-snippet { color: var(--text-secondary); font-size: clamp(12px, calc(7px + 0.7vw), 13px); line-height: 1.45; overflow-wrap: anywhere; }
@@ -1599,12 +1602,22 @@
   .search-page .film-error { margin: 16px 0 0; padding: 16px; border: 1px dashed var(--line); border-radius: 12px; color: var(--text-secondary); text-align: center; }
   .search-page .film-error a { display: inline-flex; align-items: center; min-height: 44px; }
   @media (max-width: 600px) {
-    .search-page .search-results { gap: 6px; }
-    .search-page .search-result-card { gap: 2px; padding: 5px; border-radius: 10px; }
-    .search-page .search-result-site { font-size: 12px; letter-spacing: 0.02em; }
+    .search-page .search-results { gap: 4px; }
+    .search-page .search-result-card { gap: 2px; padding: 4px; border-radius: 9px; }
+    .search-page .search-result-poster { margin-bottom: 3px; border-radius: 6px; }
+    .search-page .search-result-site { font-size: 12px; letter-spacing: 0.01em; }
     .search-page .search-result-title { font-size: 12px; line-height: 1.25; }
     .search-page .search-result-snippet { font-size: 12px; line-height: 1.35; }
     .search-page .search-result-card .film-cast-other { font-size: 12px; gap: 0 6px; }
+    .search-page .search-result-card a.film-cast-name { font-size: 12px; font-weight: 600; white-space: nowrap; overflow-wrap: normal; }
+  }
+  @media (max-width: 360px) {
+    .search-page { padding-left: 4px; padding-right: 4px; }
+    .search-page .search-results { gap: 3px; }
+    .search-page .search-result-card { padding: 2px; }
+  }
+  @media (max-width: 270px) {
+    .search-page .search-result-card a.film-cast-name { white-space: normal; overflow-wrap: anywhere; }
   }
   @media (prefers-reduced-motion: reduce) {
     .search-page .search-box-input, .search-page .search-result-card { transition: none; }

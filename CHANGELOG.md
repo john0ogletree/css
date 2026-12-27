@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### 17:29 ET
+
+- Add `.search-result-poster` for the poster, title card and cover images on the search catalog cards, with a 2:3 box for films, 16:9 for TV and 1:1 for songs. Tighten the small-screen card spacing and stop link names breaking mid-word at 320 px while keeping four cards per row. Update the README.
+
+## 2026-12-27
+
 ### 17:03 ET
 
 - Add `.search-pager`, `.search-pager-btn` and `.search-pager-info` under `.search-page` for the Previous, page count and Next controls on `search.jao.life`. Update the README.
