@@ -2,9 +2,9 @@
 
 ## 2026-12-27
 
-### 13:00 ET
+### 13:20 ET
 
-- Bring back the `.mcu-links`, `.mcu-list`, `.mcu-item`, `.mcu-order`, `.mcu-body`, `.mcu-title`, `.mcu-year`, `.mcu-tag` and `.mcu-meta` rules for the returned MCU lineup page, and point the result card rules back at `.search-result a`, so a search result opens the film in the lineup. Update the README.
+- Style the new film page at `search.jao.life/film.html` with `.film-back`, `.film-order`, `.film-meta`, `.film-desc`, `.film-body` and `.film-error` rules under `.search-page`, and give the search result cards (`a.search-result-card`) a hover and focus style. Update the README.
 
 ## 2026-12-27
 
