@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### 13:45 ET
+
+- Give the film description on `search.jao.life/film.html` more size and weight, and add `.film-facts` for the film facts line under it. Update the README.
+
+## 2026-12-27
+
 ### 13:20 ET
 
 - Style the new film page at `search.jao.life/film.html` with `.film-back`, `.film-order`, `.film-meta`, `.film-desc`, `.film-body` and `.film-error` rules under `.search-page`, and give the search result cards (`a.search-result-card`) a hover and focus style. Update the README.

@@ -1562,7 +1562,9 @@
   .search-page .film-back a:hover { color: var(--text-primary); }
   .search-page .film-order { margin: 0 0 4px; color: var(--text-secondary); font-size: max(12px, calc(11.4px + 0.14vw)); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
   .search-page .film-meta { margin: 8px 0 0; color: var(--text-secondary); font-size: max(14px, calc(12.5px + 0.3vw)); line-height: 1.45; }
-  .search-page .film-desc { margin: 14px 0 0; font-size: max(15px, calc(13.5px + 0.3vw)); line-height: 1.55; }
+  .search-page .film-desc { margin: 14px 0 0; font-size: max(16px, calc(14px + 0.4vw)); font-weight: 600; line-height: 1.5; }
+  .search-page .film-desc[hidden] { display: none; }
+  .search-page .film-facts { margin: 12px 0 0; color: var(--text-secondary); font-size: max(14px, calc(12.5px + 0.3vw)); line-height: 1.55; }
   .search-page .film-body[hidden], .search-page .film-error[hidden] { display: none; }
   .search-page .film-error { margin: 16px 0 0; padding: 16px; border: 1px dashed var(--line); border-radius: 12px; color: var(--text-secondary); text-align: center; }
   .search-page .film-error a { display: inline-flex; align-items: center; min-height: 44px; }
