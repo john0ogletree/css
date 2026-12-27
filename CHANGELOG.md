@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### 17:03 ET
+
+- Add `.search-pager`, `.search-pager-btn` and `.search-pager-info` under `.search-page` for the Previous, page count and Next controls on `search.jao.life`. Update the README.
+
+## 2026-12-27
+
 ### 16:52 ET
 
 - Put the result cards on `search.jao.life` in a four-column grid (`.search-results`) at every screen width, with tighter card padding and 12 px text on small screens so four columns fit without sideways scroll. Update the README.
