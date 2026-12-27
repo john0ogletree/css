@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### 16:45 ET
+
+- Add `.film-cast`, `.film-cast-list`, `.film-cast-item`, `.film-cast-name` and `.film-cast-other` rules under `.search-page` for the Cast and other work list on `search.jao.life/film.html`. Update the README.
+
+## 2026-12-27
+
 ### 16:05 ET
 
 - Bring back the `.search-page` and `.film-*` rules for the restored search site at `search.jao.life`, and update the README.
