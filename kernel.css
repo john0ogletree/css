@@ -1540,9 +1540,7 @@
   .search-page .search-status { margin: 14px 0 0; color: var(--text-secondary); font-size: max(13px, calc(12px + 0.14vw)); }
   .search-page .search-status:empty { display: none; }
   .search-page .search-results { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin: 12px 0 0; padding: 0; list-style: none; }
-  .search-page .search-result a { display: flex; flex-direction: column; gap: 4px; min-height: 44px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text-primary); text-decoration: none; transition: border-color 0.15s ease, background-color 0.15s ease; }
-  .search-page .search-result a:hover { border-color: var(--accent); background: var(--surface-hover); }
-  .search-page .search-result a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .search-page .search-result-card { display: flex; flex-direction: column; gap: 4px; min-height: 44px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text-primary); }
   .search-page .search-result-title { font-size: max(16px, calc(14px + 0.4vw)); font-weight: 650; line-height: 1.3; overflow-wrap: anywhere; }
   .search-page .search-result-site { color: var(--accent); font-size: max(12px, calc(11.4px + 0.14vw)); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
   .search-page .search-result-snippet { color: var(--text-secondary); font-size: max(13px, calc(12px + 0.16vw)); line-height: 1.45; overflow-wrap: anywhere; }
@@ -1557,23 +1555,8 @@
   .search-page .search-group-results { margin: 0; }
   .search-page a { text-underline-offset: 0.18em; }
   .search-page .search-lead a { color: var(--text-primary); }
-  .search-page .mcu-links { display: flex; flex-wrap: wrap; gap: 0 4px; margin: 6px 0 0; padding: 0; list-style: none; }
-  .search-page .mcu-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; color: var(--text-secondary); text-decoration: underline; text-underline-offset: 0.18em; }
-  .search-page .mcu-links a:hover { color: var(--text-primary); }
-  .search-page .mcu-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
-  .search-page .mcu-item { display: flex; align-items: flex-start; gap: 12px; padding: 8px 14px 10px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
-  .search-page .mcu-item:target { border-color: var(--accent); }
-  .search-page .mcu-order { flex: none; display: inline-flex; align-items: center; justify-content: center; min-width: 32px; height: 32px; margin-top: 6px; padding: 0 6px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 13px; font-weight: 700; line-height: 1; }
-  .search-page .mcu-body { min-width: 0; }
-  .search-page .mcu-title { margin: 0; font-size: max(16px, calc(14px + 0.4vw)); font-weight: 650; line-height: 1.3; overflow-wrap: anywhere; }
-  .search-page .mcu-title a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text-primary); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 0.18em; }
-  .search-page .mcu-title a:hover { text-decoration-color: currentColor; }
-  .search-page .mcu-title a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 6px; }
-  .search-page .mcu-year { margin-left: 4px; color: var(--text-secondary); font-size: max(14px, calc(12.5px + 0.3vw)); font-weight: 500; }
-  .search-page .mcu-tag { display: inline-flex; align-items: center; min-height: 22px; margin-left: 6px; padding: 0 7px; border: 1px solid var(--line); border-radius: 999px; color: var(--text-secondary); font-size: 12px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; vertical-align: middle; }
-  .search-page .mcu-meta { margin: 0 0 4px; color: var(--text-secondary); font-size: max(13px, calc(12px + 0.16vw)); line-height: 1.45; }
   @media (prefers-reduced-motion: reduce) {
-    .search-page .search-box-input, .search-page .search-result a { transition: none; }
+    .search-page .search-box-input { transition: none; }
   }
 
   /* Reviews page: header, search, filter chips, review cards and single review view. */

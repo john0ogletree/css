@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-27
+
+### 12:40 ET
+
+- Remove the `.mcu-links`, `.mcu-list`, `.mcu-item`, `.mcu-order`, `.mcu-body`, `.mcu-title`, `.mcu-year`, `.mcu-tag` and `.mcu-meta` rules, since the MCU lineup page `mcu.html` was removed. Point the result card rules at `.search-result-card` instead of `.search-result a`, so a search result shows as a plain card with no link. Update the README.
+
 Notable changes to the shared stylesheet at css.jao.life. Dates and times are Eastern Time (Augusta, Georgia), newest first.
 
 ## 2026-12-26
