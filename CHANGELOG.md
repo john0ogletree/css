@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### 15:00 ET
+
+- Remove the now-unused `.search-page` token blocks and rules, `.search-*` rules and `.film-*` rules from `kernel.css`, since the search site and its repo are deleted. Update the README.
+
+## 2026-12-27
+
 ### 13:45 ET
 
 - Give the film description on `search.jao.life/film.html` more size and weight, and add `.film-facts` for the film facts line under it. Update the README.
