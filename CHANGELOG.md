@@ -2,6 +2,12 @@
 
 ## 2026-12-27
 
+### 13:00 ET
+
+- Bring back the `.mcu-links`, `.mcu-list`, `.mcu-item`, `.mcu-order`, `.mcu-body`, `.mcu-title`, `.mcu-year`, `.mcu-tag` and `.mcu-meta` rules for the returned MCU lineup page, and point the result card rules back at `.search-result a`, so a search result opens the film in the lineup. Update the README.
+
+## 2026-12-27
+
 ### 12:40 ET
 
 - Remove the `.mcu-links`, `.mcu-list`, `.mcu-item`, `.mcu-order`, `.mcu-body`, `.mcu-title`, `.mcu-year`, `.mcu-tag` and `.mcu-meta` rules, since the MCU lineup page `mcu.html` was removed. Point the result card rules at `.search-result-card` instead of `.search-result a`, so a search result shows as a plain card with no link. Update the README.
