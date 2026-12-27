@@ -2,9 +2,9 @@
 
 ## 2026-12-27
 
-### 15:00 ET
+### 16:05 ET
 
-- Remove the now-unused `.search-page` token blocks and rules, `.search-*` rules and `.film-*` rules from `kernel.css`, since the search site and its repo are deleted. Update the README.
+- Bring back the `.search-page` and `.film-*` rules for the restored search site at `search.jao.life`, and update the README.
 
 ## 2026-12-27
 
