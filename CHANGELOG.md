@@ -4,6 +4,10 @@ Notable changes to the shared stylesheet at css.jao.life. Dates and times are Ea
 
 ## 2026-12-26
 
+### 19:55 ET
+
+- Remove the unused `.search-other-title` rule and its README mention, since the search results no longer have an Other results heading.
+
 ### 19:15 ET
 
 - Add `.search-mcu`, `.search-saga`, `.search-saga-title`, `.search-phase`, `.search-phase-title`, `.search-group-results` and `.search-other-title` rules under `.search-page`, so search.jao.life shows MCU film results grouped under saga and phase headings, in one column at every width. Update the README.
