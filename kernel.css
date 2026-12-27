@@ -1572,6 +1572,7 @@
   .search-page .film-cast-item { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
   .search-page .film-cast-name { font-size: max(14px, calc(12.5px + 0.3vw)); font-weight: 700; line-height: 1.4; }
   .search-page .film-cast-other { color: var(--text-secondary); font-size: max(13px, calc(12px + 0.18vw)); line-height: 1.5; }
+  .search-page .film-cast-role { margin: 2px 0 0; font-size: max(13.5px, calc(12px + 0.25vw)); line-height: 1.45; }
   .search-page a.film-cast-name { display: inline-flex; align-items: center; align-self: flex-start; min-height: 44px; color: var(--text-primary); text-decoration: underline; text-underline-offset: 0.18em; }
   .search-page a.film-cast-name:hover { color: var(--text-primary); text-decoration-thickness: 2px; }
   .search-page .person-body[hidden] { display: none; }
