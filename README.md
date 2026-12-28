@@ -27,11 +27,11 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 - `CNAME` — the custom domain name.
 
 The shared parts include badges (small labels), the footer, the privacy footer, the work-in-progress notice, the theme switch, buttons, filter buttons, the contact bar, the error page, the updates page, and the search page.
-Each site also has its own section in `kernel.css`. For example, `.page-review` styles the review site, `.search-page` styles the search site, and `.page-storyline` styles the Storyline tool.
+Most sites that use `kernel.css` also have their own section in it. For example, `.page-review` styles the review site, `.search-page` styles the search site, and `.page-storyline` styles the Storyline tool.
 
 ## How to use it
 
-Load the shared style sheet on every page:
+Load the shared style sheet on the pages that use it:
 
 ```html
 <link rel="stylesheet" href="https://css.jao.life/kernel.css">
@@ -44,7 +44,7 @@ Allow it in the page's content security policy:
 The content security policy is a safety rule that says which sites a page may load files from.
 Video also loads its own `player.css`, so its rule keeps `'self'` too.
 
-Load the shared helpers on every page with this tag in the head, after the style sheet:
+Load the shared helpers on those pages with this tag in the head, after the style sheet:
 
 ```html
 <script src="https://js.jao.life/site.js?v=1"></script>
@@ -56,12 +56,13 @@ With no script, the pages still work and follow the device theme.
 
 ## How pages use the style sheet
 
-All site styles live in `kernel.css`.
-Each page keeps small colour and font settings under its page class, plus the same settings for the light and dark themes. That lets the footer theme switch override the device setting.
+Most page styles live in `kernel.css`.
+Some pages keep extra styles: the map uses `map.css`, the video player uses `player.css`, the media and tip pages have a style block inside the page, and the tip widget keeps its styles inside its shadow root.
+Each page that uses `kernel.css` has colour and font settings under its page class, plus the same settings for the light and dark themes. That lets the footer theme switch override the device setting.
 The page then puts small class names on its elements for layout, text, colours, states, and screen rules. Each class name does one job. When two pages need the same rule, they share one class, so the file stays small.
 
-Some class names stay in the page text as markers that the page's script looks for. Do not rename these without updating the page script:
-`.page-links`, `.bio-*`, `.lead-card`, `.link-card`, `.search-*`, `.clear-btn`, `.link-favicon`, `.no-results`, `.page-calc`, `.page-check`, `.page-storyline`, `.page-midnight`, `.page-privacy`, `.page-resume`, `.page-review`, and `.page-video`.
+Some class names in the page text must stay in step with the page's script or styles. Check these before you rename them:
+`.page-links`, `.link-card`, `.search-*`, `.page-calc`, `.page-check`, `.page-storyline`, `.page-midnight`, `.page-privacy`, `.page-resume`, `.page-review`, and `.page-video`.
 
 The Storyline page has extra `.page-storyline` rules for its paper-and-ink look. These cover the masthead, studio bar, preview panel, editor, shelf cards, rounded stage, 4:5 label, grid, zoom, drag bar, starter overlay, phone tabs, thumbnail strip, round tip button, serif text (letters with small strokes at the ends), and lime download button.
 The Storyline Feed preview crops the stage to 4:5 and hides the guide and phone context.
