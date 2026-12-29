@@ -2,6 +2,10 @@
 
 ## 2026-12-29
 
+### 18:00 ET
+
+- Remove every defined component and page class from `kernel.css`: footer, buttons, badges, filter row, contact bar, theme switch, error page, privacy footer, work-in-progress notice and the old banner markup. Add the single-purpose utilities they need, move page colour and font settings to `[data-page~="..."]` attribute selectors, and use `data-*` attributes for script hooks. Update the shared 404 page and the README.
+
 ### 00:57 ET
 
 - Remove the brown, red, and maroon banner backgrounds from `.jao-banner[data-urgency]` and remove the unused `.bg-amber-deep`, `.bg-red-deep`, and `.bg-crimson-deep` classes. Color `.jao-banner-text` and `.jao-banner-count` instead, in the utilities layer so the color wins over `.text-white`: amber in the last 30 days, light red in the last week, and pink-red on the day and after it. Update the README.
