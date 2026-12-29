@@ -313,7 +313,8 @@
       min-width: 0;
       white-space: normal;
     }
-    .jao-banner-text[aria-hidden="true"] {
+    .jao-banner-text[aria-hidden="true"],
+    .jao-banner-count[aria-hidden="true"] {
       display: none;
     }
   }
@@ -841,30 +842,29 @@
   .bg-crimson-deep { background-color: #4d0710; }
   .border-t-red-pink { border-top-color: #ff5a6a; }
 
-  /* Christmas countdown line at the top of the banner (1 to 25 December). */
+  /* Christmas countdown text on the same banner line (1 to 25 December). */
   .jao-banner-count {
-    display: block;
-    max-width: 100%;
-    margin: 0 auto;
-    padding: 0.42rem calc(8.94px + 0.784vw) 0;
+    flex: 0 0 auto;
     color: #ffffff;
     font-size: max(12px, calc(10.79px + 0.188vw));
     font-weight: 700;
     letter-spacing: 0.02em;
     line-height: 1.35;
+    white-space: nowrap;
+    margin-right: 2.5rem;
   }
   .jao-banner-count[hidden] { display: none; }
 
   @media (max-height: 480px) {
-    .jao-banner-count { padding-top: 0.3rem; }
+    .jao-banner-count { font-size: 0.7rem; }
   }
 
   @media (max-height: 360px) {
-    .jao-banner-count { padding-top: 0.25rem; }
+    .jao-banner-count { font-size: 0.65rem; }
   }
 
   @media (max-width: 240px) {
-    .jao-banner-count { padding-left: 8px; padding-right: 8px; }
+    .jao-banner-count { font-size: 0.6rem; line-height: 1.25; letter-spacing: 0.01em; }
   }
 
   @media (max-height: 480px) {

@@ -22,7 +22,7 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 
 ## What is here
 
-- `kernel.css` — the one shared style sheet. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles (including the December countdown line), shared parts, and small single-purpose classes for page elements.
+- `kernel.css` — the one shared style sheet. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles (including the December countdown text on the same line), shared parts, and small single-purpose classes for page elements.
 - `404.html` — the shared not-found page for the jao.life sites.
 - `CNAME` — the custom domain name.
 

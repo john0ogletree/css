@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-29
+
+### 00:45 ET
+
+- Make `.jao-banner-count` sit on the banner line instead of above it: flex none, white bold text with the same right margin and small-screen sizes as the notice, and hide its second copy when motion is reduced. Update the README.
+
 ## 2026-12-27
 
 ### 17:29 ET
