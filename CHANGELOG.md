@@ -2,6 +2,10 @@
 
 ## 2026-12-29
 
+### 00:57 ET
+
+- Remove the brown, red, and maroon banner backgrounds from `.jao-banner[data-urgency]` and remove the unused `.bg-amber-deep`, `.bg-red-deep`, and `.bg-crimson-deep` classes. Color `.jao-banner-text` and `.jao-banner-count` instead, in the utilities layer so the color wins over `.text-white`: amber in the last 30 days, light red in the last week, and pink-red on the day and after it. Update the README.
+
 ### 00:45 ET
 
 - Make `.jao-banner-count` sit on the banner line instead of above it: flex none, white bold text with the same right margin and small-screen sizes as the notice, and hide its second copy when motion is reduced. Update the README.

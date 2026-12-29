@@ -182,15 +182,12 @@
     pointer-events: auto;
   }
   .jao-banner[data-urgency="month"] {
-    background-color: #6b4200;
     border-top-color: #f0a12a;
   }
   .jao-banner[data-urgency="week"] {
-    background-color: #8f1508;
     border-top-color: #ff8a6b;
   }
   .jao-banner[data-urgency="past"] {
-    background-color: #4d0710;
     border-top-color: #ff5a6a;
   }
   .jao-banner-row {
@@ -815,6 +812,13 @@
   .jao-banner:hover .group-hover-pause,
   .jao-banner:focus-within .group-hover-pause { animation-play-state: paused; }
   .text-white { color: #ffffff; }
+  /* The banner text gets the warmer urgency color; the strip stays dark. */
+  .jao-banner[data-urgency="month"] .jao-banner-text,
+  .jao-banner[data-urgency="month"] .jao-banner-count { color: #f0a12a; }
+  .jao-banner[data-urgency="week"] .jao-banner-text,
+  .jao-banner[data-urgency="week"] .jao-banner-count { color: #ff8a6b; }
+  .jao-banner[data-urgency="past"] .jao-banner-text,
+  .jao-banner[data-urgency="past"] .jao-banner-count { color: #ff5a6a; }
   .text-strip { font-size: max(12px, calc(10.79px + 0.188vw)); }
   .tracking-strip { letter-spacing: 0.02em; }
   .leading-strip { line-height: 1.35; }
@@ -835,11 +839,8 @@
   .hover-bg-close:hover { background-color: #1f1f1f; }
   .border-close-soft { border-color: rgba(255, 255, 255, 0.4); }
   .hover-bg-close-soft:hover { background-color: rgba(255, 255, 255, 0.14); }
-  .bg-amber-deep { background-color: #6b4200; }
   .border-t-amber { border-top-color: #f0a12a; }
-  .bg-red-deep { background-color: #8f1508; }
   .border-t-red-light { border-top-color: #ff8a6b; }
-  .bg-crimson-deep { background-color: #4d0710; }
   .border-t-red-pink { border-top-color: #ff5a6a; }
 
   /* Christmas countdown text on the same banner line (1 to 25 December). */
