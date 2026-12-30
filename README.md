@@ -22,7 +22,18 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 
 ## What is here
 
-- `kernel.css` — the shared style sheet for the family. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles, shared parts, and small single-purpose classes for page elements.
+- `kernel.css` — the shared style sheet for the family. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles, shared parts, and the small single-purpose classes that more than one site uses.
+- `links.css` — the jao.life links page styles.
+- `calc.css` — the calculator page styles.
+- `check.css` — the check page styles.
+- `privacy.css` — the privacy policy page styles.
+- `resume.css` — the resume page styles.
+- `review.css` — the review page styles.
+- `search.css` — the search page styles.
+- `storyline.css` — the Storyline page styles.
+- `updates.css` — the updates page styles.
+- `video.css` — the video page styles.
+- `midnight.css` — the Midnight page styles.
 - `map.css` — the map page styles.
 - `leaflet.css` — the Leaflet 1.9.4 map styles, copied unchanged.
 - `player.css` — the video player styles.
@@ -31,16 +42,20 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 - `404.html` — the shared not-found page for the jao.life sites.
 - `CNAME` — the custom domain name.
 
-The shared parts include badges (small labels), the footer, the privacy footer, the work-in-progress notice, the theme switch, buttons, filter buttons, the contact bar, the error page, the updates page, and the search page.
-Most sites that use `kernel.css` also have their own section in it. For example, `.page-review` styles the review site, `.search-page` styles the search site, and `.page-storyline` styles the Storyline tool.
+The shared parts include badges (small labels), the footer, the privacy footer, the work-in-progress notice, the theme switch, buttons, filter buttons, the contact bar, and the error page.
+Each site loads `kernel.css` and then its own page file. The shared file holds what more than one site uses. A page file holds that site's colour and font settings, layout rules, and classes used only on that page. The 404 page loads only `kernel.css`.
 
 ## How to use it
 
-Load the shared style sheet on the pages that use it:
+Load the shared style sheet and the page style sheet on each page:
 
 ```html
 <link rel="stylesheet" href="https://css.jao.life/kernel.css">
+<link rel="stylesheet" href="https://css.jao.life/video.css">
 ```
+
+Use the page file for the site: `links.css`, `calc.css`, `check.css`, `privacy.css`, `resume.css`, `review.css`, `search.css`, `storyline.css`, `updates.css`, `video.css`, `midnight.css`, `media.css`, or `tip.css`.
+The map page loads `leaflet.css` and `map.css` instead. The 404 page loads only `kernel.css`.
 
 Allow it in the page's content security policy:
 
@@ -61,19 +76,18 @@ With no script, the pages still work and follow the device theme.
 
 ## How pages use the style sheet
 
-Most page styles live in `kernel.css`.
-Every site loads all of its style sheets from `css.jao.life`: the map page also loads `map.css` and `leaflet.css`, the video page loads `player.css`, the media page loads `media.css`, and the tip page loads `tip.css`. The tip widget keeps its own styles inside its shadow root, inside `tip.embed.js`.
-Each page that uses `kernel.css` has colour and font settings under its page class, plus the same settings for the light and dark themes. That lets the footer theme switch override the device setting.
-The page then puts small class names on its elements for layout, text, colours, states, and screen rules. Each class name does one job. When two pages need the same rule, they share one class, so the file stays small.
+Every site loads all of its style sheets from `css.jao.life`: the shared `kernel.css` and its own page file. The map page loads `map.css` and `leaflet.css`. The video page also loads `player.css`, and the tip page loads `tip.css`. The tip widget keeps its own styles inside its shadow root, inside `tip.embed.js`.
+Each page file has colour and font settings under its page class, plus the same settings for the light and dark themes. That lets the footer theme switch override the device setting.
+The page then puts small class names on its elements for layout, text, colours, states, and screen rules. Each class name does one job. When two sites need the same rule, they share one class in `kernel.css`, so the shared file stays small.
 
 Some class names in the page text must stay in step with the page's script or styles. Check these before you rename them:
 `.page-links`, `.link-card`, `.search-*`, `.page-calc`, `.page-check`, `.page-storyline`, `.page-midnight`, `.page-privacy`, `.page-resume`, `.page-review`, and `.page-video`.
 
-The Storyline page has extra `.page-storyline` rules for its paper-and-ink look. These cover the masthead, studio bar, preview panel, editor, shelf cards, rounded stage, 4:5 label, grid, zoom, drag bar, starter overlay, phone tabs, thumbnail strip, round tip button, serif text (letters with small strokes at the ends), and lime download button.
+The Storyline page file has extra `.page-storyline` rules for its paper-and-ink look. These cover the masthead, studio bar, preview panel, editor, shelf cards, rounded stage, 4:5 label, grid, zoom, drag bar, starter overlay, phone tabs, thumbnail strip, round tip button, serif text (letters with small strokes at the ends), and lime download button.
 The Storyline Feed preview crops the stage to 4:5 and hides the guide and phone context.
 On wide screens, the preview panel is only as wide as the stage and its padding, so it does not leave empty dark space around the stage.
 
-The Reviews page has extra `.page-review` rules for its header, search box with the `/` key hint, category, sort, and rating buttons, review cards with cover art and a Share button, empty state, reading progress bar, text size buttons, spoiler fold, score-by-part table, copy and share image actions, previous and next links, related reviews, the title row with Listen and Share buttons, the Best of page, and print styles.
+The Reviews page file has extra `.page-review` rules for its header, search box with the `/` key hint, category, sort, and rating buttons, review cards with cover art and a Share button, empty state, reading progress bar, text size buttons, spoiler fold, score-by-part table, copy and share image actions, previous and next links, related reviews, the title row with Listen and Share buttons, the Best of page, and print styles.
 
 `.link-favicon` styles the small site icon tile on the link cards. It grows and shrinks with the screen and has light and dark colours. The icon files are in the `media` repo at `media.jao.life`.
 

@@ -1,0 +1,20 @@
+/* privacy page styles for jao.life. Load after kernel.css. */
+@layer base, utilities;
+
+@layer base {
+.page-privacy { --bg: #0a0a0a; --surface: #141414; --surface-2: #1b1b1d; --surface-hover: #1b1b1d; --border: #262626; --line: #262626; --text: #ededed; --text-primary: #ededed; --text-secondary: #9a9aa4; --muted: #9a9aa4; --accent: #7fd0b0; --warn: #f0a12a; --bad: #ff5a6a; --pad: calc(7.84px + 2.092vw); }
+/* Manual theme override for the same tokens. */
+:root[data-theme="dark"] .page-privacy { --bg: #0a0a0a; --surface: #141414; --surface-2: #1b1b1d; --surface-hover: #1b1b1d; --border: #262626; --line: #262626; --text: #ededed; --text-primary: #ededed; --text-secondary: #9a9aa4; --muted: #9a9aa4; --accent: #7fd0b0; --warn: #f0a12a; --bad: #ff5a6a; --pad: calc(7.84px + 2.092vw); color-scheme: dark; }
+@media (prefers-color-scheme: light) {
+.page-privacy { --bg: #fbfbfa; --surface: #ffffff; --surface-2: #f1f1ef; --surface-hover: #f1f1ef; --border: #e2e2e6; --line: #e2e2e6; --text: #17171a; --text-primary: #17171a; --text-secondary: #5c5c66; --muted: #5c5c66; --accent: #1f5f4b; --warn: #8a5a00; --bad: #a4141f; }
+}
+/* Manual theme override for the same tokens. */
+:root[data-theme="light"] .page-privacy { --bg: #fbfbfa; --surface: #ffffff; --surface-2: #f1f1ef; --surface-hover: #f1f1ef; --border: #e2e2e6; --line: #e2e2e6; --text: #17171a; --text-primary: #17171a; --text-secondary: #5c5c66; --muted: #5c5c66; --accent: #1f5f4b; --warn: #8a5a00; --bad: #a4141f; color-scheme: light; }
+@media print {
+.page-privacy, :root[data-theme] .page-privacy { --bg: #ffffff; --surface: #ffffff; --border: #bbbbbb; --text: #000000; --text-primary: #000000; --text-secondary: #333333; --muted: #333333; --line: #bbbbbb; --accent: #000000; }
+}
+}
+
+@layer utilities {
+.mt-7 { margin-top: 1.8rem; }
+}

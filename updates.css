@@ -1,0 +1,34 @@
+/* updates page styles for jao.life. Load after kernel.css. */
+@layer base, utilities;
+
+@layer base {
+.updates-page {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: clamp(18px, 5vw, 40px) clamp(14px, 4vw, 28px) 28px;
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--jao-font-sans);
+    font-size: max(15px, calc(13px + 0.35vw));
+    line-height: 1.55;
+  }
+.updates-page h1 { margin: 0 0 6px; font-size: clamp(26px, 6vw, 38px); line-height: 1.15; }
+.updates-page .updates-lead { margin: 0 0 6px; max-width: 60ch; color: var(--text-secondary); }
+.updates-page .updates-links { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; padding: 0; list-style: none; }
+.updates-page .updates-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text-secondary); text-decoration: underline; text-underline-offset: 0.18em; }
+.updates-page .updates-links a:hover { color: var(--text-primary); }
+.updates-page .updates-entry { margin: 26px 0 0; padding: 14px 0 0; border-top: 1px solid var(--line); }
+.updates-page .updates-entry h2 { margin: 0 0 8px; font-size: clamp(18px, 3.4vw, 22px); line-height: 1.2; }
+.updates-page .updates-block { margin: 14px 0 0; }
+.updates-page .updates-block h3 { margin: 0 0 4px; color: var(--text-secondary); font-size: max(12px, calc(11.4px + 0.14vw)); font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
+.updates-page .updates-block ul { margin: 0; padding-left: 1.2em; }
+.updates-page .updates-block li { margin: 0 0 6px; }
+.updates-page code { padding: 0 0.3em; border: 1px solid var(--line); border-radius: 5px; background: var(--surface); font-family: var(--jao-font-mono); font-size: 0.92em; }
+.updates-page a { text-underline-offset: 0.18em; }
+.updates-page { --bg: #0b0d0c; --surface: #151917; --line: #29312c; --text-primary: #f0f3ee; --text-secondary: #98a39b; --accent: #a4c639; }
+@media (prefers-color-scheme: light) {
+.updates-page { --bg: #f3f6f0; --surface: #ffffff; --line: #dfe6da; --text-primary: #141a16; --text-secondary: #5d6961; --accent: #2c6b4f; }
+}
+:root[data-theme="light"] .updates-page { --bg: #f3f6f0; --surface: #ffffff; --line: #dfe6da; --text-primary: #141a16; --text-secondary: #5d6961; --accent: #2c6b4f; color-scheme: light; }
+:root[data-theme="dark"] .updates-page { --bg: #0b0d0c; --surface: #151917; --line: #29312c; --text-primary: #f0f3ee; --text-secondary: #98a39b; --accent: #a4c639; color-scheme: dark; }
+}

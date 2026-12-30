@@ -1,3 +1,10 @@
+/* tip page styles for jao.life. Load after kernel.css. */
+@layer base, utilities;
+
+@layer utilities {
+.visible { display: flex; }
+}
+
     .tip-page {
       min-height: 100vh;
       min-height: 100dvh;

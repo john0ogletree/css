@@ -1,0 +1,77 @@
+/* check page styles for jao.life. Load after kernel.css. */
+@layer base, utilities;
+
+@layer base {
+.page-check { --bg: #0a0a0a; --surface: #141414; --surface-2: #1b1b1d; --surface-hover: #1b1b1d; --border: #262626; --line: #262626; --text: #ededed; --text-primary: #ededed; --text-secondary: #9a9aa4; --muted: #9a9aa4; --accent: #7fd0b0; --warn: #f0a12a; --bad: #ff5a6a; --pad: calc(7.84px + 2.092vw); }
+/* Manual theme override for the same tokens. */
+:root[data-theme="dark"] .page-check { --bg: #0a0a0a; --surface: #141414; --surface-2: #1b1b1d; --surface-hover: #1b1b1d; --border: #262626; --line: #262626; --text: #ededed; --text-primary: #ededed; --text-secondary: #9a9aa4; --muted: #9a9aa4; --accent: #7fd0b0; --warn: #f0a12a; --bad: #ff5a6a; --pad: calc(7.84px + 2.092vw); color-scheme: dark; }
+@media (prefers-color-scheme: light) {
+.page-check { --bg: #fbfbfa; --surface: #ffffff; --surface-2: #f1f1ef; --surface-hover: #f1f1ef; --border: #e2e2e6; --line: #e2e2e6; --text: #17171a; --text-primary: #17171a; --text-secondary: #5c5c66; --muted: #5c5c66; --accent: #1f5f4b; --warn: #8a5a00; --bad: #a4141f; }
+}
+/* Manual theme override for the same tokens. */
+:root[data-theme="light"] .page-check { --bg: #fbfbfa; --surface: #ffffff; --surface-2: #f1f1ef; --surface-hover: #f1f1ef; --border: #e2e2e6; --line: #e2e2e6; --text: #17171a; --text-primary: #17171a; --text-secondary: #5c5c66; --muted: #5c5c66; --accent: #1f5f4b; --warn: #8a5a00; --bad: #a4141f; color-scheme: light; }
+}
+
+@layer utilities {
+@media (min-width: 600px) {
+.min-w-600\:flex-row { flex-direction: row; }
+}
+.min-h-5 { min-height: calc(7.5rem + 6vw); }
+.gap-11 { gap: 0.4rem; }
+.p-16 { padding: 1.3rem; }
+.border-5 { border: 1.5px dashed var(--border); }
+.rounded-4 { border-radius: 16px; }
+.transition-4 { transition: border-color 0.15s ease, background-color 0.15s ease; }
+.hover-border-accent:hover { border-color: var(--accent); }
+.hover-bg-surface-2:hover { background-color: var(--surface-2); }
+.hover-outline-none:hover { outline: none; }
+.focus-visible-border-accent:focus-visible { border-color: var(--accent); }
+.focus-visible-bg-surface-2:focus-visible { background-color: var(--surface-2); }
+.focus-visible-outline-none:focus-visible { outline: none; }
+.m-6 { margin: 0.6rem 0 0; }
+.gap-12 { gap: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.p-17 { padding: 0.7rem 0.85rem; }
+.p-18 { padding: 0.7rem 1rem; }
+.bg-accent { background-color: var(--accent); }
+.border-6 { border: 1px solid var(--accent); }
+.text-hex-06221a { color: #06221a; }
+@media (prefers-color-scheme: light) {
+.light\:text-hex-ffffff { color: #ffffff; }
+}
+/* Manual theme override for the same tokens. */
+:root[data-theme="light"] .light\:text-hex-ffffff { color: #ffffff; color-scheme: light; }
+.focus-visible-outline-4:focus-visible { outline: 2px solid var(--text); }
+.disabled-opacity-50:disabled { opacity: 0.5; }
+.disabled-cursor-default:disabled { cursor: default; }
+.mt-3 { margin-top: 1.1rem; }
+.p-19 { padding: 0.75rem 1rem; }
+.mt-4 { margin-top: 1.2rem; }
+.p-20 { padding: 1rem 1.1rem; }
+.border-b-1 { border-bottom: 1px solid var(--border); }
+.gap-13 { gap: 0.6rem; }
+.text-28 { font-size: calc(1.5rem + 1vw); }
+.m-7 { margin: 0.45rem 0 0; }
+.m-8 { margin: 0.35rem 0 0; }
+.p-21 { padding: 1rem 1.1rem 1.1rem; }
+.grid-cols-5 { grid-template-columns: 1.6rem minmax(0, 1fr) auto; }
+.gap-14 { gap: 0.55rem; }
+.p-23 { padding: 0.5rem 0; }
+.text-31 { font-size: 0.93em; }
+.first-border-t-0:first-child { border-top: 0; }
+.w-9 { width: 0.7rem; }
+.h-8 { height: 0.7rem; }
+.mt-5 { margin-top: 0.45em; }
+.rounded-6 { border-radius: 99px; }
+.border-7 { border: 2px solid var(--border); }
+.mb-7 { margin-bottom: 0.4rem; }
+.mt-6 { margin-top: 0.6rem; }
+@media (max-width: 300px) {
+.max-w-300\:gap-14 { gap: 0.35rem; }
+.max-w-300\:p-20 { padding: 0.75rem 0.7rem; }
+.max-w-300\:p-21 { padding: 0.75rem 0.7rem 0.85rem; }
+}
+.state-hit { background-color: var(--bad); border-color: var(--bad); }
+.state-miss { background-color: transparent; }
+.points-hit { color: var(--bad); }
+}

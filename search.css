@@ -1,0 +1,93 @@
+/* search page styles for jao.life. Load after kernel.css. */
+@layer base, utilities;
+
+@layer base {
+.search-page { --bg: #0b0d0c; --surface: #151917; --surface-hover: #1b211e; --line: #29312c; --text-primary: #f0f3ee; --text-secondary: #98a39b; --accent: #a4c639; --accent-soft: rgba(164, 198, 57, 0.22); --accent-ring: rgba(164, 198, 57, 0.28); }
+@media (prefers-color-scheme: light) {
+.search-page { --bg: #f3f6f0; --surface: #ffffff; --surface-hover: #eef2ea; --line: #dfe6da; --text-primary: #141a16; --text-secondary: #5d6961; --accent: #2c6b4f; --accent-soft: rgba(44, 107, 79, 0.16); --accent-ring: rgba(44, 107, 79, 0.22); }
+}
+:root[data-theme="light"] .search-page { --bg: #f3f6f0; --surface: #ffffff; --surface-hover: #eef2ea; --line: #dfe6da; --text-primary: #141a16; --text-secondary: #5d6961; --accent: #2c6b4f; --accent-soft: rgba(44, 107, 79, 0.16); --accent-ring: rgba(44, 107, 79, 0.22); color-scheme: light; }
+:root[data-theme="dark"] .search-page { --bg: #0b0d0c; --surface: #151917; --surface-hover: #1b211e; --line: #29312c; --text-primary: #f0f3ee; --text-secondary: #98a39b; --accent: #a4c639; --accent-soft: rgba(164, 198, 57, 0.22); --accent-ring: rgba(164, 198, 57, 0.28); color-scheme: dark; }
+}
+
+@layer utilities {
+/* Search page: title, search box, result cards and the empty state. */
+.search-page {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: clamp(18px, 5vw, 40px) clamp(14px, 4vw, 28px) 28px;
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--jao-font-sans);
+    font-size: max(15px, calc(13px + 0.35vw));
+    line-height: 1.55;
+  }
+.search-page h1 { margin: 0 0 6px; font-size: clamp(26px, 6vw, 38px); line-height: 1.15; }
+.search-page .search-lead { margin: 0 0 14px; max-width: 60ch; color: var(--text-secondary); }
+.search-page .search-wip { margin: 0 0 14px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text-primary); font-size: max(14px, calc(12.5px + 0.3vw)); line-height: 1.45; }
+.search-page .search-box { position: relative; display: flex; align-items: center; }
+.search-page .search-box-icon { position: absolute; left: 14px; width: 18px; height: 18px; color: var(--text-secondary); pointer-events: none; }
+.search-page .search-box-input { -webkit-appearance: none; appearance: none; width: 100%; min-height: 48px; margin: 0; padding: 0 50px 0 42px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text-primary); font: inherit; font-size: max(15px, calc(13px + 0.35vw)); line-height: 1.3; outline: none; transition: border-color 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease; }
+.search-page .search-box-input::placeholder { color: var(--text-secondary); opacity: 1; }
+.search-page .search-box-input:focus { border-color: var(--accent); background: var(--surface-hover); box-shadow: 0 0 0 3px var(--accent-ring); }
+.search-page .search-box-input::-webkit-search-cancel-button { -webkit-appearance: none; appearance: none; }
+.search-page .search-box-clear { position: absolute; right: 6px; display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; background: transparent; color: var(--text-secondary); cursor: pointer; }
+.search-page .search-box-clear:hover { background: var(--surface-hover); color: var(--text-primary); }
+.search-page .search-box-clear:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.search-page .search-box-clear svg { width: 16px; height: 16px; }
+.search-page .search-box-clear[hidden], .search-page .search-box-key[hidden], .search-page .search-hint[hidden], .search-page .search-empty[hidden] { display: none; }
+.search-page .search-box-key { position: absolute; right: 14px; display: inline-flex; align-items: center; justify-content: center; min-width: 24px; height: 24px; padding: 0 6px; border: 1px solid var(--line); border-radius: 7px; background: var(--surface); color: var(--text-secondary); font-family: var(--jao-font-mono); font-size: 12px; line-height: 1; pointer-events: none; }
+.search-page .search-hint { margin: 14px 0 0; color: var(--text-secondary); }
+.search-page .search-status { margin: 14px 0 0; color: var(--text-secondary); font-size: max(13px, calc(12px + 0.14vw)); }
+.search-page .search-status:empty { display: none; }
+.search-page .search-pager { display: flex; align-items: center; justify-content: center; gap: 10px; margin: 14px 0 0; scroll-margin-top: 12px; }
+.search-page .search-pager[hidden] { display: none; }
+.search-page .search-pager-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text-primary); font: inherit; font-size: max(14px, calc(12.5px + 0.25vw)); font-weight: 650; cursor: pointer; transition: border-color 0.15s ease, background-color 0.15s ease; }
+.search-page .search-pager-btn:hover:not(:disabled) { border-color: var(--accent); background: var(--surface-hover); }
+.search-page .search-pager-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.search-page .search-pager-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.search-page .search-pager-info { color: var(--text-secondary); font-size: max(13px, calc(12px + 0.14vw)); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.search-page .search-results { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 12px 0 0; padding: 0; list-style: none; }
+.search-page .search-result-card { display: flex; flex-direction: column; gap: 4px; min-width: 0; min-height: 44px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text-primary); text-decoration: none; transition: border-color 0.15s ease, background-color 0.15s ease; }
+.search-page .search-result-card:hover { border-color: var(--accent); background: var(--surface-hover); }
+.search-page .search-result-card:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.search-page .search-result-poster { display: block; width: 100%; aspect-ratio: 2 / 3; margin: 0 0 4px; border-radius: 8px; background: var(--surface-hover); object-fit: contain; }
+.search-page .search-result-card[data-kind="tv"] .search-result-poster { aspect-ratio: 16 / 9; }
+.search-page .search-result-card[data-kind="song"] .search-result-poster { aspect-ratio: 1 / 1; }
+.search-page .search-result-title { font-size: clamp(12px, calc(4px + 1.3vw), 16px); font-weight: 650; line-height: 1.3; overflow-wrap: anywhere; }
+.search-page .search-result-site { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; overflow-wrap: anywhere; }
+.search-page .search-result-snippet { color: var(--text-secondary); font-size: clamp(12px, calc(7px + 0.7vw), 13px); line-height: 1.45; overflow-wrap: anywhere; }
+.search-page .search-result-snippet mark { padding: 0 1px; border-radius: 3px; background: var(--accent-soft); color: inherit; }
+.search-page .search-result-card .film-cast-other { display: flex; flex-wrap: wrap; gap: 0 8px; font-size: max(12px, calc(11px + 0.2vw)); line-height: 1.3; overflow-wrap: anywhere; }
+.search-page .search-result-card a.film-cast-name { min-width: 0; max-width: 100%; font-size: 12px; line-height: 1.25; white-space: normal; overflow-wrap: anywhere; }
+.search-page .search-empty { margin: 16px 0 0; padding: 16px; border: 1px dashed var(--line); border-radius: 12px; color: var(--text-secondary); text-align: center; }
+.search-page .search-mcu[hidden] { display: none; }
+.search-page .search-mcu { margin: 14px 0 0; }
+.search-page a { text-underline-offset: 0.18em; }
+.search-page .search-lead a { color: var(--text-primary); }
+.search-page .film-cast-name { font-size: max(14px, calc(12.5px + 0.3vw)); font-weight: 700; line-height: 1.4; }
+.search-page .film-cast-other { color: var(--text-secondary); font-size: max(13px, calc(12px + 0.18vw)); line-height: 1.5; }
+.search-page a.film-cast-name { display: inline-flex; align-items: center; align-self: flex-start; min-height: 44px; color: var(--text-primary); text-decoration: underline; text-underline-offset: 0.18em; }
+.search-page a.film-cast-name:hover { color: var(--text-primary); text-decoration-thickness: 2px; }
+@media (max-width: 600px) {
+.search-page .search-results { gap: 4px; }
+.search-page .search-result-card { gap: 2px; padding: 4px; border-radius: 9px; }
+.search-page .search-result-poster { margin-bottom: 3px; border-radius: 6px; }
+.search-page .search-result-site { font-size: 12px; letter-spacing: 0.01em; }
+.search-page .search-result-title { font-size: 12px; line-height: 1.25; }
+.search-page .search-result-snippet { font-size: 12px; line-height: 1.35; }
+.search-page .search-result-card .film-cast-other { font-size: 12px; gap: 0 6px; }
+.search-page .search-result-card a.film-cast-name { font-size: 12px; font-weight: 600; white-space: nowrap; overflow-wrap: normal; }
+}
+@media (max-width: 360px) {
+.search-page { padding-left: 4px; padding-right: 4px; }
+.search-page .search-results { gap: 3px; }
+.search-page .search-result-card { padding: 2px; }
+}
+@media (max-width: 270px) {
+.search-page .search-result-card a.film-cast-name { white-space: normal; overflow-wrap: anywhere; }
+}
+@media (prefers-reduced-motion: reduce) {
+.search-page .search-box-input, .search-page .search-result-card { transition: none; }
+}
+}

@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+### 10:01 ET
+
+- Split `kernel.css` into a shared core and per-site files: `links.css`, `calc.css`, `check.css`, `privacy.css`, `resume.css`, `review.css`, `search.css`, `storyline.css`, `updates.css`, `video.css`, and `midnight.css`. Move each site's rules into its file, update `media.css` and `tip.css`, and update the README.
+
 ### 09:36 ET
 
 - Add `map.css`, `leaflet.css`, `player.css`, `media.css`, and `tip.css` so every site loads all of its style sheets from `css.jao.life`. Update the README.
