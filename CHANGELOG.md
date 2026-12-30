@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+### 13:51 ET
+
+- Move the shared style sheets to `https://john0ogletree.github.io/css/`, remove the custom domain and CNAME file, and update README links.
+
 ### 12:47 ET
 
 - Load the css.jao.life tab icon and home-screen icons from `icon.jao.life`, allow `icon.jao.life` in the content security policy image list, and update the README.
