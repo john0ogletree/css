@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+### 15:56 ET
+
+- Add the Leaflet marker and layer images under `images/` so `leaflet.css` no longer points to missing files.
+
 ### 15:00 ET
 
 - Update the remaining jao.life code comments to use the GitHub Pages addresses.
