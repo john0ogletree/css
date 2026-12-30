@@ -33,9 +33,6 @@ This one shared file keeps all the john0ogletree.github.io sites looking like pa
 - `updates.css` — the updates page styles.
 - `video.css` — the video page styles.
 - `midnight.css` — the Midnight page styles.
-- `map.css` — the map page styles.
-- `leaflet.css` — the Leaflet 1.9.4 map styles, copied unchanged.
-- `images/` — the Leaflet marker and layer pictures used by `leaflet.css`.
 - `player.css` — the video player styles.
 - `media.css` — the pictures page styles.
 - `tip.css` — the tip page styles.
@@ -54,7 +51,7 @@ Load the shared style sheet and the page style sheet on each page:
 ```
 
 Use the page file for the site: `links.css`, `calc.css`, `check.css`, `privacy.css`, `resume.css`, `review.css`, `search.css`, `storyline.css`, `updates.css`, `video.css`, `midnight.css`, `media.css`, or `tip.css`.
-The map page loads `leaflet.css` and `map.css` instead. The 404 page loads only `kernel.css`.
+The 404 page loads only `kernel.css`.
 
 Allow it in the page's content security policy:
 
@@ -75,7 +72,7 @@ With no script, the pages still work and follow the device theme.
 
 ## How pages use the style sheet
 
-Every site loads all of its style sheets from `john0ogletree.github.io/css`: the shared `kernel.css` and its own page file. The map page loads `map.css` and `leaflet.css`. The video page also loads `player.css`, and the tip page loads `tip.css`. The tip widget keeps its own styles inside its shadow root, inside `tip.embed.js`.
+Every site loads all of its style sheets from `john0ogletree.github.io/css`: the shared `kernel.css` and its own page file. The video page also loads `player.css`, and the tip page loads `tip.css`. The tip widget keeps its own styles inside its shadow root, inside `tip.embed.js`.
 Each page file has colour and font settings under its page class, plus the same settings for the light and dark themes. That lets the footer theme switch override the device setting.
 The page then puts class names that describe each part on its elements, such as `.link-card`, `.topbar`, `.result`, or `.seg`. Style rules use those names. There are no single-purpose utility classes such as `bg-color`, `m-4`, or `text-white`. When two sites need the same part, they share one component class in `kernel.css`, so the shared file stays small.
 

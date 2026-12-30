@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+### 16:05 ET
+
+- Remove `map.css`, `leaflet.css`, and the `images/` folder, and update the README.
+
 ### 16:01 ET
 
 - Note the `images/` folder in the README and confirm all CSS asset paths resolve.
