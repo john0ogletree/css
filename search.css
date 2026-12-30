@@ -1,5 +1,5 @@
 /* search page styles for jao.life. Load after kernel.css. */
-@layer base, utilities;
+@layer base, page;
 
 @layer base {
 .search-page { --bg: #0b0d0c; --surface: #151917; --surface-hover: #1b211e; --line: #29312c; --text-primary: #f0f3ee; --text-secondary: #98a39b; --accent: #a4c639; --accent-soft: rgba(164, 198, 57, 0.22); --accent-ring: rgba(164, 198, 57, 0.28); }
@@ -10,7 +10,7 @@
 :root[data-theme="dark"] .search-page { --bg: #0b0d0c; --surface: #151917; --surface-hover: #1b211e; --line: #29312c; --text-primary: #f0f3ee; --text-secondary: #98a39b; --accent: #a4c639; --accent-soft: rgba(164, 198, 57, 0.22); --accent-ring: rgba(164, 198, 57, 0.28); color-scheme: dark; }
 }
 
-@layer utilities {
+@layer page {
 /* Search page: title, search box, result cards and the empty state. */
 .search-page {
     max-width: 760px;

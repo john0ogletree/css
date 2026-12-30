@@ -1,5 +1,5 @@
 /* updates page styles for jao.life. Load after kernel.css. */
-@layer base, utilities;
+@layer base;
 
 @layer base {
 .updates-page {

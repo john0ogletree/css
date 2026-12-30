@@ -1,5 +1,5 @@
 /* midnight page styles for jao.life. Load after kernel.css. */
-@layer base, utilities;
+@layer base;
 
 @layer base {
 .page-midnight { --bg: #eef2fb; --glow-a: rgba(99, 102, 241, .16); --glow-b: rgba(56, 189, 248, .14); --panel: rgba(255, 255, 255, .94); --panel-border: rgba(15, 23, 42, .10); --screen: #f4f7fd; --screen-border: rgba(15, 23, 42, .09); --text: #101828; --muted: #5d6b82; --accent: #4f46e5; --badge-bg: #e8eaff; --badge-border: #c7ccff; --badge-text: #3730a3; --focus: #4338ca; --shadow: 0 24px 60px -20px rgba(30, 41, 90, .35), 0 2px 6px rgba(15, 23, 42, .06); }
@@ -12,34 +12,174 @@
 :root[data-theme="dark"] .page-midnight { --bg: #050816; --glow-a: rgba(129, 140, 248, .20); --glow-b: rgba(56, 189, 248, .12); --panel: rgba(13, 20, 40, .96); --panel-border: rgba(148, 163, 184, .16); --screen: #080f24; --screen-border: rgba(148, 163, 184, .14); --text: #eef2ff; --muted: #94a3c4; --accent: #a5b4fc; --badge-bg: #1a2547; --badge-border: rgba(165, 180, 252, .24); --badge-text: #c7d2fe; --focus: #7dd3fc; --shadow: 0 30px 70px -24px rgba(0, 0, 0, .8), 0 2px 8px rgba(0, 0, 0, .35); color-scheme: dark; }
 }
 
-@layer utilities {
-.text-max-12px-2-54vmin.text-max-12px-2-54vmin { font-size: max(12px, 2.54vmin); }
-.w-min-94vw-92vmin.w-min-94vw-92vmin { width: min(94vw, 92vmin); }
-.p-0-0-80vmin.p-0-0-80vmin { padding: 0 0.80vmin; }
-.brand .w-3-49vmin.w-3-49vmin { width: 3.49vmin; }
-.brand .text-max-12px-3-08vmin.text-max-12px-3-08vmin { font-size: max(12px, 3.08vmin); }
-.text-max-12px-2-38vmin.text-max-12px-2-38vmin { font-size: max(12px, 2.38vmin); }
-.items-flex-start.items-flex-start { align-items: flex-start; }
-.gap-1-20vmin.gap-1-20vmin { gap: 1.20vmin; }
-.p-4-00vmin-2-60vmin.p-4-00vmin-2-60vmin { padding: 4.00vmin 2.60vmin; }
-.rounded-3-00vmin.rounded-3-00vmin { border-radius: 3.00vmin; }
-.flex-1-1-0.flex-1-1-0 { flex: 1 1 0; }
-.gap-1-00vmin.gap-1-00vmin { gap: 1.00vmin; }
-.text-11-00vmin.text-11-00vmin { font-size: 11.00vmin; }
-.text-max-12px-2-05vmin.text-max-12px-2-05vmin { font-size: max(12px, 2.05vmin); }
-@media (max-height: 420px), (max-width: 260px) {
-.compact\:gap-35rem.compact\:gap-35rem { gap: .35rem; }
+.page-midnight {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.50vmin;
+  padding: max(.5rem, env(safe-area-inset-top)) max(.5rem, env(safe-area-inset-right)) max(.5rem, env(safe-area-inset-bottom)) max(.5rem, env(safe-area-inset-left));
+  background: radial-gradient(circle at 12% 10%, var(--glow-a), transparent 40%),
+    radial-gradient(circle at 88% 90%, var(--glow-b), transparent 38%),
+    var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
 }
-@media (max-height: 420px), (max-width: 260px) {
-.compact\:p-4rem.compact\:p-4rem { padding: .4rem; }
+
+.countdown {
+  width: min(94vw, 92vmin);
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 2.05vmin;
+  padding: 2.80vmin;
+  background: var(--panel);
+  border: 1px solid var(--panel-border);
+  border-radius: 4.20vmin;
+  box-shadow: var(--shadow);
 }
-@media (max-height: 420px), (max-width: 260px) {
-.compact\:gap-06rem.compact\:gap-06rem { gap: .06rem; }
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: 0 .80vmin;
 }
-@media (max-height: 420px), (max-width: 260px) {
-.compact\:p-6rem-25rem.compact\:p-6rem-25rem { padding: .6rem .25rem; }
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .45rem;
+  min-width: 0;
 }
-@media (max-height: 420px), (max-width: 260px) {
-.compact\:text-15vmin.compact\:text-15vmin { font-size: 15vmin; }
+
+.midnight-icon {
+  flex: none;
+  width: 3.49vmin;
+  height: auto;
+  color: var(--accent);
 }
+
+.midnight-title {
+  margin: 0;
+  color: var(--muted);
+  font-size: max(12px, 3.08vmin);
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: normal;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  padding: .2rem .45rem;
+  border: 1px solid var(--badge-border);
+  border-radius: 999px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  font-size: max(12px, 2.38vmin);
+  font-weight: 650;
+  letter-spacing: .05em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.badge::before {
+  content: "";
+  width: .38em;
+  height: .38em;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.clock {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.20vmin;
+  padding: 4.00vmin 2.60vmin;
+  background: var(--screen);
+  border: 1px solid var(--screen-border);
+  border-radius: 3.00vmin;
+}
+
+.unit {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.00vmin;
+}
+
+.number {
+  display: block;
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 11.00vmin;
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -.03em;
+  line-height: 1.08;
+}
+
+.label {
+  color: var(--muted);
+  font-size: max(12px, 2.05vmin);
+  font-weight: 650;
+  letter-spacing: .08em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.colon {
+  flex: none;
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 11.00vmin;
+  font-weight: 600;
+  line-height: 1.08;
+}
+
+.note {
+  margin: 0;
+  color: var(--muted);
+  font-size: max(12px, 2.54vmin);
+  line-height: 1.35;
+  text-align: center;
+}
+
+@media (max-height: 420px), (max-width: 260px) {
+  .page-midnight {
+    padding: max(.25rem, env(safe-area-inset-top)) max(.25rem, env(safe-area-inset-right)) max(.25rem, env(safe-area-inset-bottom)) max(.25rem, env(safe-area-inset-left));
+  }
+  .countdown {
+    gap: .35rem;
+    padding: .4rem;
+    border-radius: .95rem;
+  }
+  .badge,
+  .label,
+  .note,
+  .site-foot {
+    display: none;
+  }
+  .clock {
+    gap: .06rem;
+    padding: .6rem .25rem;
+    border-radius: .6rem;
+  }
+  .number,
+  .colon {
+    font-size: 15vmin;
+  }
 }

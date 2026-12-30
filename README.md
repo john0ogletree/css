@@ -11,7 +11,6 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 
 - **CSS:** the style language of web pages. A style sheet is written in CSS.
 - **Class name:** a label in the page's text that tells the browser which style to use. For example, `.page-review` is a class name.
-- **Utility class:** a style with one small job, such as setting a colour or a space.
 - **Theme:** a set of colours and text styles for light or dark mode.
 - **Font:** a set of letter shapes.
 - **Media query:** a style rule for a certain screen size or device setting.
@@ -22,7 +21,7 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 
 ## What is here
 
-- `kernel.css` — the shared style sheet for the family. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles, shared parts, and the small single-purpose classes that more than one site uses.
+- `kernel.css` — the shared style sheet for the family. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles, shared parts, and the shared component classes that more than one site uses. Every class name describes what the part is, not how it looks.
 - `links.css` — the jao.life links page styles.
 - `calc.css` — the calculator page styles.
 - `check.css` — the check page styles.
@@ -78,7 +77,7 @@ With no script, the pages still work and follow the device theme.
 
 Every site loads all of its style sheets from `css.jao.life`: the shared `kernel.css` and its own page file. The map page loads `map.css` and `leaflet.css`. The video page also loads `player.css`, and the tip page loads `tip.css`. The tip widget keeps its own styles inside its shadow root, inside `tip.embed.js`.
 Each page file has colour and font settings under its page class, plus the same settings for the light and dark themes. That lets the footer theme switch override the device setting.
-The page then puts small class names on its elements for layout, text, colours, states, and screen rules. Each class name does one job. When two sites need the same rule, they share one class in `kernel.css`, so the shared file stays small.
+The page then puts class names that describe each part on its elements, such as `.link-card`, `.topbar`, `.result`, or `.seg`. Style rules use those names. There are no single-purpose utility classes such as `bg-color`, `m-4`, or `text-white`. When two sites need the same part, they share one component class in `kernel.css`, so the shared file stays small.
 
 Some class names in the page text must stay in step with the page's script or styles. Check these before you rename them:
 `.page-links`, `.link-card`, `.search-*`, `.page-calc`, `.page-check`, `.page-storyline`, `.page-midnight`, `.page-privacy`, `.page-resume`, `.page-review`, and `.page-video`.
@@ -95,29 +94,8 @@ The tab icon and home-screen icons for css.jao.life are in the `media` repo at `
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 The web manifest adds this page to a phone home screen and opens it full screen.
 
-## Screen rule class names
+## Screen rules
 
-Rules for screen size, printing, animation, and the light or dark setting use a prefix with a colon.
-Put the prefix before the property name, such as `max-w-240:hidden`, `print:inline`, `compact:p-35rem`, or `motion-reduce:transition-none-2`.
-In a style sheet, write a backslash before the colon: `.max-w-240\:hidden`.
-
-`@media` is the browser's way to write a rule for a screen size. Those rules keep the normal browser syntax, such as `@media (max-height: 480px)`.
-Only the class names use colon prefixes. The browser reads the colon in `(max-height: 480px)` as the separator between the feature and its value, so that part cannot change.
-
-| Prefix | When it applies |
-| --- | --- |
-| `max-w-240:` | Width is 240 px or less |
-| `max-w-239:` | Width is 239 px or less |
-| `max-w-300:` | Width is 300 px or less |
-| `max-h-480:` | Height is 480 px or less |
-| `max-h-360:` | Height is 360 px or less |
-| `min-w-600:` | Width is 600 px or more |
-| `min-w-600-max-w-899:` | Width is 600 to 899 px |
-| `min-w-900:` | Width is 900 px or more |
-| `min-w-1600:` | Width is 1600 px or more |
-| `compact:` | Height is 420 px or less, or width is 260 px or less |
-| `print:` | Printed page |
-| `light:` | Device uses the light colour scheme |
-| `motion-reduce:` | Visitor asks for less motion |
-| `motion-ok:` | Visitor allows motion |
-| `can-hover:` | Device supports hover |
+Rules for screen size, printing, animation, and the light or dark setting use normal `@media` rules in each style sheet, such as `@media (max-height: 480px)` or `@media (prefers-reduced-motion: reduce)`.
+There are no screen-rule class prefixes such as `max-w-240:hidden` or `motion-reduce:transition-none`.
+Keep class names semantic: describe the part or state, such as `.topbar`, `.result-body`, `.check-rule`, or `.is-over`.

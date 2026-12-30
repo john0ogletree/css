@@ -1,7 +1,7 @@
 /* review page styles for jao.life. Load after kernel.css. */
-@layer base, utilities;
+@layer base, page;
 
-@layer utilities {
+@layer page {
 /* Reviews page: header, search, filter chips, review cards and single review view. */
 .page-review {
     min-height: 100vh;

@@ -1,5 +1,5 @@
 /* video page styles for jao.life. Load after kernel.css. */
-@layer base, utilities;
+@layer base;
 
 @layer base {
 .page-video { --bg: #f3f6f0; --glow-a: rgba(164, 198, 57, .20); --glow-b: rgba(44, 107, 79, .10); --surface: #ffffff; --surface-2: #eef4ec; --border: #dfe6da; --text: #141a16; --muted: #5d6961; --accent: #2c6b4f; --badge-bg: rgba(44, 107, 79, .08); --badge-border: rgba(63, 107, 31, .34); --badge-text: #2f5b18; --shadow: 0 18px 44px -22px rgba(20, 30, 22, .28), 0 2px 6px rgba(20, 30, 22, .06); }
@@ -12,51 +12,306 @@
 :root[data-theme="dark"] .page-video { --bg: #0b0d0c; --glow-a: rgba(164, 198, 57, .16); --glow-b: rgba(56, 189, 248, .06); --surface: #151917; --surface-2: #1b211e; --border: #29312c; --text: #f0f3ee; --muted: #98a39b; --accent: #a4c639; --badge-bg: rgba(164, 198, 57, .1); --badge-border: rgba(164, 198, 57, .3); --badge-text: #b9d95a; --shadow: 0 20px 48px -22px rgba(0, 0, 0, .7), 0 2px 8px rgba(0, 0, 0, .3); color-scheme: dark; }
 }
 
-@layer utilities {
-.p-max-12px-env-safe-area-inset-top-m-3b90.p-max-12px-env-safe-area-inset-top-m-3b90 { padding: max(12px, env(safe-area-inset-top)) max(12px, calc(8px + 2.4vw)) max(18px, env(safe-area-inset-bottom)); }
-.bg-radial-gradient-70pct-34pct-at-50p-fd4f.bg-radial-gradient-70pct-34pct-at-50p-fd4f { background: radial-gradient(70% 34% at 50% 0%, var(--glow-a), transparent 72%),
-      radial-gradient(52% 30% at 100% 18%, var(--glow-b), transparent 72%),
-      var(--bg); }
-.max-w-820px.max-w-820px { max-width: 820px; }
-.mb-calc-10px-6vw.mb-calc-10px-6vw { margin-bottom: calc(10px + .6vw); }
-.brand .w-28px.w-28px { width: 28px; }
-.brand .h-28px.h-28px { height: 28px; }
-.brand .text-max-20px-calc-17px-8vw.text-max-20px-calc-17px-8vw { font-size: max(20px, calc(17px + .8vw)); }
-.brand .tracking-02em.tracking-02em { letter-spacing: -.02em; }
-.p-4px-10px.p-4px-10px { padding: 4px 10px; }
-.text-max-12px-calc-10px-2vw.text-max-12px-calc-10px-2vw { font-size: max(12px, calc(10px + .2vw)); }
-.m-0-0-calc-14px-8vw.m-0-0-calc-14px-8vw { margin: 0 0 calc(14px + .8vw); }
-.text-max-13px-calc-11-5px-35vw.text-max-13px-calc-11-5px-35vw { font-size: max(13px, calc(11.5px + .35vw)); }
-.font-ui-monospace-sfmono-regular-menlo-ae0b.font-ui-monospace-sfmono-regular-menlo-ae0b { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
-.text-92em.text-92em { font-size: .92em; }
-.p-1px-5px.p-1px-5px { padding: 1px 5px; }
-.rounded-5px.rounded-5px { border-radius: 5px; }
-.p-calc-6px-4vw.p-calc-6px-4vw { padding: calc(6px + .4vw); }
-.rounded-calc-14px-5vw.rounded-calc-14px-5vw { border-radius: calc(14px + .5vw); }
-.m-calc-8px-3vw-0-0.m-calc-8px-3vw-0-0 { margin: calc(8px + .3vw) 0 0; }
-.text-max-12px-calc-10-5px-25vw.text-max-12px-calc-10-5px-25vw { font-size: max(12px, calc(10.5px + .25vw)); }
-.mt-calc-20px-1vw.mt-calc-20px-1vw { margin-top: calc(20px + 1vw); }
-.m-0-0-calc-8px-3vw.m-0-0-calc-8px-3vw { margin: 0 0 calc(8px + .3vw); }
-.text-max-15px-calc-13px-35vw.text-max-15px-calc-13px-35vw { font-size: max(15px, calc(13px + .35vw)); }
-.tracking-01em.tracking-01em { letter-spacing: -.01em; }
-.use .p-calc-11px-5vw-calc-12px-5vw.p-calc-11px-5vw-calc-12px-5vw { padding: calc(11px + .5vw) calc(12px + .5vw); }
-.use .overflow-x-auto.overflow-x-auto { overflow-x: auto; }
-.use .use-pre { max-height: 60vh; overflow-y: auto; }
-.use .copy-status { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-.pl-1-2em.pl-1-2em { padding-left: 1.2em; }
-.text-max-13px-calc-11-5px-3vw.text-max-13px-calc-11-5px-3vw { font-size: max(13px, calc(11.5px + .3vw)); }
-.list li + .mt-4px.mt-4px { margin-top: 4px; }
-.grid-template-columns-repeat-2-minmax-0-1fr.grid-template-columns-repeat-2-minmax-0-1fr { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.gap-8px-16px.gap-8px-16px { gap: 8px 16px; }
-.text-max-12px-calc-11px-25vw.text-max-12px-calc-11px-25vw { font-size: max(12px, calc(11px + .25vw)); }
-.min-w-1-5em.min-w-1-5em { min-width: 1.5em; }
-.p-2px-6px.p-2px-6px { padding: 2px 6px; }
-.border-bottom-width-2px.border-bottom-width-2px { border-bottom-width: 2px; }
-.rounded-6px.rounded-6px { border-radius: 6px; }
-.text-max-12px-92em.text-max-12px-92em { font-size: max(12px, .92em); }
+/* Video page layout and components. These rules are unlayered so they win over the shared kernel layers. */
+.page-video {
+  margin: 0;
+  min-height: 100vh;
+  padding: max(12px, env(safe-area-inset-top)) max(12px, calc(8px + 2.4vw)) max(18px, env(safe-area-inset-bottom));
+  background: radial-gradient(70% 34% at 50% 0%, var(--glow-a), transparent 72%), radial-gradient(52% 30% at 100% 18%, var(--glow-b), transparent 72%), var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, Inter, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.video-app {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  overflow-wrap: break-word;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: calc(10px + .6vw);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.brand-icon {
+  flex: none;
+  width: 28px;
+  height: 28px;
+  color: var(--accent);
+}
+.brand-title {
+  margin: 0;
+  font-size: max(20px, calc(17px + .8vw));
+  font-weight: 700;
+  letter-spacing: -.02em;
+  line-height: 1.15;
+}
+
+.video-app .badge {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: center;
+  gap: .15em .45em;
+  max-width: 100%;
+  padding: 4px 10px;
+  border: 1px solid var(--badge-border);
+  border-radius: 999px;
+  background: var(--badge-bg);
+  color: var(--badge-text);
+  font-size: max(12px, calc(10px + .2vw));
+  font-weight: 600;
+  letter-spacing: .01em;
+  line-height: 1.3;
+  text-align: center;
+  overflow-wrap: break-word;
+  white-space: nowrap;
+}
+
+.lede {
+  margin: 0 0 calc(14px + .8vw);
+  max-width: 62ch;
+  color: var(--muted);
+  font-size: max(13px, calc(11.5px + .35vw));
+  line-height: 1.5;
+}
+
+.code-chip {
+  padding: 1px 5px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .92em;
+}
+
+.demo,
+.use,
+.features,
+.keys {
+  margin-top: calc(20px + 1vw);
+}
+
+.player-shell {
+  padding: calc(6px + .4vw);
+  border: 1px solid var(--border);
+  border-radius: calc(14px + .5vw);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.demo-download:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.preview-options,
+.theme-options,
+.preview-fields {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: calc(8px + .3vw) 0 0;
+}
+.preview-fields {
+  gap: 8px 16px;
+}
+.preview-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.option-label {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.option-button,
+.copy-button,
+.cover-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 13px;
+  font-weight: 650;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+  transition: border-color .15s ease, background-color .15s ease, color .15s ease, transform .15s ease;
+}
+.option-button,
+.copy-button {
+  padding: 0 12px;
+}
+.cover-close {
+  padding: 10px 14px;
+}
+.cover-close[hidden] {
+  display: none;
+}
+.copy-button {
+  flex: 0 0 auto;
+}
+.option-button:hover,
+.copy-button:hover,
+.cover-close:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+}
+.option-button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--surface-2);
+  color: var(--accent);
+}
+.option-button:active,
+.copy-button:active,
+.cover-close:active {
+  transform: scale(.95);
+}
+.option-button:focus-visible,
+.copy-button:focus-visible,
+.cover-close:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.field-input {
+  min-height: 44px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  font-size: 16px;
+}
+.field-input::placeholder {
+  color: var(--muted);
+  opacity: .82;
+}
+.field-input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.note {
+  margin: calc(8px + .3vw) 0 0;
+  color: var(--muted);
+  font-size: max(12px, calc(10.5px + .25vw));
+  line-height: 1.5;
+}
+
+.section-title {
+  margin: 0 0 calc(8px + .3vw);
+  font-size: max(15px, calc(13px + .35vw));
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+
+.use-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 0 calc(8px + .3vw);
+}
+.use-head .section-title {
+  margin: 0;
+}
+
+.use-pre {
+  max-height: 60vh;
+  margin: 0;
+  padding: calc(11px + .5vw) calc(12px + .5vw);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface);
+  color: var(--text);
+  overflow-x: auto;
+  overflow-y: auto;
+  font-size: max(12px, calc(10.5px + .25vw));
+  line-height: 1.55;
+}
+.snippet-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .92em;
+}
+.use .copy-status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.feature-list {
+  margin: 0;
+  padding-left: 1.2em;
+  color: var(--text);
+  font-size: max(13px, calc(11.5px + .3vw));
+  line-height: 1.55;
+}
+.feature-list li + li {
+  margin-top: 4px;
+}
+
+.key-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--muted);
+  font-size: max(12px, calc(11px + .25vw));
+  line-height: 1.5;
+}
+.key-chip {
+  display: inline-block;
+  min-width: 1.5em;
+  padding: 2px 6px;
+  border: 1px solid var(--border);
+  border-bottom-width: 2px;
+  border-radius: 6px;
+  background: var(--surface);
+  color: var(--text);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: max(12px, .92em);
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: center;
+}
+
 @media (prefers-reduced-motion: reduce) {
-.motion-off-video *, .motion-off-video *::before, .motion-off-video *::after { transition: none !important; animation: none !important; }
+  .page-video *,
+  .page-video *::before,
+  .page-video *::after {
+    transition: none !important;
+    animation: none !important;
+  }
 }
-/* The video player script creates the .vp box, so keep Page Video's corner radius. */
-.page-video .player-shell .vp { border-radius: calc(10px + .3vw); }
-}
+

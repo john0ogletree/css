@@ -1,5 +1,5 @@
 /* privacy page styles for jao.life. Load after kernel.css. */
-@layer base, utilities;
+@layer base;
 
 @layer base {
 .page-privacy { --bg: #0a0a0a; --surface: #141414; --surface-2: #1b1b1d; --surface-hover: #1b1b1d; --border: #262626; --line: #262626; --text: #ededed; --text-primary: #ededed; --text-secondary: #9a9aa4; --muted: #9a9aa4; --accent: #7fd0b0; --warn: #f0a12a; --bad: #ff5a6a; --pad: calc(7.84px + 2.092vw); }
@@ -13,8 +13,110 @@
 @media print {
 .page-privacy, :root[data-theme] .page-privacy { --bg: #ffffff; --surface: #ffffff; --border: #bbbbbb; --text: #000000; --text-primary: #000000; --text-secondary: #333333; --muted: #333333; --line: #bbbbbb; --accent: #000000; }
 }
+
+body.page-privacy {
+  margin: 0;
+  min-height: 100dvh;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, Inter, sans-serif;
+  font-size: calc(14px + 0.4vw);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  overflow-wrap: break-word;
+  padding-bottom: var(--end-space, 10rem);
 }
 
-@layer utilities {
-.mt-7 { margin-top: 1.8rem; }
+.policy-main {
+  max-width: 100%;
+  margin: 0 auto;
+  padding: var(--pad) var(--pad) calc(var(--pad) * 2);
+}
+
+.policy-header {
+  margin-bottom: 1.5rem;
+}
+
+.policy-title {
+  margin: 0;
+  font-size: calc(19.86px + 1.882vw);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.policy-title-accent {
+  color: var(--accent);
+}
+
+.page-privacy .lede {
+  margin: 0.5rem 0 0;
+  max-width: 100%;
+  color: var(--muted);
+}
+
+.page-privacy .pledge {
+  margin: 0.9rem 0 0;
+  padding: 0.75rem 0.9rem;
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent);
+  border-radius: 10px;
+  color: var(--muted);
+  font-size: 0.92em;
+}
+
+.page-privacy .pledge b {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.policy-section {
+  margin-top: 1.8rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+
+.policy-heading {
+  margin: 0 0 0.5rem;
+  font-size: 1.05em;
+  font-weight: 600;
+}
+
+.policy-text {
+  margin: 0.4rem 0 0;
+}
+
+.policy-link {
+  color: var(--text);
+  text-underline-offset: 0.2em;
+  text-decoration-color: var(--line);
+}
+
+.policy-link:hover {
+  text-decoration-color: currentColor;
+}
+
+.policy-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (max-width: 300px) {
+  body.page-privacy {
+    font-size: 13px;
+  }
+  .policy-title {
+    font-size: 1.35rem;
+  }
+  .page-privacy .pledge {
+    padding: 0.55rem 0.65rem;
+  }
+}
+
+@media print {
+  body.page-privacy {
+    padding-bottom: 0;
+  }
+}
 }

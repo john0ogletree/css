@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+### 12:18 ET
+
+- Remove every utility class and utility rule from the shared style sheet family. Rewrite all site style sheets with semantic component names, fold shared parts such as `.dock`, `.tip-card*`, `.badge`, and `.site-wip` into `kernel.css` under the base layer, and update the README.
+
 ### 11:18 ET
 
 - Add `.use-pre` and `.use .copy-status` to `video.css` so the video page needs no inline styles under its content security policy.

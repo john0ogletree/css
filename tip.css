@@ -1,7 +1,7 @@
 /* tip page styles for jao.life. Load after kernel.css. */
-@layer base, utilities;
+@layer base, page;
 
-@layer utilities {
+@layer page {
 .visible { display: flex; }
 }
 
