@@ -1,11 +1,11 @@
 # john0ogletree.github.io/css
 
-The shared style sheet for the jao.life sites, served at [john0ogletree.github.io/css](https://john0ogletree.github.io/css).
+The shared style sheet for the john0ogletree.github.io sites, served at [john0ogletree.github.io/css](https://john0ogletree.github.io/css).
 
 ## In plain words
 
 A style sheet is a file that tells web pages how to look: colours, text sizes, spacing, and layout.
-This one shared file keeps all the jao.life sites looking like part of the same family.
+This one shared file keeps all the john0ogletree.github.io sites looking like part of the same family.
 
 ## Words used here
 
@@ -22,7 +22,7 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 ## What is here
 
 - `kernel.css` — the shared style sheet for the family. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles, shared parts, and the shared component classes that more than one site uses. Every class name describes what the part is, not how it looks.
-- `links.css` — the jao.life links page styles.
+- `links.css` — the john0ogletree.github.io/Link-in-bio links page styles.
 - `calc.css` — the calculator page styles.
 - `check.css` — the check page styles.
 - `privacy.css` — the privacy policy page styles.
@@ -38,7 +38,7 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 - `player.css` — the video player styles.
 - `media.css` — the pictures page styles.
 - `tip.css` — the tip page styles.
-- `404.html` — the shared not-found page for the jao.life sites.
+- `404.html` — the shared not-found page for the john0ogletree.github.io sites.
 
 The shared parts include badges (small labels), the footer, the privacy footer, the work-in-progress notice, the theme switch, buttons, filter buttons, the contact bar, and the error page.
 Each site loads `kernel.css` and then its own page file. The shared file holds what more than one site uses. A page file holds that site's colour and font settings, layout rules, and classes used only on that page. The 404 page loads only `kernel.css`.

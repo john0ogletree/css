@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+### 14:38 ET
+
+- Update the remaining jao.life labels and description text to use the GitHub Pages addresses.
+
 ### 13:51 ET
 
 - Move the shared style sheets to `https://john0ogletree.github.io/css/`, remove the custom domain and CNAME file, and update README links.

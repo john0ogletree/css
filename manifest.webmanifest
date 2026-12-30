@@ -1,7 +1,7 @@
 {
-  "name": "CSS — jao.life",
+  "name": "CSS — john0ogletree.github.io/css",
   "short_name": "CSS",
-  "description": "The shared stylesheet for the jao.life sites.",
+  "description": "The shared stylesheet for the john0ogletree.github.io sites.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
