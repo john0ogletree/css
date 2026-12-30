@@ -10,7 +10,7 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 ## Words used here
 
 - **CSS:** the style language of web pages. A style sheet is written in CSS.
-- **Utility class:** a label in the page's text that tells the browser one small style to use. For example, `.mt-6px` adds a small top margin.
+- **Class name:** a label in the page's text that tells the browser which style to use. For example, `.page-review` is a class name.
 - **Utility class:** a style with one small job, such as setting a colour or a space.
 - **Theme:** a set of colours and text styles for light or dark mode.
 - **Font:** a set of letter shapes.
@@ -22,11 +22,12 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 
 ## What is here
 
-- `kernel.css` — the one shared style sheet. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), colour and font settings for each site, and single-purpose utility classes only. It has no component or page classes.
+- `kernel.css` — the one shared style sheet. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles (including the December countdown text on the same line), shared parts, and small single-purpose classes for page elements.
 - `404.html` — the shared not-found page for the jao.life sites.
 - `CNAME` — the custom domain name.
 
-Every component (badges, footer, privacy footer, work-in-progress notice, theme switch, buttons, filter buttons, contact bar, error page, updates page, search page, and each site's parts) is built from utility classes in the page markup. The page's colour and font settings are selected by a `data-page` attribute on the body, such as `data-page="links review"`; the settings use `[data-page~="..."]` selectors, not classes.
+The shared parts include badges (small labels), the footer, the privacy footer, the work-in-progress notice, the theme switch, buttons, filter buttons, the contact bar, the error page, the updates page, and the search page.
+Most sites that use `kernel.css` also have their own section in it. For example, `.page-review` styles the review site, `.search-page` styles the search site, and `.page-storyline` styles the Storyline tool.
 
 ## How to use it
 
@@ -46,7 +47,7 @@ Video also loads its own `player.css`, so its rule keeps `'self'` too.
 Load the shared helpers on those pages with this tag in the head, after the style sheet:
 
 ```html
-<script src="https://js.jao.life/site.js?v=2"></script>
+<script src="https://js.jao.life/site.js?v=1"></script>
 ```
 
 Allow `https://js.jao.life` in `script-src`. The helpers live in the `js` repo at `js.jao.life`.
@@ -57,16 +58,19 @@ With no script, the pages still work and follow the device theme.
 
 Most page styles live in `kernel.css`.
 Some pages keep extra styles: the map uses `map.css`, the video player uses `player.css`, the media and tip pages have a style block inside the page, and the tip widget keeps its styles inside its shadow root.
-Each page that uses `kernel.css` has colour and font settings under its `[data-page~="..."]` attribute selector, plus the same settings for the light and dark themes. That lets the footer theme switch override the device setting.
-The page then puts small utility class names on its elements for layout, text, colours, states, and screen rules. Each utility class does one job. When two pages need the same rule, they share one utility class, so the file stays small. Pages use `data-*` attributes, not class names, for script hooks.
+Each page that uses `kernel.css` has colour and font settings under its page class, plus the same settings for the light and dark themes. That lets the footer theme switch override the device setting.
+The page then puts small class names on its elements for layout, text, colours, states, and screen rules. Each class name does one job. When two pages need the same rule, they share one class, so the file stays small.
 
-The Storyline page uses utilities for its paper-and-ink look: masthead, studio bar, preview panel, editor, shelf cards, rounded stage, 4:5 label, grid, zoom, drag bar, starter overlay, phone tabs, thumbnail strip, round tip button, serif text, and lime download button.
+Some class names in the page text must stay in step with the page's script or styles. Check these before you rename them:
+`.page-links`, `.link-card`, `.search-*`, `.page-calc`, `.page-check`, `.page-storyline`, `.page-midnight`, `.page-privacy`, `.page-resume`, `.page-review`, and `.page-video`.
+
+The Storyline page has extra `.page-storyline` rules for its paper-and-ink look. These cover the masthead, studio bar, preview panel, editor, shelf cards, rounded stage, 4:5 label, grid, zoom, drag bar, starter overlay, phone tabs, thumbnail strip, round tip button, serif text (letters with small strokes at the ends), and lime download button.
 The Storyline Feed preview crops the stage to 4:5 and hides the guide and phone context.
 On wide screens, the preview panel is only as wide as the stage and its padding, so it does not leave empty dark space around the stage.
 
-The Reviews page uses utilities for its header, search box with the `/` key hint, category, sort, and rating buttons, review cards with cover art and a Share button, empty state, reading progress bar, text size buttons, spoiler fold, score-by-part table, copy and share image actions, previous and next links, related reviews, the title row with Listen and Share buttons, the Best of page, and print styles.
+The Reviews page has extra `.page-review` rules for its header, search box with the `/` key hint, category, sort, and rating buttons, review cards with cover art and a Share button, empty state, reading progress bar, text size buttons, spoiler fold, score-by-part table, copy and share image actions, previous and next links, related reviews, the title row with Listen and Share buttons, the Best of page, and print styles.
 
-The small site icon tile on the link cards uses utilities; it grows and shrinks with the screen and has light and dark colours. The icon files are in the `media` repo at `media.jao.life`.
+`.link-favicon` styles the small site icon tile on the link cards. It grows and shrinks with the screen and has light and dark colours. The icon files are in the `media` repo at `media.jao.life`.
 
 The tab icon and home-screen icons for css.jao.life are in the `media` repo at `media.jao.life/css/`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.

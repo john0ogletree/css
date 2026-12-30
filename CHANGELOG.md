@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-30
+
+### 09:03 ET
+
+- Restore the regular style sheet: put back the named component and page classes in `kernel.css` and the `404.html` page instead of the utility-only rules. Keep the reduced-motion banner wrap fix by wrapping the banner track and letting the countdown shrink and wrap.
+
 ## 2026-12-29
 
 ### 23:19 ET
