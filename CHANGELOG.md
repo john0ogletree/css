@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+### 11:18 ET
+
+- Add `.use-pre` and `.use .copy-status` to `video.css` so the video page needs no inline styles under its content security policy.
+
 ### 10:01 ET
 
 - Split `kernel.css` into a shared core and per-site files: `links.css`, `calc.css`, `check.css`, `privacy.css`, `resume.css`, `review.css`, `search.css`, `storyline.css`, `updates.css`, `video.css`, and `midnight.css`. Move each site's rules into its file, update `media.css` and `tip.css`, and update the README.

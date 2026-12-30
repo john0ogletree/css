@@ -41,6 +41,8 @@
 .tracking-01em.tracking-01em { letter-spacing: -.01em; }
 .use .p-calc-11px-5vw-calc-12px-5vw.p-calc-11px-5vw-calc-12px-5vw { padding: calc(11px + .5vw) calc(12px + .5vw); }
 .use .overflow-x-auto.overflow-x-auto { overflow-x: auto; }
+.use .use-pre { max-height: 60vh; overflow-y: auto; }
+.use .copy-status { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .pl-1-2em.pl-1-2em { padding-left: 1.2em; }
 .text-max-13px-calc-11-5px-3vw.text-max-13px-calc-11-5px-3vw { font-size: max(13px, calc(11.5px + .3vw)); }
 .list li + .mt-4px.mt-4px { margin-top: 4px; }
