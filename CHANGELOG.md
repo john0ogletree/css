@@ -2,6 +2,10 @@
 
 ## 2026-12-29
 
+### 23:11 ET
+
+- Fix the utility-only conversion from browser checks: restore the manual Light and Dark page color rules for each `data-page` value and the print color rules for privacy and resume, remove duplicate `font-inherit` rules, keep calculator key colors and error spacing, reset spacing on links pages, keep the second banner count hidden under reduced motion, and keep `gap-x-2px` at zero row gap.
+
 ### 18:00 ET
 
 - Remove every defined component and page class from `kernel.css`: footer, buttons, badges, filter row, contact bar, theme switch, error page, privacy footer, work-in-progress notice and the old banner markup. Add the single-purpose utilities they need, move page colour and font settings to `[data-page~="..."]` attribute selectors, and use `data-*` attributes for script hooks. Update the shared 404 page and the README.
