@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+### 16:01 ET
+
+- Note the `images/` folder in the README and confirm all CSS asset paths resolve.
+
 ### 15:56 ET
 
 - Add the Leaflet marker and layer images under `images/` so `leaflet.css` no longer points to missing files.

@@ -35,6 +35,7 @@ This one shared file keeps all the john0ogletree.github.io sites looking like pa
 - `midnight.css` — the Midnight page styles.
 - `map.css` — the map page styles.
 - `leaflet.css` — the Leaflet 1.9.4 map styles, copied unchanged.
+- `images/` — the Leaflet marker and layer pictures used by `leaflet.css`.
 - `player.css` — the video player styles.
 - `media.css` — the pictures page styles.
 - `tip.css` — the tip page styles.
