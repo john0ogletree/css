@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+### 15:00 ET
+
+- Update the remaining jao.life code comments to use the GitHub Pages addresses.
+
 ### 14:38 ET
 
 - Update the remaining jao.life labels and description text to use the GitHub Pages addresses.
