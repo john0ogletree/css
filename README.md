@@ -22,7 +22,12 @@ This one shared file keeps all the jao.life sites looking like part of the same 
 
 ## What is here
 
-- `kernel.css` — the one shared style sheet. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles (including the December countdown text on the same line), shared parts, and small single-purpose classes for page elements.
+- `kernel.css` — the shared style sheet for the family. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles, shared parts, and small single-purpose classes for page elements.
+- `map.css` — the map page styles.
+- `leaflet.css` — the Leaflet 1.9.4 map styles, copied unchanged.
+- `player.css` — the video player styles.
+- `media.css` — the pictures page styles.
+- `tip.css` — the tip page styles.
 - `404.html` — the shared not-found page for the jao.life sites.
 - `CNAME` — the custom domain name.
 
@@ -42,7 +47,7 @@ Allow it in the page's content security policy:
 `style-src https://css.jao.life 'unsafe-inline'`
 
 The content security policy is a safety rule that says which sites a page may load files from.
-Video also loads its own `player.css`, so its rule keeps `'self'` too.
+Every site loads all of its style sheets from `https://css.jao.life`, so this rule is enough for styles.
 
 Load the shared helpers on those pages with this tag in the head, after the style sheet:
 
@@ -57,7 +62,7 @@ With no script, the pages still work and follow the device theme.
 ## How pages use the style sheet
 
 Most page styles live in `kernel.css`.
-Some pages keep extra styles: the map uses `map.css`, the video player uses `player.css`, the media and tip pages have a style block inside the page, and the tip widget keeps its styles inside its shadow root.
+Every site loads all of its style sheets from `css.jao.life`: the map page also loads `map.css` and `leaflet.css`, the video page loads `player.css`, the media page loads `media.css`, and the tip page loads `tip.css`. The tip widget keeps its own styles inside its shadow root, inside `tip.embed.js`.
 Each page that uses `kernel.css` has colour and font settings under its page class, plus the same settings for the light and dark themes. That lets the footer theme switch override the device setting.
 The page then puts small class names on its elements for layout, text, colours, states, and screen rules. Each class name does one job. When two pages need the same rule, they share one class, so the file stays small.
 

@@ -2,6 +2,10 @@
 
 ## 2026-12-30
 
+### 09:36 ET
+
+- Add `map.css`, `leaflet.css`, `player.css`, `media.css`, and `tip.css` so every site loads all of its style sheets from `css.jao.life`. Update the README.
+
 ### 09:03 ET
 
 - Restore the regular style sheet: put back the named component and page classes in `kernel.css` and the `404.html` page instead of the utility-only rules. Keep the reduced-motion banner wrap fix by wrapping the banner track and letting the countdown shrink and wrap.
