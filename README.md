@@ -88,9 +88,9 @@ On wide screens, the preview panel is only as wide as the stage and its padding,
 
 The Reviews page file has extra `.page-review` rules for its header, search box with the `/` key hint, category, sort, and rating buttons, review cards with cover art and a Share button, empty state, reading progress bar, text size buttons, spoiler fold, score-by-part table, copy and share image actions, previous and next links, related reviews, the title row with Listen and Share buttons, the Best of page, and print styles.
 
-`.link-favicon` styles the small site icon tile on the link cards. It grows and shrinks with the screen and has light and dark colours. The icon files are in the `media` repo at `media.jao.life`.
+`.link-favicon` styles the small site icon tile on the link cards. It grows and shrinks with the screen and has light and dark colours. The icon files are in the `icon` repo at `icon.jao.life`.
 
-The tab icon and home-screen icons for css.jao.life are in the `media` repo at `media.jao.life/css/`.
+The tab icon and home-screen icons for css.jao.life are in the `icon` repo at `icon.jao.life/css/`.
 The tab icon follows the light or dark setting of the device. The home-screen icons stay black on white.
 The web manifest adds this page to a phone home screen and opens it full screen.
 

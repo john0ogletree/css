@@ -2,6 +2,9 @@
 
 ## 2026-12-30
 
+### 12:47 ET
+
+- Load the css.jao.life tab icon and home-screen icons from `icon.jao.life`, allow `icon.jao.life` in the content security policy image list, and update the README.
 ### 12:18 ET
 
 - Remove every utility class and utility rule from the shared style sheet family. Rewrite all site style sheets with semantic component names, fold shared parts such as `.dock`, `.tip-card*`, `.badge`, and `.site-wip` into `kernel.css` under the base layer, and update the README.
