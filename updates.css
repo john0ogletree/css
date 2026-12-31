@@ -3,8 +3,6 @@
 
 @layer base {
 .updates-page {
-    max-width: 720px;
-    margin: 0 auto;
     padding: clamp(18px, 5vw, 40px) clamp(14px, 4vw, 28px) 28px;
     background: var(--bg);
     color: var(--text-primary);

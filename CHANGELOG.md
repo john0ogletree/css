@@ -2,6 +2,10 @@
 
 ## 2026-12-31
 
+### 15:17 ET
+
+- Remove the page width caps from the page style sheets so every page fills the screen: `links.css` (`.bio-shell`), `updates.css`, `search.css`, `review.css` (`.review-shell` and the article shell), `video.css` (`.video-app`), `tip.css` (`.tip-main`, `.tip-open`, the footer), `storyline.css` (`.storyline-app`), `calc.css` (`.calculator`), and `midnight.css` (`.countdown`).
+
 ### 15:06 ET
 
 - Add `.link-thumb` styles to `links.css` for the picture link cards on john0ogletree.github.io/Link-in-bio, and note it in the README.

@@ -74,6 +74,7 @@ With no script, the pages still work and follow the device theme.
 
 Every site loads all of its style sheets from `john0ogletree.github.io/css`: the shared `kernel.css` and its own page file. The video page also loads `player.css`, and the tip page loads `tip.css`. The tip widget keeps its own styles inside its shadow root, inside `tip.embed.js`.
 Each page file has colour and font settings under its page class, plus the same settings for the light and dark themes. That lets the footer theme switch override the device setting.
+The page files set no width cap, so every page fills the screen width.
 The page then puts class names that describe each part on its elements, such as `.link-card`, `.topbar`, `.result`, or `.seg`. Style rules use those names. There are no single-purpose utility classes such as `bg-color`, `m-4`, or `text-white`. When two sites need the same part, they share one component class in `kernel.css`, so the shared file stays small.
 
 Some class names in the page text must stay in step with the page's script or styles. Check these before you rename them:

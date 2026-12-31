@@ -30,7 +30,7 @@
 
 /* Calculator panel. */
 .calculator {
-    width: min(94vw, 92vmin, 62vh);
+    width: 100%;
     max-width: 100%;
     container-type: inline-size;
     display: flex;
@@ -223,7 +223,7 @@
     padding: max(.25rem, env(safe-area-inset-top)) max(.25rem, env(safe-area-inset-right)) max(.25rem, env(safe-area-inset-bottom)) max(.25rem, env(safe-area-inset-left));
 }
 .calculator {
-    width: min(96vw, 96vmin);
+    width: 100%;
     gap: .3rem;
     padding: .35rem;
     border-radius: .95rem;

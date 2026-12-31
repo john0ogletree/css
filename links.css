@@ -19,8 +19,6 @@
 
 .bio-shell {
   width: 100%;
-  max-width: 600px;
-  margin: 0 auto;
   padding-bottom: var(--end-space, 10rem);
 }
 

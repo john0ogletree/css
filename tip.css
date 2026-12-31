@@ -18,8 +18,6 @@
     }
     .tip-main {
       width: 100%;
-      max-width: 600px;
-      margin: 0 auto;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -78,7 +76,6 @@
     .tip-steps li::marker { color: var(--accent); font-weight: 700; }
     .tip-open {
       width: 100%;
-      max-width: 320px;
       min-height: 52px;
       border-color: transparent;
       background: var(--accent);
@@ -87,5 +84,4 @@
       font-weight: 700;
     }
     .tip-open:hover { border-color: transparent; background: var(--accent-hover); }
-    .tip-page .site-foot { max-width: 600px; margin-left: auto; margin-right: auto; }
     .tip-page .site-wip { width: 100%; text-align: left; }

@@ -13,8 +13,6 @@
 @layer page {
 /* Search page: title, search box, result cards and the empty state. */
 .search-page {
-    max-width: 760px;
-    margin: 0 auto;
     padding: clamp(18px, 5vw, 40px) clamp(14px, 4vw, 28px) 28px;
     background: var(--bg);
     color: var(--text-primary);

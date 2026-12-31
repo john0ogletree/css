@@ -186,8 +186,6 @@
 .page-storyline .storyline-app {
     display: block;
     width: 100%;
-    max-width: 1160px;
-    margin: 0 auto;
     padding: clamp(10px, 1.6vw, 18px) clamp(10px, 1.8vw, 20px) calc(var(--end-space, 0px) + 18px);
   }
 .page-storyline .masthead {
