@@ -2,6 +2,10 @@
 
 ## 2026-12-31
 
+### 18:25 ET
+
+- Add `snake.css` for the Snake site, and note it in the README.
+
 ### 15:45 ET
 
 - Add `minesweeper.css` for the Minesweeper site, and note it in the README.
