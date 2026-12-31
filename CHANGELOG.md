@@ -2,6 +2,10 @@
 
 ## 2026-12-31
 
+### 15:45 ET
+
+- Add `minesweeper.css` for the Minesweeper site, and note it in the README.
+
 ### 15:17 ET
 
 - Remove the page width caps from the page style sheets so every page fills the screen: `links.css` (`.bio-shell`), `updates.css`, `search.css`, `review.css` (`.review-shell` and the article shell), `video.css` (`.video-app`), `tip.css` (`.tip-main`, `.tip-open`, the footer), `storyline.css` (`.storyline-app`), `calc.css` (`.calculator`), and `midnight.css` (`.countdown`).
