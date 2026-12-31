@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-31
+
+### 15:06 ET
+
+- Add `.link-thumb` styles to `links.css` for the picture link cards on john0ogletree.github.io/Link-in-bio, and note it in the README.
+
 ## 2026-12-30
 
 ### 16:05 ET
