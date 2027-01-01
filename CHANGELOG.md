@@ -2,6 +2,10 @@
 
 ## 2026-12-31
 
+### 22:00 ET
+
+- Add the `.sn-speed` and `.sn-speed-btn` rules to `snake.css` for the Slow, Normal, and Fast speed buttons, and note speed in the README.
+
 ### 18:25 ET
 
 - Add `snake.css` for the Snake site, and note it in the README.

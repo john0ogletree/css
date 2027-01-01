@@ -141,6 +141,33 @@
 .sn-stat-label { color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .07em; text-transform: uppercase; }
 .sn-stat-value { font-size: max(16px, calc(14px + .45vw)); font-weight: 700; }
 
+.sn-speed {
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  border: 1px solid var(--chip-border);
+  border-radius: 999px;
+  background: var(--chip);
+  overflow: hidden;
+}
+.sn-speed-btn {
+  min-height: 44px;
+  padding: 0 13px;
+  border: 0;
+  border-right: 1px solid var(--chip-border);
+  background: transparent;
+  color: var(--text);
+  font: inherit;
+  font-size: max(12px, calc(11.5px + .25vw));
+  font-weight: 600;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color .15s ease, color .15s ease;
+}
+.sn-speed-btn:last-child { border-right: 0; }
+.sn-speed-btn:hover { color: var(--accent); }
+.sn-speed-btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); font-weight: 700; }
+.sn-speed-btn[aria-pressed="true"]:hover { color: var(--accent-ink); }
 .sn-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 .sn-new {
   min-height: 44px;
@@ -175,7 +202,7 @@
 .sn-pause:hover:not(:disabled) { border-color: var(--accent); }
 .sn-pause:disabled { opacity: .55; cursor: default; }
 .sn-pause[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--accent-ink); }
-.sn-new:focus-visible, .sn-pause:focus-visible, .sn-pad-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.sn-new:focus-visible, .sn-pause:focus-visible, .sn-speed-btn:focus-visible, .sn-pad-btn:focus-visible { outline: 3px solid var(--focus); outline-offset: -2px; }
 
 .sn-status { margin: 0; min-height: 1.5em; color: var(--muted); font-size: max(13px, calc(12px + .2vw)); line-height: 1.45; }
 .sn-status.is-win { color: var(--accent); font-weight: 650; }
@@ -251,7 +278,7 @@
 .page-snake .site-foot { width: 100%; }
 
 @media (prefers-reduced-motion: reduce) {
-  .sn-new, .sn-pause, .sn-pad-btn { transition: none; }
+  .sn-new, .sn-pause, .sn-speed-btn, .sn-pad-btn { transition: none; }
   .sn-pad-btn:active { transform: none; }
 }
 }

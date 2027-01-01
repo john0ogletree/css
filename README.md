@@ -34,7 +34,7 @@ This one shared file keeps all the john0ogletree.github.io sites looking like pa
 - `video.css` — the video page styles.
 - `midnight.css` — the Midnight page styles.
 - `minesweeper.css` — the Minesweeper page styles.
-- `snake.css` — the Snake page styles.
+- `snake.css` — the Snake page styles, including the Slow, Normal, and Fast speed buttons.
 - `player.css` — the video player styles.
 - `media.css` — the pictures page styles.
 - `tip.css` — the tip page styles.
