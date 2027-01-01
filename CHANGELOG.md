@@ -2,6 +2,10 @@
 
 ## 2027-01-01
 
+### 17:03 ET
+
+- Move the `.bio-search` search box styles from `links.css` to `kernel.css`, so every page can use the search box from `search.embed.js`. Add the `.bio-search-hit` highlight mark style. Update the README.
+
 ### 16:48 ET
 
 - Add the `.bio-search-list` and `.bio-search-option` styles to `links.css` for the autocomplete list under the link search box.
