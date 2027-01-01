@@ -2,6 +2,10 @@
 
 ## 2027-01-01
 
+### 17:06 ET
+
+- Add shared fallback colours to the `.bio-search` rules, so the search box looks right on pages that do not set the Link-in-bio colour names.
+
 ### 17:03 ET
 
 - Move the `.bio-search` search box styles from `links.css` to `kernel.css`, so every page can use the search box from `search.embed.js`. Add the `.bio-search-hit` highlight mark style. Update the README.
