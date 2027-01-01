@@ -35,6 +35,7 @@ This one shared file keeps all the john0ogletree.github.io sites looking like pa
 - `midnight.css` — the Midnight page styles.
 - `minesweeper.css` — the Minesweeper page styles.
 - `snake.css` — the Snake page styles, including the Slow, Normal, and Fast speed buttons.
+- `2048.css` — the 2048 page styles, including the tile colours for each number.
 - `player.css` — the video player styles.
 - `media.css` — the pictures page styles.
 - `tip.css` — the tip page styles.
@@ -52,7 +53,7 @@ Load the shared style sheet and the page style sheet on each page:
 <link rel="stylesheet" href="https://john0ogletree.github.io/css/video.css">
 ```
 
-Use the page file for the site: `links.css`, `calc.css`, `check.css`, `privacy.css`, `resume.css`, `review.css`, `search.css`, `storyline.css`, `updates.css`, `video.css`, `midnight.css`, `minesweeper.css`, `snake.css`, `media.css`, or `tip.css`.
+Use the page file for the site: `links.css`, `calc.css`, `check.css`, `privacy.css`, `resume.css`, `review.css`, `search.css`, `storyline.css`, `updates.css`, `video.css`, `midnight.css`, `minesweeper.css`, `snake.css`, `2048.css`, `media.css`, or `tip.css`.
 The 404 page loads only `kernel.css`.
 
 Allow it in the page's content security policy:

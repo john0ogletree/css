@@ -2,6 +2,10 @@
 
 ## 2026-12-31
 
+### 22:20 ET
+
+- Add `2048.css` for the 2048 site, and note it in the README.
+
 ### 22:00 ET
 
 - Add the `.sn-speed` and `.sn-speed-btn` rules to `snake.css` for the Slow, Normal, and Fast speed buttons, and note speed in the README.
