@@ -22,7 +22,7 @@ This one shared file keeps all the john0ogletree.github.io sites looking like pa
 ## What is here
 
 - `kernel.css` — the shared style sheet for the family. It holds the base settings, rules for when a keyboard or pointer selects a control (focus rules), banner styles, shared parts, and the shared component classes that more than one site uses. Every class name describes what the part is, not how it looks.
-- `links.css` — the john0ogletree.github.io/Link-in-bio links page styles.
+- `links.css` — the john0ogletree.github.io/Link-in-bio links page styles, including the link search box.
 - `calc.css` — the calculator page styles.
 - `check.css` — the check page styles.
 - `privacy.css` — the privacy policy page styles.

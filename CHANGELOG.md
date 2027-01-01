@@ -2,6 +2,10 @@
 
 ## 2027-01-01
 
+### 16:24 ET
+
+- Add the link search box styles to `links.css`, and note them in the README.
+
 ### 16:00 ET
 
 - Add `markdown.css` for the Markdown Preview site, and note it in the README.
