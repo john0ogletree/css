@@ -2,6 +2,10 @@
 
 ## 2027-01-01
 
+### 16:48 ET
+
+- Add the `.bio-search-list` and `.bio-search-option` styles to `links.css` for the autocomplete list under the link search box.
+
 ### 16:38 ET
 
 - Add the `.bio-search-key` hint styles to `links.css` for the `/` key hint inside the link search box.
