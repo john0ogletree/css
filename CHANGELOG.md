@@ -2,6 +2,10 @@
 
 ## 2027-01-01
 
+### 16:38 ET
+
+- Add the `.bio-search-key` hint styles to `links.css` for the `/` key hint inside the link search box.
+
 ### 16:24 ET
 
 - Add the link search box styles to `links.css`, and note them in the README.
