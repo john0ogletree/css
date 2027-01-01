@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-01
+
+### 16:00 ET
+
+- Add `markdown.css` for the Markdown Preview site, and note it in the README.
+
 ## 2026-12-31
 
 ### 22:20 ET
