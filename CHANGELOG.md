@@ -2,6 +2,10 @@
 
 ## 2027-01-01
 
+### 23:58 ET
+
+- Remove the Storyline `.handle-fields` rule, since the per-icon handle fields are gone.
+
 ### 17:06 ET
 
 - Add shared fallback colours to the `.bio-search` rules, so the search box looks right on pages that do not set the Link-in-bio colour names.
