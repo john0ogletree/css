@@ -4,7 +4,7 @@
 
 ### 23:33 ET
 
-- Add Storyline header styles for the date, the username and the year progress bar (`.header-meta`, `.header-date`, `.header-user`, `.header-year*`). Update the README.
+- Add Storyline post header styles for the date, the username and the year progress bar (`.context-date`, `.context-year*`), with a smaller fit for the phone preview. Update the README.
 
 ### 17:06 ET
 

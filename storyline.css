@@ -862,41 +862,36 @@
 .page-storyline .editor-tabs { display: flex; }
 .page-storyline .editor > [data-panel]:not([data-active="true"]) { display: none; }
 }
-/* Storyline: the header shows the date, the handle and the year progress. */
-.page-storyline .header-meta {
-  flex: 1 0 100%;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px 10px;
-  margin-top: 2px;
-  padding-top: 10px;
-  border-top: 1px solid var(--border);
-  color: var(--text);
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 1.2;
-}
-.page-storyline .header-date, .page-storyline .header-user {
-  padding: 5px 10px;
-  border: 1px solid var(--border-strong);
+/* Storyline: the post header shows the date, the username and the year progress. */
+.page-storyline .context-top { flex-wrap: wrap; gap: 4px 6px; }
+.page-storyline .context-date {
+  padding: 4px 7px;
   border-radius: 999px;
-  background: var(--surface-2);
+  background: rgba(0, 0, 0, 0.36);
+  font-size: 12px;
+  line-height: 1.2;
   white-space: nowrap;
 }
-.page-storyline .header-user { color: var(--accent); }
-.page-storyline .header-year { display: flex; flex: 1 1 190px; align-items: center; gap: 8px; min-width: 0; }
-.page-storyline .header-year-text { color: var(--muted); white-space: nowrap; }
-.page-storyline .header-year-track {
-  flex: 1 1 60px;
-  min-width: 40px;
-  height: 6px;
-  overflow: hidden;
+.page-storyline .context-year {
+  display: flex;
+  flex: 1 0 100%;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 7px;
   border-radius: 999px;
-  background: var(--border);
+  background: rgba(0, 0, 0, 0.36);
+  font-size: 11px;
+  line-height: 1.2;
 }
-.page-storyline .header-year-fill { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--accent-2), var(--accent)); }
-.page-storyline .header-year-pct { color: var(--accent); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.page-storyline .context-year-text, .page-storyline .context-year-pct { white-space: nowrap; }
+.page-storyline .context-year-pct { margin-left: auto; font-variant-numeric: tabular-nums; }
+.page-storyline .context-year-track { flex: 1 1 30px; min-width: 20px; height: 4px; overflow: hidden; border-radius: 999px; background: rgba(255, 255, 255, 0.28); }
+.page-storyline .context-year-fill { display: block; height: 100%; border-radius: 999px; background: #c9ec5a; }
+@media (max-width: 899px) {
+.page-storyline .context-top { gap: 3px; }
+.page-storyline .context-avatar, .page-storyline .context-more { display: none; }
+.page-storyline .context-date, .page-storyline .context-user, .page-storyline .context-year { padding: 2px 4px; font-size: 8px; }
+}
 @media (max-height: 360px) {
 .page-storyline .tip-fab { display: none; }
 }

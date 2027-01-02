@@ -84,7 +84,7 @@ The page then puts class names that describe each part on its elements, such as 
 Some class names in the page text must stay in step with the page's script or styles. Check these before you rename them:
 `.page-links`, `.link-card`, `.search-*`, `.page-calc`, `.page-check`, `.page-storyline`, `.page-midnight`, `.page-privacy`, `.page-resume`, `.page-review`, and `.page-video`.
 
-The Storyline page file has extra `.page-storyline` rules for its paper-and-ink look. These cover the masthead, header date, username and year progress row, studio bar, preview panel, editor, shelf cards, rounded stage, 4:5 label, grid, zoom, drag bar, starter overlay, phone tabs, thumbnail strip, round tip button, serif text (letters with small strokes at the ends), and lime download button.
+The Storyline page file has extra `.page-storyline` rules for its paper-and-ink look. These cover the masthead, post header date, username and year progress row in the preview, studio bar, preview panel, editor, shelf cards, rounded stage, 4:5 label, grid, zoom, drag bar, starter overlay, phone tabs, thumbnail strip, round tip button, serif text (letters with small strokes at the ends), and lime download button.
 The Storyline Feed preview crops the stage to 4:5 and hides the guide and phone context.
 On wide screens, the preview panel is only as wide as the stage and its padding, so it does not leave empty dark space around the stage.
 
