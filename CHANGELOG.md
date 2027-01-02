@@ -1,5 +1,11 @@
 # Changelog
 
+## 2027-01-02
+
+### 01:56 ET
+
+- Add back the Storyline `.handle-fields` rule for the per-icon handle fields.
+
 ## 2027-01-01
 
 ### 23:58 ET

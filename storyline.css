@@ -87,6 +87,7 @@
 .page-storyline .swatch[data-value="plum"] { --sw-bg: #2a1d3d; --sw-ink: #f6f0ff; }
 .page-storyline .swatch[data-value="remembrance"] { --sw-bg: #1b1d2a; --sw-ink: #f3f1ec; }
 .page-storyline .swatch:active { transform: scale(0.95); }
+.page-storyline .handle-fields { display: grid; gap: 12px; min-width: 0; }
 .page-storyline .seg, .page-storyline .ghost-btn, .page-storyline .download { font: inherit; }
 .page-storyline .stage-tools .seg { font-family: revert; }
 .page-storyline .count { white-space: nowrap; }
