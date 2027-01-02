@@ -2,6 +2,10 @@
 
 ## 2027-01-01
 
+### 23:33 ET
+
+- Add Storyline header styles for the date, the username and the year progress bar (`.header-meta`, `.header-date`, `.header-user`, `.header-year*`). Update the README.
+
 ### 17:06 ET
 
 - Add shared fallback colours to the `.bio-search` rules, so the search box looks right on pages that do not set the Link-in-bio colour names.

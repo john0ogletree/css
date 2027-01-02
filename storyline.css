@@ -862,6 +862,41 @@
 .page-storyline .editor-tabs { display: flex; }
 .page-storyline .editor > [data-panel]:not([data-active="true"]) { display: none; }
 }
+/* Storyline: the header shows the date, the handle and the year progress. */
+.page-storyline .header-meta {
+  flex: 1 0 100%;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+  margin-top: 2px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  color: var(--hero-ink);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.page-storyline .header-date, .page-storyline .header-user {
+  padding: 5px 10px;
+  border: 1px solid var(--hero-border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.07);
+  white-space: nowrap;
+}
+.page-storyline .header-user { color: #dbf37f; }
+.page-storyline .header-year { display: flex; flex: 1 1 190px; align-items: center; gap: 8px; min-width: 0; }
+.page-storyline .header-year-text { color: var(--hero-muted); white-space: nowrap; }
+.page-storyline .header-year-track {
+  flex: 1 1 60px;
+  min-width: 40px;
+  height: 6px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.14);
+}
+.page-storyline .header-year-fill { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, #a8d43c, #dbf37f); }
+.page-storyline .header-year-pct { color: #dbf37f; white-space: nowrap; font-variant-numeric: tabular-nums; }
 @media (max-height: 360px) {
 .page-storyline .tip-fab { display: none; }
 }
